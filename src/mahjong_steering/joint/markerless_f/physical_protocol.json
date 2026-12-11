@@ -1,0 +1,15 @@
+{
+  "approved_by": "project owner, 2026-11-29, current session",
+  "opening": "held tile row-axis projection plus actual gripper collision sweep at this approach, clipped to neighbor top height; see sweep_calibration.json",
+  "close_each_surface_gap_max_m": 0.009,
+  "row_front_back_alignment_range_max_m": 0.012,
+  "return_lateral_max_m": 0.012,
+  "return_depth_max_m": 0.01,
+  "lateral": "fixed-view tabletop horizontal, world Y",
+  "depth": "fixed-view tabletop depth, world X",
+  "stable_after_release_s": 1.0,
+  "primary_horizon_s": 2.0,
+  "predeclared_extended_horizon_s": 4.0,
+  "control_hz": 20,
+  "physics_hz": 500
+}

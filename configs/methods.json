@@ -1,0 +1,72 @@
+[
+  {
+    "arm": "A",
+    "method": "Frozen motor",
+    "motor": "openpi-base",
+    "critic": null,
+    "residual_motion_correction": null,
+    "vlm": null,
+    "code": "evaluation/locked/formal_run.py",
+    "results": "results/locked/steering/results.csv"
+  },
+  {
+    "arm": "A-FT",
+    "method": "Direct motor fine-tuning",
+    "motor": "motor-aft",
+    "critic": null,
+    "residual_motion_correction": null,
+    "vlm": null,
+    "code": "training/motor/train_motor.py",
+    "results": "results/locked/motor/results.csv"
+  },
+  {
+    "arm": "C",
+    "method": "First guided proposal",
+    "motor": "openpi-base",
+    "critic": null,
+    "residual_motion_correction": "residual-outcome-linear8",
+    "vlm": "gpt-6.2-astra",
+    "code": "evaluation/locked/formal_run.py",
+    "results": "results/locked/steering/results.csv"
+  },
+  {
+    "arm": "B",
+    "method": "Guided proposal ranking",
+    "motor": "openpi-base",
+    "critic": "critic-siglip2-dinov2-lora",
+    "residual_motion_correction": "residual-outcome-linear8",
+    "vlm": "gpt-6.2-astra",
+    "code": "evaluation/locked/dual_rank.py",
+    "results": "results/locked/steering/results.csv"
+  },
+  {
+    "arm": "D",
+    "method": "Ranking with gap tracking and pre-release help",
+    "motor": "openpi-base",
+    "critic": "critic-siglip2-dinov2-lora",
+    "residual_motion_correction": "residual-outcome-linear8",
+    "vlm": "gpt-6.2-astra",
+    "code": "evaluation/locked/formal_run.py",
+    "results": "results/locked/steering/results.csv"
+  },
+  {
+    "arm": "program-once",
+    "method": "Initial sensor-feedback program",
+    "motor": null,
+    "critic": null,
+    "residual_motion_correction": null,
+    "vlm": "gpt-6.2-astra",
+    "code": "evaluation/program/run_validation.py",
+    "results": "results/locked/program/paired.csv"
+  },
+  {
+    "arm": "program-review",
+    "method": "Program review at steps 100 and 200",
+    "motor": null,
+    "critic": null,
+    "residual_motion_correction": null,
+    "vlm": "gpt-6.2-astra",
+    "code": "evaluation/program/run_validation.py",
+    "results": "results/locked/program/paired.csv"
+  }
+]

@@ -1,0 +1,165 @@
+case,controller,cohort,artifact,locator
+org1-test-004-b,A,tests,locked-rollouts,completed/A/org1-test-004-b/dual.mp4
+org1-test-004-b,B,tests,locked-rollouts,runs/B/org1-test-004-b/physical/dual.mp4
+org1-test-004-b,C,tests,locked-rollouts,runs/C/org1-test-004-b/physical/dual.mp4
+org1-test-004-b,D,tests,locked-rollouts,runs/D/org1-test-004-b/physical/dual.mp4
+org1-test-005-b,A,tests,locked-rollouts,completed/A/org1-test-005-b/dual.mp4
+org1-test-005-b,B,tests,locked-rollouts,runs/B/org1-test-005-b/physical/dual.mp4
+org1-test-005-b,C,tests,locked-rollouts,runs/C/org1-test-005-b/physical/dual.mp4
+org1-test-005-b,D,tests,locked-rollouts,runs/D/org1-test-005-b/physical/dual.mp4
+org1-test-007-a,A,tests,locked-rollouts,completed/A/org1-test-007-a/dual.mp4
+org1-test-007-a,B,tests,locked-rollouts,runs/B/org1-test-007-a/physical/dual.mp4
+org1-test-007-a,C,tests,locked-rollouts,runs/C/org1-test-007-a/physical/dual.mp4
+org1-test-007-a,D,tests,locked-rollouts,runs/D/org1-test-007-a/physical/dual.mp4
+org1-test-009-a,A,tests,locked-rollouts,runs/A/org1-test-009-a/physical/dual.mp4
+org1-test-009-a,B,tests,locked-rollouts,runs/B/org1-test-009-a/physical/dual.mp4
+org1-test-009-a,C,tests,locked-rollouts,runs/C/org1-test-009-a/physical/dual.mp4
+org1-test-009-a,D,tests,locked-rollouts,runs/D/org1-test-009-a/physical/dual.mp4
+org1-test-010-a,A,tests,locked-rollouts,runs/A/org1-test-010-a/physical/dual.mp4
+org1-test-010-a,B,tests,locked-rollouts,runs/B/org1-test-010-a/physical/dual.mp4
+org1-test-010-a,C,tests,locked-rollouts,runs/C/org1-test-010-a/physical/dual.mp4
+org1-test-010-a,D,tests,locked-rollouts,runs/D/org1-test-010-a/physical/dual.mp4
+org1-test-013-b,A,tests,locked-rollouts,runs/A/org1-test-013-b/physical/dual.mp4
+org1-test-013-b,B,tests,locked-rollouts,runs/B/org1-test-013-b/physical/dual.mp4
+org1-test-013-b,C,tests,locked-rollouts,runs/C/org1-test-013-b/physical/dual.mp4
+org1-test-013-b,D,tests,locked-rollouts,runs/D/org1-test-013-b/physical/dual.mp4
+org1-test-014-a,A,tests,locked-rollouts,runs/A/org1-test-014-a/physical/dual.mp4
+org1-test-014-a,B,tests,locked-rollouts,runs/B/org1-test-014-a/physical/dual.mp4
+org1-test-014-a,C,tests,locked-rollouts,runs/C/org1-test-014-a/physical/dual.mp4
+org1-test-014-a,D,tests,locked-rollouts,runs/D/org1-test-014-a/physical/dual.mp4
+org1-test-020-a,A,tests,locked-rollouts,runs/A/org1-test-020-a/physical/dual.mp4
+org1-test-020-a,B,tests,locked-rollouts,runs/B/org1-test-020-a/physical/dual.mp4
+org1-test-020-a,C,tests,locked-rollouts,runs/C/org1-test-020-a/physical/dual.mp4
+org1-test-020-a,D,tests,locked-rollouts,runs/D/org1-test-020-a/physical/dual.mp4
+org1-test-023-b,A,tests,locked-rollouts,runs/A/org1-test-023-b/physical/dual.mp4
+org1-test-023-b,B,tests,locked-rollouts,runs/B/org1-test-023-b/physical/dual.mp4
+org1-test-023-b,C,tests,locked-rollouts,runs/C/org1-test-023-b/physical/dual.mp4
+org1-test-023-b,D,tests,locked-rollouts,runs/D/org1-test-023-b/physical/dual.mp4
+org1-test-024-a,A,tests,locked-rollouts,runs/A/org1-test-024-a/physical/dual.mp4
+org1-test-024-a,B,tests,locked-rollouts,runs/B/org1-test-024-a/physical/dual.mp4
+org1-test-024-a,C,tests,locked-rollouts,runs/C/org1-test-024-a/physical/dual.mp4
+org1-test-024-a,D,tests,locked-rollouts,runs/D/org1-test-024-a/physical/dual.mp4
+org1-test-025-b,A,tests,locked-rollouts,runs/A/org1-test-025-b/physical/dual.mp4
+org1-test-025-b,B,tests,locked-rollouts,runs/B/org1-test-025-b/physical/dual.mp4
+org1-test-025-b,C,tests,locked-rollouts,runs/C/org1-test-025-b/physical/dual.mp4
+org1-test-025-b,D,tests,locked-rollouts,runs/D/org1-test-025-b/physical/dual.mp4
+org1-test-026-a,A,tests,locked-rollouts,runs/A/org1-test-026-a/physical/dual.mp4
+org1-test-026-a,B,tests,locked-rollouts,runs/B/org1-test-026-a/physical/dual.mp4
+org1-test-026-a,C,tests,locked-rollouts,runs/C/org1-test-026-a/physical/dual.mp4
+org1-test-026-a,D,tests,locked-rollouts,runs/D/org1-test-026-a/physical/dual.mp4
+org1-test-029-b,A,tests,locked-rollouts,runs/A/org1-test-029-b/physical/dual.mp4
+org1-test-029-b,B,tests,locked-rollouts,runs/B/org1-test-029-b/physical/dual.mp4
+org1-test-029-b,C,tests,locked-rollouts,runs/C/org1-test-029-b/physical/dual.mp4
+org1-test-029-b,D,tests,locked-rollouts,runs/D/org1-test-029-b/physical/dual.mp4
+org1-test-032-b,A,tests,locked-rollouts,runs/A/org1-test-032-b/physical/dual.mp4
+org1-test-032-b,B,tests,locked-rollouts,runs/B/org1-test-032-b/physical/dual.mp4
+org1-test-032-b,C,tests,locked-rollouts,runs/C/org1-test-032-b/physical/dual.mp4
+org1-test-032-b,D,tests,locked-rollouts,runs/D/org1-test-032-b/physical/dual.mp4
+org1-test-034-a,A,tests,locked-rollouts,runs/A/org1-test-034-a/physical/dual.mp4
+org1-test-034-a,B,tests,locked-rollouts,runs/B/org1-test-034-a/physical/dual.mp4
+org1-test-034-a,C,tests,locked-rollouts,runs/C/org1-test-034-a/physical/dual.mp4
+org1-test-034-a,D,tests,locked-rollouts,runs/D/org1-test-034-a/physical/dual.mp4
+org1-test-004-b,A-FT,tests,git,results/locked/motor/recordings/org1-test-004-b.mp4
+org1-test-005-b,A-FT,tests,git,results/locked/motor/recordings/org1-test-005-b.mp4
+org1-test-007-a,A-FT,tests,git,results/locked/motor/recordings/org1-test-007-a.mp4
+org1-test-009-a,A-FT,tests,git,results/locked/motor/recordings/org1-test-009-a.mp4
+org1-test-010-a,A-FT,tests,git,results/locked/motor/recordings/org1-test-010-a.mp4
+org1-test-013-b,A-FT,tests,git,results/locked/motor/recordings/org1-test-013-b.mp4
+org1-test-014-a,A-FT,tests,git,results/locked/motor/recordings/org1-test-014-a.mp4
+org1-test-020-a,A-FT,tests,git,results/locked/motor/recordings/org1-test-020-a.mp4
+org1-test-023-b,A-FT,tests,git,results/locked/motor/recordings/org1-test-023-b.mp4
+org1-test-024-a,A-FT,tests,git,results/locked/motor/recordings/org1-test-024-a.mp4
+org1-test-025-b,A-FT,tests,git,results/locked/motor/recordings/org1-test-025-b.mp4
+org1-test-026-a,A-FT,tests,git,results/locked/motor/recordings/org1-test-026-a.mp4
+org1-test-029-b,A-FT,tests,git,results/locked/motor/recordings/org1-test-029-b.mp4
+org1-test-032-b,A-FT,tests,git,results/locked/motor/recordings/org1-test-032-b.mp4
+org1-test-034-a,A-FT,tests,git,results/locked/motor/recordings/org1-test-034-a.mp4
+org1-test-004-b,program-once,tests,git,results/locked/program/episodes/org1-test-004-b/A/dual.mp4
+org1-test-004-b,program-review,tests,git,results/locked/program/episodes/org1-test-004-b/B/dual.mp4
+org1-test-005-b,program-once,tests,git,results/locked/program/episodes/org1-test-005-b/A/dual.mp4
+org1-test-005-b,program-review,tests,git,results/locked/program/episodes/org1-test-005-b/B/dual.mp4
+org1-test-007-a,program-once,tests,git,results/locked/program/episodes/org1-test-007-a/A/dual.mp4
+org1-test-007-a,program-review,tests,git,results/locked/program/episodes/org1-test-007-a/B/dual.mp4
+org1-test-009-a,program-once,tests,git,results/locked/program/episodes/org1-test-009-a/A/dual.mp4
+org1-test-009-a,program-review,tests,git,results/locked/program/episodes/org1-test-009-a/B/dual.mp4
+org1-test-010-a,program-once,tests,git,results/locked/program/episodes/org1-test-010-a/A/dual.mp4
+org1-test-010-a,program-review,tests,git,results/locked/program/episodes/org1-test-010-a/B/dual.mp4
+org1-test-013-b,program-once,tests,git,results/locked/program/episodes/org1-test-013-b/A/dual.mp4
+org1-test-013-b,program-review,tests,git,results/locked/program/episodes/org1-test-013-b/B/dual.mp4
+org1-test-014-a,program-once,tests,git,results/locked/program/episodes/org1-test-014-a/A/dual.mp4
+org1-test-014-a,program-review,tests,git,results/locked/program/episodes/org1-test-014-a/B/dual.mp4
+org1-test-020-a,program-once,tests,git,results/locked/program/episodes/org1-test-020-a/A/dual.mp4
+org1-test-020-a,program-review,tests,git,results/locked/program/episodes/org1-test-020-a/B/dual.mp4
+org1-test-023-b,program-once,tests,git,results/locked/program/episodes/org1-test-023-b/A/dual.mp4
+org1-test-023-b,program-review,tests,git,results/locked/program/episodes/org1-test-023-b/B/dual.mp4
+org1-test-024-a,program-once,tests,git,results/locked/program/episodes/org1-test-024-a/A/dual.mp4
+org1-test-024-a,program-review,tests,git,results/locked/program/episodes/org1-test-024-a/B/dual.mp4
+org1-test-025-b,program-once,tests,git,results/locked/program/episodes/org1-test-025-b/A/dual.mp4
+org1-test-025-b,program-review,tests,git,results/locked/program/episodes/org1-test-025-b/B/dual.mp4
+org1-test-026-a,program-once,tests,git,results/locked/program/episodes/org1-test-026-a/A/dual.mp4
+org1-test-026-a,program-review,tests,git,results/locked/program/episodes/org1-test-026-a/B/dual.mp4
+org1-test-029-b,program-once,tests,git,results/locked/program/episodes/org1-test-029-b/A/dual.mp4
+org1-test-029-b,program-review,tests,git,results/locked/program/episodes/org1-test-029-b/B/dual.mp4
+org1-test-032-b,program-once,tests,git,results/locked/program/episodes/org1-test-032-b/A/dual.mp4
+org1-test-032-b,program-review,tests,git,results/locked/program/episodes/org1-test-032-b/B/dual.mp4
+org1-test-034-a,program-once,tests,git,results/locked/program/episodes/org1-test-034-a/A/dual.mp4
+org1-test-034-a,program-review,tests,git,results/locked/program/episodes/org1-test-034-a/B/dual.mp4
+org1-validation-003-b-help,validation,development validation,git,results/validation/org1-validation-003-b-help.mp4
+org1-validation-006-a-help,validation,development validation,git,results/validation/org1-validation-006-a-help.mp4
+org1-validation-003-b,validation,development validation,git,results/validation/videos/A/org1-validation-003-b.mp4
+org1-validation-006-a,validation,development validation,git,results/validation/videos/A/org1-validation-006-a.mp4
+org1-validation-010-b,validation,development validation,git,results/validation/videos/A/org1-validation-010-b.mp4
+org1-validation-013-a,validation,development validation,git,results/validation/videos/A/org1-validation-013-a.mp4
+org1-validation-018-a,validation,development validation,git,results/validation/videos/A/org1-validation-018-a.mp4
+org1-validation-023-b,validation,development validation,git,results/validation/videos/A/org1-validation-023-b.mp4
+org1-validation-026-b,validation,development validation,git,results/validation/videos/A/org1-validation-026-b.mp4
+org1-validation-032-a,validation,development validation,git,results/validation/videos/A/org1-validation-032-a.mp4
+org1-validation-034-a,validation,development validation,git,results/validation/videos/A/org1-validation-034-a.mp4
+org1-validation-003-b,validation,development validation,git,results/validation/videos/B/org1-validation-003-b.mp4
+org1-validation-006-a,validation,development validation,git,results/validation/videos/B/org1-validation-006-a.mp4
+org1-validation-010-b,validation,development validation,git,results/validation/videos/B/org1-validation-010-b.mp4
+org1-validation-013-a,validation,development validation,git,results/validation/videos/B/org1-validation-013-a.mp4
+org1-validation-018-a,validation,development validation,git,results/validation/videos/B/org1-validation-018-a.mp4
+org1-validation-023-b,validation,development validation,git,results/validation/videos/B/org1-validation-023-b.mp4
+org1-validation-026-b,validation,development validation,git,results/validation/videos/B/org1-validation-026-b.mp4
+org1-validation-032-a,validation,development validation,git,results/validation/videos/B/org1-validation-032-a.mp4
+org1-validation-034-a,validation,development validation,git,results/validation/videos/B/org1-validation-034-a.mp4
+org1-validation-003-b,validation,development validation,git,results/validation/videos/C/org1-validation-003-b.mp4
+org1-validation-006-a,validation,development validation,git,results/validation/videos/C/org1-validation-006-a.mp4
+org1-validation-010-b,validation,development validation,git,results/validation/videos/C/org1-validation-010-b.mp4
+org1-validation-013-a,validation,development validation,git,results/validation/videos/C/org1-validation-013-a.mp4
+org1-validation-018-a,validation,development validation,git,results/validation/videos/C/org1-validation-018-a.mp4
+org1-validation-023-b,validation,development validation,git,results/validation/videos/C/org1-validation-023-b.mp4
+org1-validation-026-b,validation,development validation,git,results/validation/videos/C/org1-validation-026-b.mp4
+org1-validation-032-a,validation,development validation,git,results/validation/videos/C/org1-validation-032-a.mp4
+org1-validation-034-a,validation,development validation,git,results/validation/videos/C/org1-validation-034-a.mp4
+org1-validation-003-b,validation,development validation,git,results/validation/videos/D/org1-validation-003-b.mp4
+org1-validation-006-a,validation,development validation,git,results/validation/videos/D/org1-validation-006-a.mp4
+org1-validation-010-b,validation,development validation,git,results/validation/videos/D/org1-validation-010-b.mp4
+org1-validation-013-a,validation,development validation,git,results/validation/videos/D/org1-validation-013-a.mp4
+org1-validation-018-a,validation,development validation,git,results/validation/videos/D/org1-validation-018-a.mp4
+org1-validation-023-b,validation,development validation,git,results/validation/videos/D/org1-validation-023-b.mp4
+org1-validation-026-b,validation,development validation,git,results/validation/videos/D/org1-validation-026-b.mp4
+org1-validation-032-a,validation,development validation,git,results/validation/videos/D/org1-validation-032-a.mp4
+org1-validation-034-a,validation,development validation,git,results/validation/videos/D/org1-validation-034-a.mp4
+org1-validation-003-b,validation,development validation,git,results/validation/videos/code_once/org1-validation-003-b.mp4
+org1-validation-006-a,validation,development validation,git,results/validation/videos/code_once/org1-validation-006-a.mp4
+org1-validation-010-b,validation,development validation,git,results/validation/videos/code_once/org1-validation-010-b.mp4
+org1-validation-013-a,validation,development validation,git,results/validation/videos/code_once/org1-validation-013-a.mp4
+org1-validation-018-a,validation,development validation,git,results/validation/videos/code_once/org1-validation-018-a.mp4
+org1-validation-023-b,validation,development validation,git,results/validation/videos/code_once/org1-validation-023-b.mp4
+org1-validation-026-b,validation,development validation,git,results/validation/videos/code_once/org1-validation-026-b.mp4
+org1-validation-032-a,validation,development validation,git,results/validation/videos/code_once/org1-validation-032-a.mp4
+org1-validation-034-a,validation,development validation,git,results/validation/videos/code_once/org1-validation-034-a.mp4
+org1-validation-003-b,validation,development validation,git,results/validation/videos/code_review/org1-validation-003-b.mp4
+org1-validation-006-a,validation,development validation,git,results/validation/videos/code_review/org1-validation-006-a.mp4
+org1-validation-010-b,validation,development validation,git,results/validation/videos/code_review/org1-validation-010-b.mp4
+org1-validation-013-a,validation,development validation,git,results/validation/videos/code_review/org1-validation-013-a.mp4
+org1-validation-018-a,validation,development validation,git,results/validation/videos/code_review/org1-validation-018-a.mp4
+org1-validation-023-b,validation,development validation,git,results/validation/videos/code_review/org1-validation-023-b.mp4
+org1-validation-026-b,validation,development validation,git,results/validation/videos/code_review/org1-validation-026-b.mp4
+org1-validation-032-a,validation,development validation,git,results/validation/videos/code_review/org1-validation-032-a.mp4
+org1-validation-034-a,validation,development validation,git,results/validation/videos/code_review/org1-validation-034-a.mp4
+all,pickup continuation,follow-up,pickup-rollouts,See the case IDs in results/followup.
+all,carry continuation,follow-up,carry-rollouts,See the case IDs in results/followup.
+all,paired gap routing,follow-up,gap-rollouts,See the case IDs in results/followup.

@@ -1,0 +1,53 @@
+# Mahjong two-pair visual observer
+
+## Public inputs
+
+One reset packet contains request.json, fixed.png and wrist.png. One live packet also contains previous.png, whose left panel is the previous fixed view and whose right panel is the previous wrist view. Read the order text, visible action history and measured finger opening from the request. Inspect both current images for every packet and compare the previous images for live packets. A crop or contact sheet is suitable for review if the mapping to original pixels is known. Never derive decisions from the packet name, ordering, split, seed, actuator target, simulator layout or future trajectory. No answer file or physics state is an input.
+
+## Coordinates and identifiers
+
+- Coordinates are [u,v] on the original 768 by 768 fixed image. Origin is the upper left, u increases rightwards and v increases downwards. Wrist pixels are supporting evidence and are never returned as fixed pixels.
+- The two fixed-image-left anchors are a_left and a_right. The two fixed-image-right anchors are b_left and b_right. Preserve their tracked identities once the row moves. incoming is the initially isolated tile; box is the amber block. Match color, suit and face counts when the order uses them. A directional order can refer to visually identical tiles.
+- For incoming, the four anchors and box_top, return a point inside the center of the visible upper surface. If an object has tipped, use the center of its currently upward surface and report the orientation in reason. If the surface is occluded or the object is absent, use JSON null. Keep an occluded current coordinate null even when a previous observation can guide motion. A visible front or side face may supply a separate action contact.
+- Distances and arrows are fixed-image pixels. An arrow is a displacement [du,dv], never an absolute target. stop is a visible intended endpoint or waypoint, or null. A side push can contact an edge even though the stop specifies the final tile center. A carry arrow can describe motion from the carried tile; a bypass arrow describes the approach toward its waypoint. An upward withdrawal arrow expresses the intended projected direction and is not a world-space lift distance. A passive or pure-pick action can use [0,0].
+
+## Reset decisions
+
+Return two separate entries in the exact request.orders order. For each order, identify the requested pair and compare the visible wood between the inward faces against the incoming tile width and the extra clearance for fingers. This is a visual, per-view judgment; a fixed pixel threshold was not used. Select pick for sufficient clearance and open for an insufficient opening. An opening decision names the chosen outer anchor, its accessible contact, an outward arrow and a stop on visibly empty wood. grip_slide grips the tile by its sides and displaces it upright. push contacts the side face.
+
+Use bypass to route around an obstructing fixed amber without touching it. For a tight opening, the first bypass can route the empty hand to the accessible outside anchor. For a wide opening it can route a held incoming tile around the block. Use park only when the order permits moving the amber, it actually blocks the route and a clear buffer is visible. Retain its original top position and the obligation to return it. Amber away from the target route can be left in place.
+
+## Live decisions
+
+Return one order entry after each observed motion. The previous motor command, approach or gripper event is evidence of intent; verify the outcome in the images. Compare source location, elevation, pad contact and wrist appearance before asserting a lift. Closed pads in air or around a tile still at its old table height are insufficient. Choose pick again if a lift has yet to be demonstrated.
+
+When the incoming tile is visibly held and the target is identifiable, choose insert and recompute the target midpoint from current anchor tops. Use last observed anchor locations only for currently occluded anchors, with that uncertainty disclosed. A held outer anchor stays in the applicable open or close phase and the response identifies that anchor explicitly. A released tile in line horizontally but still above its neighbors may need withdraw and a new observation to establish seating. seated refers to the intended upright inserted position. Check marked face orientation, row depth and base alignment as well as ordering. For a fallen center choose pick for recovery. A fallen outer anchor can need repositioning while the inserted center stays seated. Never close laterally against a visibly falling or face-up center.
+
+After seating, close a visible seam from an accessible outside face while preserving the center and other pair. Release and withdraw clear. A compact aligned row may be left in place when its remaining seams are small. Select done only after the hand visibly clears the upright completed row and any original amber restoration obligation is satisfied. A horizontal or merely displaced amber is not a parked or restored amber. Use return when restoration is due. When the order, identity or safe contact remains unresolved in both views, select inspect, give visible grounds, and treat the entry as a visual abstention. No future result is used to backfill a response.
+
+## Response file
+
+Write UTF-8 response.json in the same packet directory, containing one JSON object. Use JSON booleans and null, without quoted placeholders. Reset responses omit held and seated. In this live run these two fields are present both at the top level and in the sole orders entry, with matching values. held is true when visual evidence shows a grasped and lifted task object; the action target and reason specify whether this is the incoming tile or an outer anchor. Where grasp or seating is not established, record false and describe the evidence.
+
+| Field | Contents |
+| --- | --- |
+| model | Observer label used for this run, gpt-6.2-astra-high |
+| incoming | Current upper-surface point or null |
+| anchors | Object with a_left, a_right, b_left, b_right, each a point or null |
+| box_top | Amber upper-surface point or null |
+| orders | Two entries for reset, one for live |
+| pair | a, b or null if unresolved |
+| stage | open, pick, park, bypass, inspect; live also permits insert, withdraw, close, return and done |
+| target | incoming, a_left, a_right, b_left, b_right or box |
+| contact | Current action point in fixed pixels, or null for actions with no contact |
+| arrow | Pixel displacement [du,dv] |
+| stop | Final tile-center endpoint or waypoint, or null |
+| permitted | Object IDs the action is allowed to act on; empty for a purely observational or completed action |
+| upright | Tile IDs whose upright state should be preserved or restored |
+| method | grip_slide, push, pick, park, bypass or inspect; live also uses insert, withdraw, return and done. Close actions use grip_slide or push. |
+| prompt | Direct English instruction sent to the motor, no more than 30 words |
+| reason | Brief observed evidence supporting the current action or abstention |
+
+The fields from pair through reason belong to each order entry. An active action can name a protected tile in upright and also name it in permitted when repositioning it upright is specifically allowed. Lists of IDs describe action scope; they do not certify task completion. For withdraw, the incoming target may be named to identify which tile to clear. Source coordinates, action contacts, stop points and success flags are separate observations.
+
+For organized-v1 orders, use the stated terminal condition. An order asking for an upright seated tile followed by withdrawal can finish with a wide target row. A tidy-row order can finish as soon as that row is already tidy and stable. If its outer tile needs an inward correction, point to the outer side of that tile for a lateral push. Keep background tiles undisturbed.

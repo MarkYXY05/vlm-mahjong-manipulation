@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "layouts": [
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12605",
+      "family_id": "upright-pitch-126.05mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12610",
+      "family_id": "upright-pitch-126.10mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12625",
+      "family_id": "upright-pitch-126.25mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12634",
+      "family_id": "upright-pitch-126.34mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12650",
+      "family_id": "upright-pitch-126.50mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12668",
+      "family_id": "upright-pitch-126.68mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12669",
+      "family_id": "upright-pitch-126.69mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12693",
+      "family_id": "upright-pitch-126.93mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12789",
+      "family_id": "upright-pitch-127.89mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12805",
+      "family_id": "upright-pitch-128.05mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12839",
+      "family_id": "upright-pitch-128.39mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12868",
+      "family_id": "upright-pitch-128.68mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12932",
+      "family_id": "upright-pitch-129.32mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12984",
+      "family_id": "upright-pitch-129.84mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p12990",
+      "family_id": "upright-pitch-129.90mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13013",
+      "family_id": "upright-pitch-130.13mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13052",
+      "family_id": "upright-pitch-130.52mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13208",
+      "family_id": "upright-pitch-132.08mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13267",
+      "family_id": "upright-pitch-132.67mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13295",
+      "family_id": "upright-pitch-132.95mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13301",
+      "family_id": "upright-pitch-133.01mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13304",
+      "family_id": "upright-pitch-133.04mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13318",
+      "family_id": "upright-pitch-133.18mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13351",
+      "family_id": "upright-pitch-133.51mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13353",
+      "family_id": "upright-pitch-133.53mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13354",
+      "family_id": "upright-pitch-133.54mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13380",
+      "family_id": "upright-pitch-133.80mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13393",
+      "family_id": "upright-pitch-133.93mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13420",
+      "family_id": "upright-pitch-134.20mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13448",
+      "family_id": "upright-pitch-134.48mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13520",
+      "family_id": "upright-pitch-135.20mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13544",
+      "family_id": "upright-pitch-135.44mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13585",
+      "family_id": "upright-pitch-135.85mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13598",
+      "family_id": "upright-pitch-135.98mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13680",
+      "family_id": "upright-pitch-136.80mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13697",
+      "family_id": "upright-pitch-136.97mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13720",
+      "family_id": "upright-pitch-137.20mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13738",
+      "family_id": "upright-pitch-137.38mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13768",
+      "family_id": "upright-pitch-137.68mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13811",
+      "family_id": "upright-pitch-138.11mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13832",
+      "family_id": "upright-pitch-138.32mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13856",
+      "family_id": "upright-pitch-138.56mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13875",
+      "family_id": "upright-pitch-138.75mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13926",
+      "family_id": "upright-pitch-139.26mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13934",
+      "family_id": "upright-pitch-139.34mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p13955",
+      "family_id": "upright-pitch-139.55mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14021",
+      "family_id": "upright-pitch-140.21mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14039",
+      "family_id": "upright-pitch-140.39mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14041",
+      "family_id": "upright-pitch-140.41mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14063",
+      "family_id": "upright-pitch-140.63mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14138",
+      "family_id": "upright-pitch-141.38mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14168",
+      "family_id": "upright-pitch-141.68mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14187",
+      "family_id": "upright-pitch-141.87mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14243",
+      "family_id": "upright-pitch-142.43mm",
+      "split": "validation"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14288",
+      "family_id": "upright-pitch-142.88mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14329",
+      "family_id": "upright-pitch-143.29mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14336",
+      "family_id": "upright-pitch-143.36mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14349",
+      "family_id": "upright-pitch-143.49mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14367",
+      "family_id": "upright-pitch-143.67mm",
+      "split": "train"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14440",
+      "family_id": "upright-pitch-144.40mm",
+      "split": "test"
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r4p14467",
+      "family_id": "upright-pitch-144.67mm",
+      "split": "test"
+    }
+  ]
+}

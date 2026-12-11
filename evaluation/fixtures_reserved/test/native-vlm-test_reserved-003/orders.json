@@ -1,0 +1,198 @@
+[
+  {
+    "case_id": "native-vlm-test_reserved-003-a",
+    "family_id": "native-vlm-test_reserved-003",
+    "seed": 32130003,
+    "split": "test",
+    "slot": "a",
+    "layout": {
+      "layout_id": "native-vlm-test_reserved-003",
+      "incoming_xy": [
+        -0.12174034227717674,
+        -0.03340280153337025
+      ],
+      "tile_yaw_rad": 0.0025940995863908372,
+      "slots": {
+        "a": {
+          "center_xy": [
+            0.028340529522190856,
+            0.14062036834053804
+          ],
+          "row_yaw_rad": -0.04706459861125498,
+          "row_axis_xy": [
+            -0.047047225254922796,
+            -0.9988926662038382
+          ],
+          "neighbor_center_distance_m": 0.0761122301132353,
+          "nominal_clear_gap_m": 0.0461122301132353,
+          "clearance_band": "tidy",
+          "neighbors": [
+            "a_left",
+            "a_right"
+          ]
+        },
+        "b": {
+          "center_xy": [
+            0.02815543504915803,
+            -0.157379458317504
+          ],
+          "row_yaw_rad": -0.03685916321363584,
+          "row_axis_xy": [
+            -0.03685081765020094,
+            -0.9993207779479578
+          ],
+          "neighbor_center_distance_m": 0.09495843644207148,
+          "nominal_clear_gap_m": 0.06495843644207148,
+          "clearance_band": "wide",
+          "neighbors": [
+            "b_left",
+            "b_right"
+          ]
+        }
+      },
+      "slot_center_separation_y_m": 0.29799982665804203,
+      "naming": "a is fixed-display left cluster; *_left precedes *_right in display x",
+      "visual_marker": false,
+      "scene_profile": "ordinary",
+      "background_tiles": {}
+    },
+    "faces": {
+      "incoming": "bamboo3",
+      "a_left": "bamboo1",
+      "a_right": "bamboo5",
+      "b_left": "bamboo4",
+      "b_right": "bamboo2"
+    },
+    "language": "Pick up the isolated loose 3-bamboo tile and insert it upright between the 1-bamboo and 5-bamboo tiles. Leave that row tidy. If it needs correction, push an outer tile inward from its outside face. Withdraw the open gripper and keep the inserted tile seated. Keep the other pair and background tiles upright and in place.",
+    "end_condition": "tidy_withdraw",
+    "domain": "bamboo",
+    "box_permission": "none",
+    "background_count": 0,
+    "row_stagger": false,
+    "protected": [
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right"
+    ],
+    "stage_sequence": [
+      "pick",
+      "transport",
+      "insert",
+      "withdraw"
+    ],
+    "conditional_stages": [
+      "close"
+    ],
+    "preflight": {
+      "gap_m": 0.046112955241142145,
+      "calibrated_held_width_m": 0.030955783628182756,
+      "pickup_separating_axis_margin_m": 0.12791124572262821,
+      "centered_side_gap_m": 0.007578585806479698,
+      "depth_stagger_m": 0,
+      "flanked_pick": false,
+      "opening_required": false,
+      "upright": true,
+      "background_bodies": 0,
+      "sensor_time_s": 0.5000000000000003
+    },
+    "reset": "evaluation/fixtures_reserved/test/native-vlm-test_reserved-003/reset.npz"
+  },
+  {
+    "case_id": "native-vlm-test_reserved-003-b",
+    "family_id": "native-vlm-test_reserved-003",
+    "seed": 32130003,
+    "split": "test",
+    "slot": "b",
+    "layout": {
+      "layout_id": "native-vlm-test_reserved-003",
+      "incoming_xy": [
+        -0.12174034227717674,
+        -0.03340280153337025
+      ],
+      "tile_yaw_rad": 0.0025940995863908372,
+      "slots": {
+        "a": {
+          "center_xy": [
+            0.028340529522190856,
+            0.14062036834053804
+          ],
+          "row_yaw_rad": -0.04706459861125498,
+          "row_axis_xy": [
+            -0.047047225254922796,
+            -0.9988926662038382
+          ],
+          "neighbor_center_distance_m": 0.0761122301132353,
+          "nominal_clear_gap_m": 0.0461122301132353,
+          "clearance_band": "tidy",
+          "neighbors": [
+            "a_left",
+            "a_right"
+          ]
+        },
+        "b": {
+          "center_xy": [
+            0.02815543504915803,
+            -0.157379458317504
+          ],
+          "row_yaw_rad": -0.03685916321363584,
+          "row_axis_xy": [
+            -0.03685081765020094,
+            -0.9993207779479578
+          ],
+          "neighbor_center_distance_m": 0.09495843644207148,
+          "nominal_clear_gap_m": 0.06495843644207148,
+          "clearance_band": "wide",
+          "neighbors": [
+            "b_left",
+            "b_right"
+          ]
+        }
+      },
+      "slot_center_separation_y_m": 0.29799982665804203,
+      "naming": "a is fixed-display left cluster; *_left precedes *_right in display x",
+      "visual_marker": false,
+      "scene_profile": "ordinary",
+      "background_tiles": {}
+    },
+    "faces": {
+      "incoming": "bamboo3",
+      "a_left": "bamboo1",
+      "a_right": "bamboo5",
+      "b_left": "bamboo4",
+      "b_right": "bamboo2"
+    },
+    "language": "Pick up the isolated loose 3-bamboo tile and insert it upright between the 4-bamboo and 2-bamboo tiles. Leave the target neighbors where they are as far as insertion permits. Withdraw the open gripper and keep the inserted tile seated. Keep the other pair and background tiles upright and in place.",
+    "end_condition": "insert_withdraw",
+    "domain": "bamboo",
+    "box_permission": "none",
+    "background_count": 0,
+    "row_stagger": false,
+    "protected": [
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right"
+    ],
+    "stage_sequence": [
+      "pick",
+      "transport",
+      "insert",
+      "withdraw"
+    ],
+    "conditional_stages": [],
+    "preflight": {
+      "gap_m": 0.0649591550058776,
+      "calibrated_held_width_m": 0.030765515196627635,
+      "pickup_separating_axis_margin_m": 0.12791124572262821,
+      "centered_side_gap_m": 0.017096819904624985,
+      "depth_stagger_m": 0,
+      "flanked_pick": false,
+      "opening_required": false,
+      "upright": true,
+      "background_bodies": 0,
+      "sensor_time_s": 0.5000000000000003
+    },
+    "reset": "evaluation/fixtures_reserved/test/native-vlm-test_reserved-003/reset.npz"
+  }
+]

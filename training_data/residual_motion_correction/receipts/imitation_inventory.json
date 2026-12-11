@@ -1,0 +1,118 @@
+{
+  "retained": {
+    "train": {
+      "steps": 441,
+      "families": 8,
+      "episodes": 8,
+      "by_source": {
+        "geometric_imitation": 441
+      }
+    },
+    "validation": {
+      "steps": 224,
+      "families": 3,
+      "episodes": 3,
+      "by_source": {
+        "geometric_imitation": 224
+      }
+    }
+  },
+  "ignored_episodes": [],
+  "intervention_roots": 0,
+  "contrasting_intervention_roots": 0,
+  "input_receipts": {
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/geometry_fit_manifest.json": {
+      "bytes": 4775,
+      "crc32": "430ab35d"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-013-a/outcome.json": {
+      "bytes": 5841,
+      "crc32": "6bc49045"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-014-a/outcome.json": {
+      "bytes": 5789,
+      "crc32": "9bb27052"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-015-a/outcome.json": {
+      "bytes": 5755,
+      "crc32": "ce38a14f"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-016-a/outcome.json": {
+      "bytes": 5748,
+      "crc32": "b49350c0"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-017-a/outcome.json": {
+      "bytes": 5758,
+      "crc32": "1997aefc"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-018-a/outcome.json": {
+      "bytes": 5792,
+      "crc32": "ebc28c5b"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-019-a/outcome.json": {
+      "bytes": 5802,
+      "crc32": "8b9632d8"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-train-020-a/outcome.json": {
+      "bytes": 5747,
+      "crc32": "c79b9658"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-004-a/outcome.json": {
+      "bytes": 5789,
+      "crc32": "4370a5b1"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-005-a/outcome.json": {
+      "bytes": 5785,
+      "crc32": "14fb82ad"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-034-a/outcome.json": {
+      "bytes": 5787,
+      "crc32": "cc3bab74"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-013-a/tuples.jsonl": {
+      "bytes": 43595,
+      "crc32": "b965ea71"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-014-a/tuples.jsonl": {
+      "bytes": 105702,
+      "crc32": "e9f49667"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-015-a/tuples.jsonl": {
+      "bytes": 86461,
+      "crc32": "fb8ac4e7"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-016-a/tuples.jsonl": {
+      "bytes": 106065,
+      "crc32": "00ad519e"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-017-a/tuples.jsonl": {
+      "bytes": 56001,
+      "crc32": "baf538d9"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-018-a/tuples.jsonl": {
+      "bytes": 37393,
+      "crc32": "111f0e97"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-019-a/tuples.jsonl": {
+      "bytes": 106247,
+      "crc32": "7e47e1da"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-train-020-a/tuples.jsonl": {
+      "bytes": 43080,
+      "crc32": "978a8df3"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-004-a/tuples.jsonl": {
+      "bytes": 94506,
+      "crc32": "85bc8e39"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-005-a/tuples.jsonl": {
+      "bytes": 94876,
+      "crc32": "be23371a"
+    },
+    "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-034-a/tuples.jsonl": {
+      "bytes": 113854,
+      "crc32": "c85b3412"
+    }
+  },
+  "development_or_test_gradient_rows": 0
+}

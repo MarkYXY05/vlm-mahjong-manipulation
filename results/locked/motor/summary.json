@@ -1,0 +1,54 @@
+{
+  "handoff_revision": "23f2a9952ad987ec67964949cc6085e39bd2a8c0",
+  "base": "pi05_libero",
+  "adaptation": "OpenPI LoRA, Gemma 2B rank 16 and action expert rank 32",
+  "source": {
+    "teacher_trajectories": 28,
+    "teacher_windows": 14852,
+    "branch_windows": 2032,
+    "branch_starts": 588,
+    "source_sampling": "50:50",
+    "window_count": 16884
+  },
+  "training": {
+    "updates": 3000,
+    "batch_size": 1,
+    "checkpoint": "pi05-mahjong-lora-adapter-3000.zip",
+    "gpu": "NVIDIA GeForce RTX 4080",
+    "elapsed_seconds": 901.0,
+    "peak_total_gpu_memory_mib": 11008,
+    "average_logged_loss_first_100": 0.03785,
+    "average_logged_loss_last_100": 0.01875,
+    "checkpoint_step": 2999
+  },
+  "test_a_ft": {
+    "stable_insertion": 0,
+    "complete_order": 0,
+    "episodes": 15,
+    "median_wall_seconds": 29.71
+  },
+  "test_a_frozen": {
+    "stable_insertion": 0,
+    "complete_order": 0,
+    "episodes": 15,
+    "median_wall_seconds": 31.47
+  },
+  "validation_a_ft": {
+    "stable_insertion": 0,
+    "complete_order": 0,
+    "episodes": 9,
+    "median_wall_seconds": 27.7
+  },
+  "paired_stable_insertion": {
+    "aft_only": 0,
+    "frozen_only": 0,
+    "both": 0,
+    "neither": 15
+  },
+  "paired_complete_order": {
+    "aft_only": 0,
+    "frozen_only": 0,
+    "both": 0,
+    "neither": 15
+  }
+}

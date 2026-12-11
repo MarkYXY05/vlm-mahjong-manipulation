@@ -1,0 +1,17 @@
+case,lift,transport,released,seated_and_released_ever,stable_insertion,successful_placement,scoring
+pickup-validation-01-1,True,True,True,False,False,False,native replay
+pickup-validation-02-1,True,False,False,False,False,False,native replay
+pickup-validation-03-1,False,False,False,,False,False,no recorded lift
+pickup-validation-04-1,False,False,False,,False,False,no recorded lift
+pickup-validation-05-1,True,True,False,False,False,False,native replay
+pickup-validation-06-1,True,True,False,False,False,False,native replay
+pickup-validation-07-1,True,True,False,False,False,False,native replay
+pickup-validation-08-1,True,True,True,False,False,False,native replay
+pickup-validation-09-1,False,False,False,,False,False,no recorded lift
+pickup-validation-10-1,True,True,True,False,False,False,native replay
+pickup-validation-11-1,True,False,False,False,False,False,native replay
+pickup-validation-12-1,False,False,False,,False,False,no recorded lift
+pickup-validation-13-1,False,False,False,,False,False,no recorded lift
+pickup-validation-14-1,True,True,False,False,False,False,native replay
+pickup-validation-15-1,False,False,False,,False,False,no recorded lift
+pickup-validation-16-1,False,False,False,,False,False,no recorded lift

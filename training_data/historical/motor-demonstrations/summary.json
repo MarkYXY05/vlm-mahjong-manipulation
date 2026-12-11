@@ -1,0 +1,32 @@
+{
+  "registered": 100,
+  "completed": 100,
+  "accepted": 76,
+  "rejected": 24,
+  "accepted_by_split": {
+    "train": 63,
+    "validation": 13
+  },
+  "accepted_families_by_split": {
+    "train": 38,
+    "validation": 9,
+    "development": 0
+  },
+  "windows_by_split": {
+    "train": 7749,
+    "validation": 1599,
+    "development": 0
+  },
+  "accepted_control_steps": 21432,
+  "collection_wall_seconds": 7337.205,
+  "failed_gates": {
+    "quiet": 24
+  },
+  "protocol_sha256": "d43be7b0b870e069bc8e987e6e03d3e4aa60fa052a7bca348aa58f2fce217946",
+  "exports_sha256": {
+    "demonstrations.hdf5": "f1e41f3e80fce7a1fb2b82a13ee6364f83f4c304c514a9cb9998a414b84299cc",
+    "train_windows.npz": "bad02540913a7cc244b3e6844a62f2d99c7300ab3ea0cd9a1430b66c7b276761",
+    "validation_windows.npz": "2d6a1cba100c6cc74d7e7b8930b266dc285dc6808d4b0992e2b6778b403c1d52"
+  },
+  "validation": "All recorded traces rescored; action/observation shapes, timing, rotations, hashes and family assignments checked. Every eligible episode replayed."
+}

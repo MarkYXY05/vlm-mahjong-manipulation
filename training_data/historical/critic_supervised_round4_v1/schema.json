@@ -1,0 +1,552 @@
+{
+  "contract": {
+    "feature_names": [
+      "left_pos_x",
+      "left_pos_y",
+      "left_pos_z",
+      "left_quat_w",
+      "left_quat_x",
+      "left_quat_y",
+      "left_quat_z",
+      "left_vel_x",
+      "left_vel_y",
+      "left_vel_z",
+      "left_omega_x",
+      "left_omega_y",
+      "left_omega_z",
+      "right_pos_x",
+      "right_pos_y",
+      "right_pos_z",
+      "right_quat_w",
+      "right_quat_x",
+      "right_quat_y",
+      "right_quat_z",
+      "right_vel_x",
+      "right_vel_y",
+      "right_vel_z",
+      "right_omega_x",
+      "right_omega_y",
+      "right_omega_z",
+      "incoming_pos_x",
+      "incoming_pos_y",
+      "incoming_pos_z",
+      "incoming_quat_w",
+      "incoming_quat_x",
+      "incoming_quat_y",
+      "incoming_quat_z",
+      "incoming_vel_x",
+      "incoming_vel_y",
+      "incoming_vel_z",
+      "incoming_omega_x",
+      "incoming_omega_y",
+      "incoming_omega_z",
+      "eef_pos_x",
+      "eef_pos_y",
+      "eef_pos_z",
+      "eef_quat_x",
+      "eef_quat_y",
+      "eef_quat_z",
+      "eef_quat_w",
+      "arm_qpos_0",
+      "arm_qpos_1",
+      "arm_qpos_2",
+      "arm_qpos_3",
+      "arm_qpos_4",
+      "arm_qpos_5",
+      "arm_qpos_6",
+      "arm_qvel_0",
+      "arm_qvel_1",
+      "arm_qvel_2",
+      "arm_qvel_3",
+      "arm_qvel_4",
+      "arm_qvel_5",
+      "arm_qvel_6",
+      "finger_qpos_left",
+      "finger_qpos_right",
+      "gripper_target_left",
+      "gripper_target_right",
+      "gap_center_x",
+      "gap_center_y",
+      "gap_row_x",
+      "gap_row_y",
+      "gap_width_m",
+      "table_height_m",
+      "left_activation_pos_x",
+      "left_activation_pos_y",
+      "left_activation_pos_z",
+      "left_activation_quat_w",
+      "left_activation_quat_x",
+      "left_activation_quat_y",
+      "left_activation_quat_z",
+      "right_activation_pos_x",
+      "right_activation_pos_y",
+      "right_activation_pos_z",
+      "right_activation_quat_w",
+      "right_activation_quat_x",
+      "right_activation_quat_y",
+      "right_activation_quat_z",
+      "prior_peak_m_left",
+      "prior_peak_m_right",
+      "prior_peak_deg_left",
+      "prior_peak_deg_right",
+      "stage_pregrasp",
+      "stage_held",
+      "stage_insertion",
+      "preserve_left",
+      "preserve_right"
+    ],
+    "conditions": [
+      "preserve_left",
+      "preserve_right"
+    ],
+    "action_shape": [
+      8,
+      7
+    ],
+    "generator_id": "mahjong_insertion_rbf_residual_v1",
+    "label_version": "upright_branch_v1",
+    "action_source": "controller_prefix"
+  },
+  "exported_archive_fields": [
+    "context",
+    "context_names",
+    "controller_prefix",
+    "noise_seeds",
+    "violation",
+    "active_mask",
+    "progress",
+    "useful",
+    "generator_id",
+    "label_version"
+  ],
+  "input_fields": [
+    "context",
+    "context_names",
+    "controller_prefix",
+    "active_mask"
+  ],
+  "target_only_fields": [
+    "progress",
+    "violation",
+    "useful"
+  ],
+  "provenance_only_fields": [
+    "noise_seeds",
+    "generator_id",
+    "label_version"
+  ],
+  "original_archive_schemas": {
+    "crc32-769649c8": {
+      "t": {
+        "shape": [
+          8,
+          351
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "center_xyz": {
+        "shape": [
+          8,
+          351,
+          3
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "body_xyz": {
+        "shape": [
+          8,
+          351,
+          3,
+          3
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "body_quat_wxyz": {
+        "shape": [
+          8,
+          351,
+          3,
+          4
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "bottom_z": {
+        "shape": [
+          8,
+          351
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "top_z": {
+        "shape": [
+          8,
+          351
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "tilt_deg": {
+        "shape": [
+          8,
+          351
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "heading_error_deg": {
+        "shape": [
+          8,
+          351
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "gap_clearances_m": {
+        "shape": [
+          8,
+          351,
+          2
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "centering_error_m": {
+        "shape": [
+          8,
+          351,
+          2
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "speed_m_s": {
+        "shape": [
+          8,
+          351
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "angular_speed_rad_s": {
+        "shape": [
+          8,
+          351
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "pad_contacts": {
+        "shape": [
+          8,
+          351,
+          2
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "robot_target": {
+        "shape": [
+          8,
+          351
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "table_target": {
+        "shape": [
+          8,
+          351
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "target_neighbor": {
+        "shape": [
+          8,
+          351,
+          2
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "robot_neighbor": {
+        "shape": [
+          8,
+          351,
+          2
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "neighbor_displacement_m": {
+        "shape": [
+          8,
+          351,
+          2
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "neighbor_rotation_deg": {
+        "shape": [
+          8,
+          351,
+          2
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "pad_spacing_m": {
+        "shape": [
+          8,
+          351
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "eef_xyz": {
+        "shape": [
+          8,
+          351,
+          3
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "physics": {
+        "shape": [
+          8,
+          351,
+          58
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "commands": {
+        "shape": [
+          8,
+          14,
+          7
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "gripper_integrator": {
+        "shape": [
+          8,
+          15,
+          2
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "progress": {
+        "shape": [
+          8
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "useful": {
+        "shape": [
+          8
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "safe_useful": {
+        "shape": [
+          8
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "violation": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "prefix_progress": {
+        "shape": [
+          8
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "prefix_useful": {
+        "shape": [
+          8
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "prefix_safe_useful": {
+        "shape": [
+          8
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "prefix_violation": {
+        "shape": [
+          8,
+          2
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "robot0_eef_pos": {
+        "shape": [
+          2,
+          3
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "robot0_eef_quat": {
+        "shape": [
+          2,
+          4
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "robot0_gripper_qpos": {
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "context": {
+        "shape": [
+          93
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "context_names": {
+        "shape": [
+          93
+        ],
+        "dtype": "<U23",
+        "fortran_order": false
+      },
+      "active_mask": {
+        "shape": [
+          2
+        ],
+        "dtype": "|b1",
+        "fortran_order": false
+      },
+      "noise_seeds": {
+        "shape": [
+          8
+        ],
+        "dtype": "<i8",
+        "fortran_order": false
+      },
+      "native_prefix": {
+        "shape": [
+          8,
+          8,
+          10
+        ],
+        "dtype": "<f4",
+        "fortran_order": false
+      },
+      "controller_prefix": {
+        "shape": [
+          8,
+          8,
+          7
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "prior_peak_m": {
+        "shape": [
+          2
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "prior_peak_deg": {
+        "shape": [
+          2
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "activation_pos": {
+        "shape": [
+          3,
+          3
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "activation_quat_wxyz": {
+        "shape": [
+          3,
+          4
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "root_physics": {
+        "shape": [
+          58
+        ],
+        "dtype": "<f8",
+        "fortran_order": false
+      },
+      "generator_id": {
+        "shape": [],
+        "dtype": "<U33",
+        "fortran_order": false
+      },
+      "generator_checkpoint_crc32": {
+        "shape": [],
+        "dtype": "<U8",
+        "fortran_order": false
+      },
+      "label_version": {
+        "shape": [],
+        "dtype": "<U17",
+        "fortran_order": false
+      },
+      "preparation_id": {
+        "shape": [],
+        "dtype": "<U24",
+        "fortran_order": false
+      },
+      "preparation_source_crc32": {
+        "shape": [],
+        "dtype": "<U8",
+        "fortran_order": false
+      },
+      "preparation_config_crc32": {
+        "shape": [],
+        "dtype": "<U8",
+        "fortran_order": false
+      }
+    }
+  },
+  "units": {
+    "controller_prefix": "[K=8, H=8, D=7]: absolute world XYZ metres, absolute rotation vector radians, gripper command. 20 Hz controls. Not relative deltas, not DP rot6d.",
+    "context": "93 pre-action structured-state coordinates; exact feature order in context_names and critic_feature_schema.json. Simulator geometry is available to this critic.",
+    "progress": "Clipped seat-distance improvement / 0.1 m over prefix + settling; no completion bonus.",
+    "violation": "Left/right protection labels including activation-to-root prior peaks; original upright_branch_v1.",
+    "useful": "Realized short-prefix usefulness; never a predictor input and not full release success."
+  }
+}

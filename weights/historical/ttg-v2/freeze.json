@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-27T07:23:12.115705+00:00",
+  "models": {
+    "motor": {
+      "step": 2100,
+      "parameters": 177785,
+      "training_seed": 7187,
+      "file": "motor_pilot.pt",
+      "bytes": 726356
+    },
+    "critic": {
+      "step": 1300,
+      "parameters": 160162,
+      "training_seed": 7193,
+      "file": "critic_pilot.pt",
+      "bytes": 648342
+    }
+  },
+  "control_rule": "Six draws; first, geometry, lambda0, lambda1; 12-step execution, three replans at each release",
+  "holdout_boards": [
+    240000,
+    240047
+  ],
+  "held_programs": [
+    "back_blue",
+    "front_gold"
+  ]
+}

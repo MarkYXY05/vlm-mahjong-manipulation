@@ -1,0 +1,8 @@
+FROM python:3.8-slim-bookworm
+RUN apt-get update && apt-get install -y --no-install-recommends git gcc g++ make linux-libc-dev libosmesa6 libgl1 libglib2.0-0 libglfw3 && rm -rf /var/lib/apt/lists/*
+COPY requirements-simulation.txt /tmp/requirements.txt
+RUN pip install --no-cache-dir 'pip<25.1' 'setuptools<70' wheel && pip install --no-cache-dir -r /tmp/requirements.txt msgpack==1.1.1 websockets==13.1 && pip install --no-cache-dir torch==1.11.0+cpu torchvision==0.12.0+cpu --extra-index-url https://download.pytorch.org/whl/cpu
+RUN git init /opt/LIBERO && git -C /opt/LIBERO fetch --depth=1 https://github.com/Lifelong-Robot-Learning/LIBERO.git f78abd68ee283de9f9be3c8f7e2a9ad60246e95c && git -C /opt/LIBERO checkout --detach FETCH_HEAD
+RUN git init /opt/openpi && git -C /opt/openpi fetch --depth=1 https://github.com/Physical-Intelligence/openpi.git 215abfb217dbac7d5f1273282331b9b1866c0479 && git -C /opt/openpi checkout FETCH_HEAD -- packages/openpi-client
+ENV LIBERO_CONFIG_PATH=/opt/libero_config PYTHONPATH=/opt/LIBERO:/opt/openpi/packages/openpi-client/src
+RUN mkdir -p /opt/libero_config && printf 'benchmark_root: /opt/LIBERO/libero/libero\nbddl_files: /opt/LIBERO/libero/libero/bddl_files\ninit_states: /opt/LIBERO/libero/libero/init_files\ndatasets: /opt/LIBERO/datasets\nassets: /opt/LIBERO/libero/libero/assets\n' > /opt/libero_config/config.yaml

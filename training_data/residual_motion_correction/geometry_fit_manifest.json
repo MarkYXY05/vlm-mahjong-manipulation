@@ -1,0 +1,115 @@
+{
+  "schema": "grasp_residual_motion_correction_dataset_v1",
+  "episodes": [
+    {
+      "family_id": "two-slot-train-013",
+      "episode_id": "geometry/two-slot-train-013-a",
+      "split": "train",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-train-013-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-train-013-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-train-014",
+      "episode_id": "geometry/two-slot-train-014-a",
+      "split": "train",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-train-014-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-train-014-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-train-015",
+      "episode_id": "geometry/two-slot-train-015-a",
+      "split": "train",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-train-015-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-train-015-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-train-016",
+      "episode_id": "geometry/two-slot-train-016-a",
+      "split": "train",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-train-016-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-train-016-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-train-017",
+      "episode_id": "geometry/two-slot-train-017-a",
+      "split": "train",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-train-017-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-train-017-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-train-018",
+      "episode_id": "geometry/two-slot-train-018-a",
+      "split": "train",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-train-018-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-train-018-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-train-019",
+      "episode_id": "geometry/two-slot-train-019-a",
+      "split": "train",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-train-019-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-train-019-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-train-020",
+      "episode_id": "geometry/two-slot-train-020-a",
+      "split": "train",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-train-020-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-train-020-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-validation-004",
+      "episode_id": "geometry/two-slot-validation-004-a",
+      "split": "validation",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-validation-004-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-validation-004-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-validation-005",
+      "episode_id": "geometry/two-slot-validation-005-a",
+      "split": "validation",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-validation-005-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-validation-005-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-validation-034",
+      "episode_id": "geometry/two-slot-validation-034-a",
+      "split": "validation",
+      "source_kind": "geometric_imitation",
+      "root_id": null,
+      "branch_id": null,
+      "tuples": "episodes/geometry/two-slot-validation-034-a/tuples.jsonl",
+      "outcome": "episodes/geometry/two-slot-validation-034-a/outcome.json"
+    }
+  ]
+}

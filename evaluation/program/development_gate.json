@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "auth_mode": "chatgpt",
+  "model": "gpt-6.2-astra",
+  "reasoning": "high"
+}

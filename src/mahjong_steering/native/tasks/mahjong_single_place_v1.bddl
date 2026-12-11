@@ -1,0 +1,17 @@
+(define (problem LIBERO_Mahjong_Manipulation)
+  (:domain robosuite)
+  (:language Place the loose mahjong tile on the marked spot)
+  (:regions
+    (incoming_start (:target main_table) (:ranges ((-0.100001000 -0.180001000 -0.099999000 -0.179999000))) (:rgba (0 0 0 0)))
+    (target_region (:target main_table) (:ranges ((-0.030000000 0.080000000 0.030000000 0.160000000))) (:rgba (0.10 0.55 0.85 0.35)))
+  )
+  (:fixtures main_table - table)
+  (:objects
+    incoming - mahjong_tile
+  )
+  (:obj_of_interest incoming)
+  (:init
+    (On incoming main_table_incoming_start)
+  )
+  (:goal (And (On incoming main_table_target_region)))
+)

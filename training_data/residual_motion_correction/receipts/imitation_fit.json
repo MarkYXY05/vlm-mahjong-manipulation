@@ -1,0 +1,439 @@
+{
+  "schema": "grasp_residual_fit_nov29_v1",
+  "created_utc": "2026-11-29T19:19:06.341861+00:00",
+  "mode": "imitation",
+  "variant": "B",
+  "recipe": {
+    "seed": 291129,
+    "epochs": 250,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "smooth_l1_beta_native": 0.1,
+    "gradient_clip_norm": 1.0,
+    "threads": 1,
+    "selection": "earliest minimum family-weighted validation SmoothL1, or fixed final epoch when no validation exists",
+    "feature_scale_floor": [
+      0.001,
+      0.001,
+      0.001,
+      0.01,
+      0.01,
+      0.02,
+      0.02,
+      0.1
+    ]
+  },
+  "dataset": {
+    "retained": {
+      "train": {
+        "steps": 441,
+        "families": 8,
+        "episodes": 8,
+        "by_source": {
+          "geometric_imitation": 441
+        }
+      },
+      "validation": {
+        "steps": 224,
+        "families": 3,
+        "episodes": 3,
+        "by_source": {
+          "geometric_imitation": 224
+        }
+      }
+    },
+    "ignored_episodes": [],
+    "intervention_roots": 0,
+    "contrasting_intervention_roots": 0,
+    "input_receipts": {
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/geometry_fit_manifest.json": {
+        "bytes": 4775,
+        "crc32": "430ab35d"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-013-a/outcome.json": {
+        "bytes": 5841,
+        "crc32": "6bc49045"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-014-a/outcome.json": {
+        "bytes": 5789,
+        "crc32": "9bb27052"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-015-a/outcome.json": {
+        "bytes": 5755,
+        "crc32": "ce38a14f"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-016-a/outcome.json": {
+        "bytes": 5748,
+        "crc32": "b49350c0"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-017-a/outcome.json": {
+        "bytes": 5758,
+        "crc32": "1997aefc"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-018-a/outcome.json": {
+        "bytes": 5792,
+        "crc32": "ebc28c5b"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-019-a/outcome.json": {
+        "bytes": 5802,
+        "crc32": "8b9632d8"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-train-020-a/outcome.json": {
+        "bytes": 5747,
+        "crc32": "c79b9658"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-004-a/outcome.json": {
+        "bytes": 5789,
+        "crc32": "4370a5b1"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-005-a/outcome.json": {
+        "bytes": 5785,
+        "crc32": "14fb82ad"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-034-a/outcome.json": {
+        "bytes": 5787,
+        "crc32": "cc3bab74"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-013-a/tuples.jsonl": {
+        "bytes": 43595,
+        "crc32": "b965ea71"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-014-a/tuples.jsonl": {
+        "bytes": 105702,
+        "crc32": "e9f49667"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-015-a/tuples.jsonl": {
+        "bytes": 86461,
+        "crc32": "fb8ac4e7"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-016-a/tuples.jsonl": {
+        "bytes": 106065,
+        "crc32": "00ad519e"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-017-a/tuples.jsonl": {
+        "bytes": 56001,
+        "crc32": "baf538d9"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-018-a/tuples.jsonl": {
+        "bytes": 37393,
+        "crc32": "111f0e97"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/original_disk/grasp_residual_nov29/episodes/geometry/two-slot-train-019-a/tuples.jsonl": {
+        "bytes": 106247,
+        "crc32": "7e47e1da"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-train-020-a/tuples.jsonl": {
+        "bytes": 43080,
+        "crc32": "978a8df3"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-004-a/tuples.jsonl": {
+        "bytes": 94506,
+        "crc32": "85bc8e39"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-005-a/tuples.jsonl": {
+        "bytes": 94876,
+        "crc32": "be23371a"
+      },
+      "Project/outputs/libero_mahjong_v1/gcp_resume_nov29/grasp_remaining/episodes/geometry/two-slot-validation-034-a/tuples.jsonl": {
+        "bytes": 113854,
+        "crc32": "c85b3412"
+      }
+    },
+    "development_or_test_gradient_rows": 0
+  },
+  "magnitude": {
+    "units": "m",
+    "uncapped_teacher_residual_norm": {
+      "p50": 0.013382504828485119,
+      "p90": 0.020167646954436742,
+      "p99": 0.023591335309614898,
+      "max": 0.02473912247108735,
+      "exact_zero_steps": 27
+    }
+  },
+  "conventions": {
+    "features": [
+      "pad_minus_vlm_x_m",
+      "pad_minus_vlm_y_m",
+      "pad_minus_vlm_z_m",
+      "pad_velocity_x_m_s",
+      "pad_velocity_y_m_s",
+      "pi_command_x_native",
+      "pi_command_y_native",
+      "pi_gripper_native"
+    ],
+    "coordinates": "fixed native table/world axes",
+    "sample_time": "immediately before executing this motor control step",
+    "velocity": "current minus previous pre-action pad XY divided by actual elapsed seconds; first motor step zero",
+    "target": "episode's visually localized incoming top; no simulator object position",
+    "supervision": "same-step applied[:2] - proposed[:2], native controller input units",
+    "action": "add predicted native residual motion correction, cap its physical L2 norm, clip legal XY inputs",
+    "unchanged_channels": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "zero_residual": "exact raw proposed action passthrough",
+    "stage": "caller preserves existing GraspCorridor activation/exit; no geometric projection after residual"
+  },
+  "c_trigger": null,
+  "visual_encoder": null,
+  "models": {
+    "mlp512": {
+      "parameters": 268290,
+      "selected_epoch": 160,
+      "selection_used_validation": true,
+      "metrics": {
+        "train": {
+          "smooth_l1_native": 5.5745092019439156e-05,
+          "xy_rmse_mm": 0.2361039860978994,
+          "xy_mean_error_mm": [
+            0.0002955999883194005,
+            0.00021867317790204505
+          ],
+          "families": 8,
+          "episodes": 8,
+          "steps": 441,
+          "family_rmse_mm": {
+            "two-slot-train-013": 0.22035749633826493,
+            "two-slot-train-014": 0.24943092411262455,
+            "two-slot-train-015": 0.20328369895886844,
+            "two-slot-train-016": 0.20382477576306415,
+            "two-slot-train-017": 0.24398385565251016,
+            "two-slot-train-018": 0.3468661595981845,
+            "two-slot-train-019": 0.07950133253850439,
+            "two-slot-train-020": 0.2572042147171601
+          }
+        },
+        "validation": {
+          "smooth_l1_native": 9.503775359307826e-05,
+          "xy_rmse_mm": 0.3082819418396256,
+          "xy_mean_error_mm": [
+            -0.05307656022428779,
+            -0.008673304786114257
+          ],
+          "families": 3,
+          "episodes": 3,
+          "steps": 224,
+          "family_rmse_mm": {
+            "two-slot-validation-004": 0.24236163791850676,
+            "two-slot-validation-005": 0.4471919018931108,
+            "two-slot-validation-034": 0.16246078400620842
+          }
+        }
+      },
+      "checkpoint": {
+        "bytes": 997034,
+        "crc32": "bd164e3f"
+      },
+      "inference_reload_max_abs": 0.0,
+      "seconds": 1.6697352919727564
+    },
+    "mlp64": {
+      "parameters": 4866,
+      "selected_epoch": 250,
+      "selection_used_validation": true,
+      "metrics": {
+        "train": {
+          "smooth_l1_native": 9.904130433325582e-05,
+          "xy_rmse_mm": 0.3147082867594983,
+          "xy_mean_error_mm": [
+            -0.002521983520481732,
+            0.0007589563008929371
+          ],
+          "families": 8,
+          "episodes": 8,
+          "steps": 441,
+          "family_rmse_mm": {
+            "two-slot-train-013": 0.3316064398724163,
+            "two-slot-train-014": 0.3462867393227217,
+            "two-slot-train-015": 0.2754986976325694,
+            "two-slot-train-016": 0.23185141161621678,
+            "two-slot-train-017": 0.37287048819051405,
+            "two-slot-train-018": 0.4312177067580712,
+            "two-slot-train-019": 0.12958033787764783,
+            "two-slot-train-020": 0.3017056914111596
+          }
+        },
+        "validation": {
+          "smooth_l1_native": 0.00014212630352110952,
+          "xy_rmse_mm": 0.3769964288962669,
+          "xy_mean_error_mm": [
+            -0.025817005801586343,
+            -0.007625880249153558
+          ],
+          "families": 3,
+          "episodes": 3,
+          "steps": 224,
+          "family_rmse_mm": {
+            "two-slot-validation-004": 0.38109693648155507,
+            "two-slot-validation-005": 0.49074849620758515,
+            "two-slot-validation-034": 0.20077340629670393
+          }
+        }
+      },
+      "checkpoint": {
+        "bytes": 21431,
+        "crc32": "ad9c24f5"
+      },
+      "inference_reload_max_abs": 0.0,
+      "seconds": 0.4129971251823008
+    },
+    "mlp128": {
+      "parameters": 17922,
+      "selected_epoch": 250,
+      "selection_used_validation": true,
+      "metrics": {
+        "train": {
+          "smooth_l1_native": 8.106394329616287e-05,
+          "xy_rmse_mm": 0.28471730588067284,
+          "xy_mean_error_mm": [
+            -0.002233348058257,
+            0.00014506173747131864
+          ],
+          "families": 8,
+          "episodes": 8,
+          "steps": 441,
+          "family_rmse_mm": {
+            "two-slot-train-013": 0.2844005938728341,
+            "two-slot-train-014": 0.28176885673178265,
+            "two-slot-train-015": 0.282548288482371,
+            "two-slot-train-016": 0.2535048209602628,
+            "two-slot-train-017": 0.3435485428831453,
+            "two-slot-train-018": 0.3619132409862498,
+            "two-slot-train-019": 0.11144835995232764,
+            "two-slot-train-020": 0.28759069160119377
+          }
+        },
+        "validation": {
+          "smooth_l1_native": 0.00012371091284201432,
+          "xy_rmse_mm": 0.35172562304739957,
+          "xy_mean_error_mm": [
+            -0.015543558996798849,
+            -0.0017212745657054008
+          ],
+          "families": 3,
+          "episodes": 3,
+          "steps": 224,
+          "family_rmse_mm": {
+            "two-slot-validation-004": 0.3220917993346419,
+            "two-slot-validation-005": 0.487875718503831,
+            "two-slot-validation-034": 0.17136772689158192
+          }
+        }
+      },
+      "checkpoint": {
+        "bytes": 69393,
+        "crc32": "05fba17a"
+      },
+      "inference_reload_max_abs": 0.0,
+      "seconds": 0.5370942500885576
+    },
+    "linear8": {
+      "parameters": 18,
+      "selected_epoch": 250,
+      "selection_used_validation": true,
+      "metrics": {
+        "train": {
+          "smooth_l1_native": 0.0009746356671488046,
+          "xy_rmse_mm": 0.9872363862303525,
+          "xy_mean_error_mm": [
+            -0.7473435638257294,
+            -2.016714257157171e-06
+          ],
+          "families": 8,
+          "episodes": 8,
+          "steps": 441,
+          "family_rmse_mm": {
+            "two-slot-train-013": 0.6654233572468846,
+            "two-slot-train-014": 1.1459067842861075,
+            "two-slot-train-015": 0.8196266980445446,
+            "two-slot-train-016": 1.102301563438774,
+            "two-slot-train-017": 1.0319724085058106,
+            "two-slot-train-018": 1.0729071626991669,
+            "two-slot-train-019": 1.0509058279979437,
+            "two-slot-train-020": 0.9131474710139689
+          }
+        },
+        "validation": {
+          "smooth_l1_native": 0.0014500507138041354,
+          "xy_rmse_mm": 1.2041805204614848,
+          "xy_mean_error_mm": [
+            -1.0387962926394927,
+            -0.15980392213941688
+          ],
+          "families": 3,
+          "episodes": 3,
+          "steps": 224,
+          "family_rmse_mm": {
+            "two-slot-validation-004": 1.1112234737929212,
+            "two-slot-validation-005": 1.2728860511574107,
+            "two-slot-validation-034": 1.2227410476618361
+          }
+        }
+      },
+      "checkpoint": {
+        "bytes": 2486,
+        "crc32": "02c673c3"
+      },
+      "inference_reload_max_abs": 0.0,
+      "seconds": 0.21530295815318823
+    },
+    "fixed_bias": {
+      "parameters": 2,
+      "selected_epoch": 250,
+      "selection_used_validation": true,
+      "metrics": {
+        "train": {
+          "smooth_l1_native": 0.040386072582247454,
+          "xy_rmse_mm": 7.108673989616824,
+          "xy_mean_error_mm": [
+            -1.2886333603406825,
+            -0.0005290145873640561
+          ],
+          "families": 8,
+          "episodes": 8,
+          "steps": 441,
+          "family_rmse_mm": {
+            "two-slot-train-013": 6.256671899469755,
+            "two-slot-train-014": 9.069041621224622,
+            "two-slot-train-015": 6.047299275676857,
+            "two-slot-train-016": 7.561530245848981,
+            "two-slot-train-017": 6.862388760687939,
+            "two-slot-train-018": 6.08394743076547,
+            "two-slot-train-019": 7.955617808517052,
+            "two-slot-train-020": 6.459666337613813
+          }
+        },
+        "validation": {
+          "smooth_l1_native": 0.043878683484013956,
+          "xy_rmse_mm": 7.536877165030776,
+          "xy_mean_error_mm": [
+            -3.388586810189496,
+            -0.8357609669937712
+          ],
+          "families": 3,
+          "episodes": 3,
+          "steps": 224,
+          "family_rmse_mm": {
+            "two-slot-validation-004": 8.989416948824488,
+            "two-slot-validation-005": 7.255727207030855,
+            "two-slot-validation-034": 6.079338600507982
+          }
+        }
+      },
+      "checkpoint": {
+        "bytes": 2189,
+        "crc32": "2d8ecbbe"
+      },
+      "inference_reload_max_abs": 0.0,
+      "seconds": 0.20217474992386997
+    }
+  },
+  "scope": "Supervised real-command fit, not evidence of closed-loop grasp improvement",
+  "normalization": "training rows only; frozen initializer normalization for outcome/C refinement",
+  "training_weights": "equal families; within each family equal available source pools, equal episodes per pool, equal retained steps per episode",
+  "seconds": 3.673232417088002
+}

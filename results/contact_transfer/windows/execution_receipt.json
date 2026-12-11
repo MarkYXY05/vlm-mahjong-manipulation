@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-29T20:15:37.140746+00:00",
+  "connection": "existing localhost IAP port 18367",
+  "runtime": "existing cs6758-xy-guide container",
+  "device": "CPU; CUDA_VISIBLE_DEVICES empty",
+  "exit_code": 0,
+  "physics_executed": false,
+  "actor_queried": false,
+  "vm_lifecycle_changed": false,
+  "model_mutated": false,
+  "source": {
+    "bytes": 10638,
+    "crc32": "d299becd"
+  },
+  "package": {
+    "bytes": 12269113,
+    "crc32": "e5df8465"
+  },
+  "scores": {
+    "bytes": 12221,
+    "crc32": "9b9cbc6b"
+  },
+  "compatibility_change": "torch.where scalar 1.0 replaced by same-dtype ones_like for Torch1.11; formula and weights unchanged"
+}

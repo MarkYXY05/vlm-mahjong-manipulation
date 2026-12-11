@@ -1,0 +1,96 @@
+{
+  "model": "critic",
+  "board_limit": 60,
+  "seed": 7193,
+  "steps": 1400,
+  "batch": 64,
+  "parameters": 160162,
+  "selected_step": 1300,
+  "validation_loss": 0.15205476502887905,
+  "train_rows": 2731,
+  "validation_rows": 1284,
+  "validation_history": [
+    {
+      "step": 1,
+      "validation_loss": 0.8519245944917202,
+      "elapsed_s": 0.2
+    },
+    {
+      "step": 100,
+      "validation_loss": 0.2587388753890991,
+      "elapsed_s": 2.89
+    },
+    {
+      "step": 200,
+      "validation_loss": 0.19109937944449484,
+      "elapsed_s": 5.37
+    },
+    {
+      "step": 300,
+      "validation_loss": 0.22479729424230754,
+      "elapsed_s": 7.3
+    },
+    {
+      "step": 400,
+      "validation_loss": 0.1981178296264261,
+      "elapsed_s": 9.0
+    },
+    {
+      "step": 500,
+      "validation_loss": 0.18754659581463784,
+      "elapsed_s": 10.55
+    },
+    {
+      "step": 600,
+      "validation_loss": 0.18538630090188235,
+      "elapsed_s": 12.08
+    },
+    {
+      "step": 700,
+      "validation_loss": 0.17653253336902708,
+      "elapsed_s": 13.28
+    },
+    {
+      "step": 800,
+      "validation_loss": 0.17387143499217927,
+      "elapsed_s": 14.47
+    },
+    {
+      "step": 900,
+      "validation_loss": 0.18372975394595414,
+      "elapsed_s": 15.65
+    },
+    {
+      "step": 1000,
+      "validation_loss": 0.16276064096018672,
+      "elapsed_s": 16.76
+    },
+    {
+      "step": 1100,
+      "validation_loss": 0.1617880390258506,
+      "elapsed_s": 17.9
+    },
+    {
+      "step": 1200,
+      "validation_loss": 0.157571776304394,
+      "elapsed_s": 19.06
+    },
+    {
+      "step": 1300,
+      "validation_loss": 0.15205476502887905,
+      "elapsed_s": 20.16
+    },
+    {
+      "step": 1400,
+      "validation_loss": 0.1594512207666412,
+      "elapsed_s": 21.38
+    }
+  ],
+  "teacher_context": true,
+  "device": "cpu",
+  "validation_progress_MAE": 0.06799664348363876,
+  "train_mean_progress_validation_MAE": 0.16612398624420166,
+  "object_risk_prevalence": 0.010714286006987095,
+  "object_risk_average_precision": 0.49913402538792584,
+  "train_positive_weight": 10.12182331085205
+}

@@ -1,0 +1,872 @@
+{
+  "version": "critic-supervised-round5-test-v1",
+  "exported_utc": "2026-11-14T03:36:03.779174+00:00",
+  "scope": "Already-open prefix test supervision; no fitting or new physical evaluation.",
+  "candidate_rows": 400,
+  "eligible_roots": 50,
+  "family_count": 25,
+  "family_membership": {
+    "train": [
+      "upright-pitch-126.68mm",
+      "upright-pitch-126.69mm",
+      "upright-pitch-127.89mm",
+      "upright-pitch-128.39mm",
+      "upright-pitch-129.32mm",
+      "upright-pitch-129.84mm",
+      "upright-pitch-130.13mm",
+      "upright-pitch-132.08mm",
+      "upright-pitch-133.01mm",
+      "upright-pitch-133.53mm",
+      "upright-pitch-133.80mm",
+      "upright-pitch-134.20mm",
+      "upright-pitch-135.44mm",
+      "upright-pitch-135.85mm",
+      "upright-pitch-136.80mm",
+      "upright-pitch-138.11mm",
+      "upright-pitch-138.75mm",
+      "upright-pitch-139.26mm",
+      "upright-pitch-140.21mm",
+      "upright-pitch-140.39mm",
+      "upright-pitch-141.38mm",
+      "upright-pitch-143.29mm",
+      "upright-pitch-143.49mm",
+      "upright-pitch-143.67mm"
+    ],
+    "validation": [
+      "upright-pitch-126.25mm",
+      "upright-pitch-126.34mm",
+      "upright-pitch-126.50mm",
+      "upright-pitch-130.52mm",
+      "upright-pitch-132.95mm",
+      "upright-pitch-133.51mm",
+      "upright-pitch-133.93mm",
+      "upright-pitch-134.48mm",
+      "upright-pitch-140.41mm",
+      "upright-pitch-140.63mm",
+      "upright-pitch-141.87mm",
+      "upright-pitch-142.43mm"
+    ],
+    "test": [
+      "upright-pitch-126.24mm",
+      "upright-pitch-126.99mm",
+      "upright-pitch-128.37mm",
+      "upright-pitch-128.86mm",
+      "upright-pitch-129.72mm",
+      "upright-pitch-129.97mm",
+      "upright-pitch-130.32mm",
+      "upright-pitch-132.75mm",
+      "upright-pitch-132.92mm",
+      "upright-pitch-133.31mm",
+      "upright-pitch-134.50mm",
+      "upright-pitch-134.93mm",
+      "upright-pitch-135.14mm",
+      "upright-pitch-135.35mm",
+      "upright-pitch-135.61mm",
+      "upright-pitch-137.73mm",
+      "upright-pitch-138.05mm",
+      "upright-pitch-138.19mm",
+      "upright-pitch-138.36mm",
+      "upright-pitch-140.23mm",
+      "upright-pitch-141.49mm",
+      "upright-pitch-142.20mm",
+      "upright-pitch-142.35mm",
+      "upright-pitch-143.86mm",
+      "upright-pitch-144.72mm"
+    ]
+  },
+  "train_validation_test_family_overlap": [],
+  "eligible_test_families": [
+    "upright-pitch-126.24mm",
+    "upright-pitch-126.99mm",
+    "upright-pitch-128.37mm",
+    "upright-pitch-128.86mm",
+    "upright-pitch-129.72mm",
+    "upright-pitch-129.97mm",
+    "upright-pitch-130.32mm",
+    "upright-pitch-132.75mm",
+    "upright-pitch-132.92mm",
+    "upright-pitch-133.31mm",
+    "upright-pitch-134.50mm",
+    "upright-pitch-134.93mm",
+    "upright-pitch-135.14mm",
+    "upright-pitch-135.35mm",
+    "upright-pitch-135.61mm",
+    "upright-pitch-137.73mm",
+    "upright-pitch-138.05mm",
+    "upright-pitch-138.19mm",
+    "upright-pitch-138.36mm",
+    "upright-pitch-140.23mm",
+    "upright-pitch-141.49mm",
+    "upright-pitch-142.20mm",
+    "upright-pitch-142.35mm",
+    "upright-pitch-143.86mm",
+    "upright-pitch-144.72mm"
+  ],
+  "splits": {
+    "test": 400
+  },
+  "source_study": "round5_loss_balance_01",
+  "source_archives_and_indices": {
+    "collection/r5p12624/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "8f252473"
+    },
+    "collection/r5p12624/left/insertion/branches.npz": {
+      "bytes": 2002729,
+      "crc32": "5d0360a2"
+    },
+    "collection/r5p12624/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "cdbccb17"
+    },
+    "collection/r5p12624/right/insertion/branches.npz": {
+      "bytes": 1993922,
+      "crc32": "e9227fdf"
+    },
+    "collection/r5p12699/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "390491a3"
+    },
+    "collection/r5p12699/left/insertion/branches.npz": {
+      "bytes": 2004162,
+      "crc32": "7b1dcdd6"
+    },
+    "collection/r5p12699/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "d8bc2445"
+    },
+    "collection/r5p12699/right/insertion/branches.npz": {
+      "bytes": 1993270,
+      "crc32": "b16ca0d9"
+    },
+    "collection/r5p12837/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "1ec0dd77"
+    },
+    "collection/r5p12837/left/insertion/branches.npz": {
+      "bytes": 1983274,
+      "crc32": "2ff5237c"
+    },
+    "collection/r5p12837/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "1c762158"
+    },
+    "collection/r5p12837/right/insertion/branches.npz": {
+      "bytes": 1932952,
+      "crc32": "8cc193b4"
+    },
+    "collection/r5p12886/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "c15e3448"
+    },
+    "collection/r5p12886/left/insertion/branches.npz": {
+      "bytes": 1957081,
+      "crc32": "6876332b"
+    },
+    "collection/r5p12886/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "9248abd9"
+    },
+    "collection/r5p12886/right/insertion/branches.npz": {
+      "bytes": 1935007,
+      "crc32": "1979b375"
+    },
+    "collection/r5p12972/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "08f738ee"
+    },
+    "collection/r5p12972/left/insertion/branches.npz": {
+      "bytes": 1932449,
+      "crc32": "e8d7a07e"
+    },
+    "collection/r5p12972/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "c3a81ac3"
+    },
+    "collection/r5p12972/right/insertion/branches.npz": {
+      "bytes": 1932890,
+      "crc32": "5b28eb39"
+    },
+    "collection/r5p12997/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "dd035295"
+    },
+    "collection/r5p12997/left/insertion/branches.npz": {
+      "bytes": 1990158,
+      "crc32": "e0c34b2b"
+    },
+    "collection/r5p12997/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "e009f570"
+    },
+    "collection/r5p12997/right/insertion/branches.npz": {
+      "bytes": 1937259,
+      "crc32": "41591bf1"
+    },
+    "collection/r5p13032/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "2ecc99da"
+    },
+    "collection/r5p13032/left/insertion/branches.npz": {
+      "bytes": 1967523,
+      "crc32": "bd2d08b3"
+    },
+    "collection/r5p13032/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "5d561250"
+    },
+    "collection/r5p13032/right/insertion/branches.npz": {
+      "bytes": 1924728,
+      "crc32": "f73398c1"
+    },
+    "collection/r5p13275/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "b381bd2d"
+    },
+    "collection/r5p13275/left/insertion/branches.npz": {
+      "bytes": 1899882,
+      "crc32": "66d3dc68"
+    },
+    "collection/r5p13275/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "6860ce13"
+    },
+    "collection/r5p13275/right/insertion/branches.npz": {
+      "bytes": 1920831,
+      "crc32": "ae5f43f1"
+    },
+    "collection/r5p13292/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "1cc83023"
+    },
+    "collection/r5p13292/left/insertion/branches.npz": {
+      "bytes": 1967243,
+      "crc32": "1b30b3db"
+    },
+    "collection/r5p13292/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "caf9b4bc"
+    },
+    "collection/r5p13292/right/insertion/branches.npz": {
+      "bytes": 1898142,
+      "crc32": "264e71ed"
+    },
+    "collection/r5p13331/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "e04c97f0"
+    },
+    "collection/r5p13331/left/insertion/branches.npz": {
+      "bytes": 1950918,
+      "crc32": "15db0517"
+    },
+    "collection/r5p13331/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "47ca8460"
+    },
+    "collection/r5p13331/right/insertion/branches.npz": {
+      "bytes": 1935676,
+      "crc32": "46dc96cf"
+    },
+    "collection/r5p13450/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "5f52c044"
+    },
+    "collection/r5p13450/left/insertion/branches.npz": {
+      "bytes": 1936659,
+      "crc32": "ae7fec08"
+    },
+    "collection/r5p13450/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "f69536cb"
+    },
+    "collection/r5p13450/right/insertion/branches.npz": {
+      "bytes": 1936408,
+      "crc32": "51ff6439"
+    },
+    "collection/r5p13493/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "05d73ddb"
+    },
+    "collection/r5p13493/left/insertion/branches.npz": {
+      "bytes": 1955137,
+      "crc32": "b691d44d"
+    },
+    "collection/r5p13493/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "54795672"
+    },
+    "collection/r5p13493/right/insertion/branches.npz": {
+      "bytes": 1921622,
+      "crc32": "346ac6ab"
+    },
+    "collection/r5p13514/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "cd6a96f7"
+    },
+    "collection/r5p13514/left/insertion/branches.npz": {
+      "bytes": 1937950,
+      "crc32": "059838c2"
+    },
+    "collection/r5p13514/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "c2efdff5"
+    },
+    "collection/r5p13514/right/insertion/branches.npz": {
+      "bytes": 1919907,
+      "crc32": "a8870b43"
+    },
+    "collection/r5p13535/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "9275529e"
+    },
+    "collection/r5p13535/left/insertion/branches.npz": {
+      "bytes": 1924492,
+      "crc32": "5ca0dc2d"
+    },
+    "collection/r5p13535/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "c3a8570f"
+    },
+    "collection/r5p13535/right/insertion/branches.npz": {
+      "bytes": 1860222,
+      "crc32": "12a1a4f2"
+    },
+    "collection/r5p13561/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "faa41f8c"
+    },
+    "collection/r5p13561/left/insertion/branches.npz": {
+      "bytes": 1905602,
+      "crc32": "83128169"
+    },
+    "collection/r5p13561/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "cd088e48"
+    },
+    "collection/r5p13561/right/insertion/branches.npz": {
+      "bytes": 1913525,
+      "crc32": "ee353ac6"
+    },
+    "collection/r5p13773/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "c11ea12b"
+    },
+    "collection/r5p13773/left/insertion/branches.npz": {
+      "bytes": 1897209,
+      "crc32": "63e40a95"
+    },
+    "collection/r5p13773/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "c5e45755"
+    },
+    "collection/r5p13773/right/insertion/branches.npz": {
+      "bytes": 1885706,
+      "crc32": "c2ff5f1a"
+    },
+    "collection/r5p13805/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "962635cd"
+    },
+    "collection/r5p13805/left/insertion/branches.npz": {
+      "bytes": 1935380,
+      "crc32": "fca56e5d"
+    },
+    "collection/r5p13805/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "7852c070"
+    },
+    "collection/r5p13805/right/insertion/branches.npz": {
+      "bytes": 1885398,
+      "crc32": "30b3a6e3"
+    },
+    "collection/r5p13819/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "23196d74"
+    },
+    "collection/r5p13819/left/insertion/branches.npz": {
+      "bytes": 1972850,
+      "crc32": "9e6c337a"
+    },
+    "collection/r5p13819/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "a9700460"
+    },
+    "collection/r5p13819/right/insertion/branches.npz": {
+      "bytes": 1969028,
+      "crc32": "0922a196"
+    },
+    "collection/r5p13836/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "33fb731d"
+    },
+    "collection/r5p13836/left/insertion/branches.npz": {
+      "bytes": 1946415,
+      "crc32": "a8eed77e"
+    },
+    "collection/r5p13836/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "6bc570e0"
+    },
+    "collection/r5p13836/right/insertion/branches.npz": {
+      "bytes": 1923962,
+      "crc32": "e3d6ab83"
+    },
+    "collection/r5p14023/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "91412955"
+    },
+    "collection/r5p14023/left/insertion/branches.npz": {
+      "bytes": 1966856,
+      "crc32": "be8de2f4"
+    },
+    "collection/r5p14023/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "8ca60ad2"
+    },
+    "collection/r5p14023/right/insertion/branches.npz": {
+      "bytes": 1885183,
+      "crc32": "3edf4109"
+    },
+    "collection/r5p14149/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "8a1bf96d"
+    },
+    "collection/r5p14149/left/insertion/branches.npz": {
+      "bytes": 1935703,
+      "crc32": "28bb9098"
+    },
+    "collection/r5p14149/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "a4db27a9"
+    },
+    "collection/r5p14149/right/insertion/branches.npz": {
+      "bytes": 1903964,
+      "crc32": "c7618f30"
+    },
+    "collection/r5p14220/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "72f116b2"
+    },
+    "collection/r5p14220/left/insertion/branches.npz": {
+      "bytes": 1951716,
+      "crc32": "d39b6581"
+    },
+    "collection/r5p14220/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "a60bfdc1"
+    },
+    "collection/r5p14220/right/insertion/branches.npz": {
+      "bytes": 1956179,
+      "crc32": "f30c9422"
+    },
+    "collection/r5p14235/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "19dd260a"
+    },
+    "collection/r5p14235/left/insertion/branches.npz": {
+      "bytes": 1891825,
+      "crc32": "2800e899"
+    },
+    "collection/r5p14235/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "b7e067b4"
+    },
+    "collection/r5p14235/right/insertion/branches.npz": {
+      "bytes": 1872513,
+      "crc32": "620e6f8e"
+    },
+    "collection/r5p14386/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "b58e5d71"
+    },
+    "collection/r5p14386/left/insertion/branches.npz": {
+      "bytes": 1930280,
+      "crc32": "1e7a1e5d"
+    },
+    "collection/r5p14386/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "5c6f78fc"
+    },
+    "collection/r5p14386/right/insertion/branches.npz": {
+      "bytes": 1895048,
+      "crc32": "df95b724"
+    },
+    "collection/r5p14472/left/branch_index.jsonl": {
+      "bytes": 4224,
+      "crc32": "34c2bfa2"
+    },
+    "collection/r5p14472/left/insertion/branches.npz": {
+      "bytes": 1892659,
+      "crc32": "98b07142"
+    },
+    "collection/r5p14472/right/branch_index.jsonl": {
+      "bytes": 4240,
+      "crc32": "c8ace805"
+    },
+    "collection/r5p14472/right/insertion/branches.npz": {
+      "bytes": 1840802,
+      "crc32": "1406bfa5"
+    }
+  },
+  "source_completion": {
+    "bytes": 35913,
+    "crc32": "0a0aa916"
+  },
+  "source_readout": {
+    "bytes": 3994785,
+    "crc32": "72cdbf51"
+  },
+  "source_selector_lock": {
+    "bytes": 18488,
+    "crc32": "abc2ecfc"
+  },
+  "source_sequence_audit": {
+    "bytes": 1251040,
+    "crc32": "8f8b6c9a"
+  },
+  "all_input_target_arrays_and_core_loader_values_exact": true,
+  "core_loader_contract": {
+    "feature_names": [
+      "left_pos_x",
+      "left_pos_y",
+      "left_pos_z",
+      "left_quat_w",
+      "left_quat_x",
+      "left_quat_y",
+      "left_quat_z",
+      "left_vel_x",
+      "left_vel_y",
+      "left_vel_z",
+      "left_omega_x",
+      "left_omega_y",
+      "left_omega_z",
+      "right_pos_x",
+      "right_pos_y",
+      "right_pos_z",
+      "right_quat_w",
+      "right_quat_x",
+      "right_quat_y",
+      "right_quat_z",
+      "right_vel_x",
+      "right_vel_y",
+      "right_vel_z",
+      "right_omega_x",
+      "right_omega_y",
+      "right_omega_z",
+      "incoming_pos_x",
+      "incoming_pos_y",
+      "incoming_pos_z",
+      "incoming_quat_w",
+      "incoming_quat_x",
+      "incoming_quat_y",
+      "incoming_quat_z",
+      "incoming_vel_x",
+      "incoming_vel_y",
+      "incoming_vel_z",
+      "incoming_omega_x",
+      "incoming_omega_y",
+      "incoming_omega_z",
+      "eef_pos_x",
+      "eef_pos_y",
+      "eef_pos_z",
+      "eef_quat_x",
+      "eef_quat_y",
+      "eef_quat_z",
+      "eef_quat_w",
+      "arm_qpos_0",
+      "arm_qpos_1",
+      "arm_qpos_2",
+      "arm_qpos_3",
+      "arm_qpos_4",
+      "arm_qpos_5",
+      "arm_qpos_6",
+      "arm_qvel_0",
+      "arm_qvel_1",
+      "arm_qvel_2",
+      "arm_qvel_3",
+      "arm_qvel_4",
+      "arm_qvel_5",
+      "arm_qvel_6",
+      "finger_qpos_left",
+      "finger_qpos_right",
+      "gripper_target_left",
+      "gripper_target_right",
+      "gap_center_x",
+      "gap_center_y",
+      "gap_row_x",
+      "gap_row_y",
+      "gap_width_m",
+      "table_height_m",
+      "left_activation_pos_x",
+      "left_activation_pos_y",
+      "left_activation_pos_z",
+      "left_activation_quat_w",
+      "left_activation_quat_x",
+      "left_activation_quat_y",
+      "left_activation_quat_z",
+      "right_activation_pos_x",
+      "right_activation_pos_y",
+      "right_activation_pos_z",
+      "right_activation_quat_w",
+      "right_activation_quat_x",
+      "right_activation_quat_y",
+      "right_activation_quat_z",
+      "prior_peak_m_left",
+      "prior_peak_m_right",
+      "prior_peak_deg_left",
+      "prior_peak_deg_right",
+      "stage_pregrasp",
+      "stage_held",
+      "stage_insertion",
+      "preserve_left",
+      "preserve_right"
+    ],
+    "conditions": [
+      "preserve_left",
+      "preserve_right"
+    ],
+    "action_shape": [
+      8,
+      7
+    ],
+    "generator_id": "mahjong_insertion_rbf_residual_v1",
+    "label_version": "upright_branch_v1",
+    "action_source": "controller_prefix"
+  },
+  "exported_fields": [
+    "context",
+    "context_names",
+    "controller_prefix",
+    "noise_seeds",
+    "violation",
+    "active_mask",
+    "progress",
+    "useful",
+    "generator_id",
+    "label_version"
+  ],
+  "files": {
+    "critic_feature_schema.json": {
+      "bytes": 2703,
+      "crc32": "399493c5"
+    },
+    "formal_layouts.json": {
+      "bytes": 10787,
+      "crc32": "626cf3e1"
+    },
+    "index.jsonl": {
+      "bytes": 216600,
+      "crc32": "70e3be4a"
+    },
+    "layout_plan.json": {
+      "bytes": 4238,
+      "crc32": "6afb40bf"
+    },
+    "roots/r5p12624/left/supervised.npz": {
+      "bytes": 6066,
+      "crc32": "0ce3667c"
+    },
+    "roots/r5p12624/right/supervised.npz": {
+      "bytes": 6263,
+      "crc32": "04a613a9"
+    },
+    "roots/r5p12699/left/supervised.npz": {
+      "bytes": 6319,
+      "crc32": "71be121f"
+    },
+    "roots/r5p12699/right/supervised.npz": {
+      "bytes": 6146,
+      "crc32": "00bc4d6a"
+    },
+    "roots/r5p12837/left/supervised.npz": {
+      "bytes": 6153,
+      "crc32": "9f0c3797"
+    },
+    "roots/r5p12837/right/supervised.npz": {
+      "bytes": 6259,
+      "crc32": "a51593d9"
+    },
+    "roots/r5p12886/left/supervised.npz": {
+      "bytes": 6018,
+      "crc32": "57df9491"
+    },
+    "roots/r5p12886/right/supervised.npz": {
+      "bytes": 6071,
+      "crc32": "b656ee22"
+    },
+    "roots/r5p12972/left/supervised.npz": {
+      "bytes": 6057,
+      "crc32": "b79f1d04"
+    },
+    "roots/r5p12972/right/supervised.npz": {
+      "bytes": 6163,
+      "crc32": "e9cf4776"
+    },
+    "roots/r5p12997/left/supervised.npz": {
+      "bytes": 6346,
+      "crc32": "1928c1ab"
+    },
+    "roots/r5p12997/right/supervised.npz": {
+      "bytes": 6226,
+      "crc32": "5eaded4a"
+    },
+    "roots/r5p13032/left/supervised.npz": {
+      "bytes": 6317,
+      "crc32": "3e19ad5e"
+    },
+    "roots/r5p13032/right/supervised.npz": {
+      "bytes": 6049,
+      "crc32": "43f7ae2f"
+    },
+    "roots/r5p13275/left/supervised.npz": {
+      "bytes": 6206,
+      "crc32": "10ca2ac7"
+    },
+    "roots/r5p13275/right/supervised.npz": {
+      "bytes": 6324,
+      "crc32": "4c6bb8e9"
+    },
+    "roots/r5p13292/left/supervised.npz": {
+      "bytes": 6342,
+      "crc32": "fd1de733"
+    },
+    "roots/r5p13292/right/supervised.npz": {
+      "bytes": 6229,
+      "crc32": "03da1a0b"
+    },
+    "roots/r5p13331/left/supervised.npz": {
+      "bytes": 5957,
+      "crc32": "17ed8259"
+    },
+    "roots/r5p13331/right/supervised.npz": {
+      "bytes": 6261,
+      "crc32": "7aba62df"
+    },
+    "roots/r5p13450/left/supervised.npz": {
+      "bytes": 5937,
+      "crc32": "91eaa23c"
+    },
+    "roots/r5p13450/right/supervised.npz": {
+      "bytes": 6247,
+      "crc32": "871b6ef2"
+    },
+    "roots/r5p13493/left/supervised.npz": {
+      "bytes": 6151,
+      "crc32": "0d83fb5a"
+    },
+    "roots/r5p13493/right/supervised.npz": {
+      "bytes": 6306,
+      "crc32": "f49d45f2"
+    },
+    "roots/r5p13514/left/supervised.npz": {
+      "bytes": 6202,
+      "crc32": "8d92953b"
+    },
+    "roots/r5p13514/right/supervised.npz": {
+      "bytes": 6235,
+      "crc32": "68285a3b"
+    },
+    "roots/r5p13535/left/supervised.npz": {
+      "bytes": 6332,
+      "crc32": "c001df6c"
+    },
+    "roots/r5p13535/right/supervised.npz": {
+      "bytes": 6078,
+      "crc32": "bd3d63de"
+    },
+    "roots/r5p13561/left/supervised.npz": {
+      "bytes": 6195,
+      "crc32": "dad930c2"
+    },
+    "roots/r5p13561/right/supervised.npz": {
+      "bytes": 6319,
+      "crc32": "88e89e96"
+    },
+    "roots/r5p13773/left/supervised.npz": {
+      "bytes": 6354,
+      "crc32": "e3e13b5b"
+    },
+    "roots/r5p13773/right/supervised.npz": {
+      "bytes": 6107,
+      "crc32": "9e8c2601"
+    },
+    "roots/r5p13805/left/supervised.npz": {
+      "bytes": 6061,
+      "crc32": "20c01f8d"
+    },
+    "roots/r5p13805/right/supervised.npz": {
+      "bytes": 6318,
+      "crc32": "e2e5e62a"
+    },
+    "roots/r5p13819/left/supervised.npz": {
+      "bytes": 6339,
+      "crc32": "31f5fa97"
+    },
+    "roots/r5p13819/right/supervised.npz": {
+      "bytes": 6104,
+      "crc32": "10771bf2"
+    },
+    "roots/r5p13836/left/supervised.npz": {
+      "bytes": 6197,
+      "crc32": "70e7e7fb"
+    },
+    "roots/r5p13836/right/supervised.npz": {
+      "bytes": 6183,
+      "crc32": "19eede2e"
+    },
+    "roots/r5p14023/left/supervised.npz": {
+      "bytes": 6347,
+      "crc32": "b25d5855"
+    },
+    "roots/r5p14023/right/supervised.npz": {
+      "bytes": 6339,
+      "crc32": "95001090"
+    },
+    "roots/r5p14149/left/supervised.npz": {
+      "bytes": 6173,
+      "crc32": "3513a296"
+    },
+    "roots/r5p14149/right/supervised.npz": {
+      "bytes": 6085,
+      "crc32": "2d81234d"
+    },
+    "roots/r5p14220/left/supervised.npz": {
+      "bytes": 6308,
+      "crc32": "55c0bbe5"
+    },
+    "roots/r5p14220/right/supervised.npz": {
+      "bytes": 6258,
+      "crc32": "9c0c00da"
+    },
+    "roots/r5p14235/left/supervised.npz": {
+      "bytes": 6280,
+      "crc32": "40f42705"
+    },
+    "roots/r5p14235/right/supervised.npz": {
+      "bytes": 6121,
+      "crc32": "a9b4bdeb"
+    },
+    "roots/r5p14386/left/supervised.npz": {
+      "bytes": 6276,
+      "crc32": "fc465cc6"
+    },
+    "roots/r5p14386/right/supervised.npz": {
+      "bytes": 6259,
+      "crc32": "56bfb8d3"
+    },
+    "roots/r5p14472/left/supervised.npz": {
+      "bytes": 6309,
+      "crc32": "4a0a19d9"
+    },
+    "roots/r5p14472/right/supervised.npz": {
+      "bytes": 6288,
+      "crc32": "e6e337e1"
+    },
+    "README.md": {
+      "bytes": 943,
+      "crc32": "d8b204de"
+    }
+  },
+  "training_data": "../critic_supervised_round4_v1 (train/validation only)",
+  "limitation": "No 500Hz physics, preparation replay, camera images, or later closed-loop states. Not expert motor demonstrations. Labels cannot be independently reconstructed from this package."
+}

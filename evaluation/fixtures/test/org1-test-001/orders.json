@@ -1,0 +1,198 @@
+[
+  {
+    "case_id": "org1-test-001-a",
+    "family_id": "org1-test-001",
+    "seed": 865970002,
+    "split": "test",
+    "slot": "a",
+    "layout": {
+      "layout_id": "org1-test-001",
+      "incoming_xy": [
+        -0.126342331942352,
+        -0.025492002796607093
+      ],
+      "tile_yaw_rad": -0.03261160458693343,
+      "slots": {
+        "a": {
+          "center_xy": [
+            -0.00489507609166757,
+            0.13786957866585595
+          ],
+          "row_yaw_rad": 0.007288865152312817,
+          "row_axis_xy": [
+            0.007288800612553295,
+            -0.9999734363400012
+          ],
+          "neighbor_center_distance_m": 0.07461964912745025,
+          "nominal_clear_gap_m": 0.04461964912745026,
+          "clearance_band": "tidy",
+          "neighbors": [
+            "a_left",
+            "a_right"
+          ]
+        },
+        "b": {
+          "center_xy": [
+            -0.00432958103825281,
+            -0.1515522056422243
+          ],
+          "row_yaw_rad": -0.0006593797730810091,
+          "row_axis_xy": [
+            -0.0006593797252999687,
+            -0.9999997826091653
+          ],
+          "neighbor_center_distance_m": 0.10100541945522991,
+          "nominal_clear_gap_m": 0.07100541945522991,
+          "clearance_band": "wide",
+          "neighbors": [
+            "b_left",
+            "b_right"
+          ]
+        }
+      },
+      "slot_center_separation_y_m": 0.28942178430808024,
+      "naming": "a is fixed-display left cluster; *_left precedes *_right in display x",
+      "visual_marker": false,
+      "scene_profile": "ordinary",
+      "background_tiles": {}
+    },
+    "faces": {
+      "incoming": "neutral",
+      "a_left": "neutral",
+      "a_right": "neutral",
+      "b_left": "neutral",
+      "b_right": "neutral"
+    },
+    "language": "Pick up the isolated loose tile and insert it upright between the pair on the left in the fixed view. Leave that row tidy. If it needs correction, push an outer tile inward from its outside face. Withdraw the open gripper and keep the inserted tile seated. Keep the other pair and background tiles upright and in place.",
+    "end_condition": "tidy_withdraw",
+    "domain": "spatial",
+    "box_permission": "none",
+    "background_count": 0,
+    "row_stagger": false,
+    "protected": [
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right"
+    ],
+    "stage_sequence": [
+      "pick",
+      "transport",
+      "insert",
+      "withdraw"
+    ],
+    "conditional_stages": [
+      "close"
+    ],
+    "preflight": {
+      "gap_m": 0.04461880124645108,
+      "calibrated_held_width_m": 0.030773920122650983,
+      "pickup_separating_axis_margin_m": 0.10204342907548089,
+      "centered_side_gap_m": 0.006922440561900049,
+      "depth_stagger_m": 0,
+      "flanked_pick": false,
+      "opening_required": false,
+      "upright": true,
+      "background_bodies": 0,
+      "sensor_time_s": 0.5000000000000003
+    },
+    "reset": "evaluation/fixtures/test/org1-test-001/reset.npz"
+  },
+  {
+    "case_id": "org1-test-001-b",
+    "family_id": "org1-test-001",
+    "seed": 865970002,
+    "split": "test",
+    "slot": "b",
+    "layout": {
+      "layout_id": "org1-test-001",
+      "incoming_xy": [
+        -0.126342331942352,
+        -0.025492002796607093
+      ],
+      "tile_yaw_rad": -0.03261160458693343,
+      "slots": {
+        "a": {
+          "center_xy": [
+            -0.00489507609166757,
+            0.13786957866585595
+          ],
+          "row_yaw_rad": 0.007288865152312817,
+          "row_axis_xy": [
+            0.007288800612553295,
+            -0.9999734363400012
+          ],
+          "neighbor_center_distance_m": 0.07461964912745025,
+          "nominal_clear_gap_m": 0.04461964912745026,
+          "clearance_band": "tidy",
+          "neighbors": [
+            "a_left",
+            "a_right"
+          ]
+        },
+        "b": {
+          "center_xy": [
+            -0.00432958103825281,
+            -0.1515522056422243
+          ],
+          "row_yaw_rad": -0.0006593797730810091,
+          "row_axis_xy": [
+            -0.0006593797252999687,
+            -0.9999997826091653
+          ],
+          "neighbor_center_distance_m": 0.10100541945522991,
+          "nominal_clear_gap_m": 0.07100541945522991,
+          "clearance_band": "wide",
+          "neighbors": [
+            "b_left",
+            "b_right"
+          ]
+        }
+      },
+      "slot_center_separation_y_m": 0.28942178430808024,
+      "naming": "a is fixed-display left cluster; *_left precedes *_right in display x",
+      "visual_marker": false,
+      "scene_profile": "ordinary",
+      "background_tiles": {}
+    },
+    "faces": {
+      "incoming": "neutral",
+      "a_left": "neutral",
+      "a_right": "neutral",
+      "b_left": "neutral",
+      "b_right": "neutral"
+    },
+    "language": "Pick up the isolated loose tile and insert it upright between the pair on the right in the fixed view. Leave the target neighbors where they are as far as insertion permits. Withdraw the open gripper and keep the inserted tile seated. Keep the other pair and background tiles upright and in place.",
+    "end_condition": "insert_withdraw",
+    "domain": "spatial",
+    "box_permission": "none",
+    "background_count": 0,
+    "row_stagger": false,
+    "protected": [
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right"
+    ],
+    "stage_sequence": [
+      "pick",
+      "transport",
+      "insert",
+      "withdraw"
+    ],
+    "conditional_stages": [],
+    "preflight": {
+      "gap_m": 0.07100615432594373,
+      "calibrated_held_width_m": 0.03062362289645628,
+      "pickup_separating_axis_margin_m": 0.10204342907548089,
+      "centered_side_gap_m": 0.020191265714743722,
+      "depth_stagger_m": 0,
+      "flanked_pick": false,
+      "opening_required": false,
+      "upright": true,
+      "background_bodies": 0,
+      "sensor_time_s": 0.5000000000000003
+    },
+    "reset": "evaluation/fixtures/test/org1-test-001/reset.npz"
+  }
+]

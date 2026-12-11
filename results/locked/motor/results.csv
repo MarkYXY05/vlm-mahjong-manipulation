@@ -1,0 +1,16 @@
+case,arm,split,status,termination,steps,motor_steps,seconds,grasped,lifted,seated,stable_insertion,complete_order,protected_intact,returned,return_required,frozen_a_complete_order,video,video_frames,video_fps
+org1-test-004-b,A-FT,test,completed,motor_budget,260,240,25.435988481000095,False,False,False,False,False,True,True,False,False,recordings/org1-test-004-b.mp4,261,20
+org1-test-005-b,A-FT,test,completed,motor_budget,260,240,24.85005011499993,False,False,False,False,False,True,True,False,False,recordings/org1-test-005-b.mp4,261,20
+org1-test-007-a,A-FT,test,completed,motor_budget,260,240,25.159374425000124,True,True,False,False,False,True,True,False,False,recordings/org1-test-007-a.mp4,261,20
+org1-test-009-a,A-FT,test,completed,motor_budget,260,240,26.585000183000147,False,False,False,False,False,True,True,True,False,recordings/org1-test-009-a.mp4,261,20
+org1-test-010-a,A-FT,test,completed,motor_budget,260,240,26.697691623000082,False,False,False,False,False,True,True,True,False,recordings/org1-test-010-a.mp4,261,20
+org1-test-013-b,A-FT,test,completed,motor_budget,260,240,29.105386823000117,False,False,False,False,False,True,True,False,False,recordings/org1-test-013-b.mp4,261,20
+org1-test-014-a,A-FT,test,completed,motor_budget,260,240,29.70984322100003,False,False,False,False,False,True,True,False,False,recordings/org1-test-014-a.mp4,261,20
+org1-test-020-a,A-FT,test,completed,motor_budget,260,240,29.789872222000213,True,True,False,False,False,True,True,False,False,recordings/org1-test-020-a.mp4,261,20
+org1-test-023-b,A-FT,test,completed,motor_budget,260,240,29.611552066999593,False,False,False,False,False,True,True,True,False,recordings/org1-test-023-b.mp4,261,20
+org1-test-024-a,A-FT,test,completed,motor_budget,260,240,32.05752582700006,False,False,False,False,False,True,True,True,False,recordings/org1-test-024-a.mp4,261,20
+org1-test-025-b,A-FT,test,completed,motor_budget,260,240,31.505161254000086,False,False,False,False,False,True,True,False,False,recordings/org1-test-025-b.mp4,261,20
+org1-test-026-a,A-FT,test,completed,motor_budget,260,240,30.875864586999796,False,False,False,False,False,True,True,False,False,recordings/org1-test-026-a.mp4,261,20
+org1-test-029-b,A-FT,test,completed,motor_budget,260,240,32.62162817299986,True,True,False,False,False,True,True,False,False,recordings/org1-test-029-b.mp4,261,20
+org1-test-032-b,A-FT,test,completed,motor_budget,260,240,29.889219504000266,False,False,False,False,False,True,True,False,False,recordings/org1-test-032-b.mp4,261,20
+org1-test-034-a,A-FT,test,completed,motor_budget,260,240,29.859067101000164,False,False,False,False,False,True,True,True,False,recordings/org1-test-034-a.mp4,261,20

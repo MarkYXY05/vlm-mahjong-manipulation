@@ -1,0 +1,66 @@
+{
+  "names": {
+    "correct": 8,
+    "wrong": 8,
+    "no_gap": 0,
+    "paired_correct": 0,
+    "blocker_correct": 4,
+    "protected_intact": 16,
+    "destinations": {
+      "a_a": 4,
+      "a_b": 4,
+      "a_none": 0,
+      "b_a": 4,
+      "b_b": 4,
+      "b_none": 0
+    }
+  },
+  "scripted": {
+    "correct": 16,
+    "wrong": 0,
+    "no_gap": 0,
+    "paired_correct": 8,
+    "blocker_correct": 8,
+    "protected_intact": 16,
+    "destinations": {
+      "a_a": 8,
+      "a_b": 0,
+      "a_none": 0,
+      "b_a": 0,
+      "b_b": 8,
+      "b_none": 0
+    }
+  },
+  "side": {
+    "correct": 8,
+    "wrong": 8,
+    "no_gap": 0,
+    "paired_correct": 0,
+    "blocker_correct": 4,
+    "protected_intact": 16,
+    "destinations": {
+      "a_a": 4,
+      "a_b": 4,
+      "a_none": 0,
+      "b_a": 4,
+      "b_b": 4,
+      "b_none": 0
+    }
+  },
+  "waypoint": {
+    "correct": 16,
+    "wrong": 0,
+    "no_gap": 0,
+    "paired_correct": 8,
+    "blocker_correct": 8,
+    "protected_intact": 16,
+    "destinations": {
+      "a_a": 8,
+      "a_b": 0,
+      "a_none": 0,
+      "b_a": 0,
+      "b_b": 8,
+      "b_none": 0
+    }
+  }
+}

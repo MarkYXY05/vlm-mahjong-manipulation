@@ -1,0 +1,46 @@
+{
+  "validation": [
+    "org1-validation-003-b",
+    "org1-validation-006-a",
+    "org1-validation-010-b",
+    "org1-validation-013-a",
+    "org1-validation-018-a",
+    "org1-validation-023-b",
+    "org1-validation-026-b",
+    "org1-validation-032-a",
+    "org1-validation-034-a"
+  ],
+  "test": [
+    "org1-test-004-b",
+    "org1-test-005-b",
+    "org1-test-007-a",
+    "org1-test-009-a",
+    "org1-test-010-a",
+    "org1-test-013-b",
+    "org1-test-014-a",
+    "org1-test-020-a",
+    "org1-test-023-b",
+    "org1-test-024-a",
+    "org1-test-025-b",
+    "org1-test-026-a",
+    "org1-test-029-b",
+    "org1-test-032-b",
+    "org1-test-034-a"
+  ],
+  "appearance": "ivory-jade-v1",
+  "task_version": "ivory-jade-insert-withdraw-v2",
+  "stage5_authorized": false,
+  "batch": "locked24",
+  "arms": {
+    "A": "fixed whole order; native pi05, one candidate and no external modules",
+    "B": "Astra High, visual preposition, outcome-linear8, K4, siglip2-dinov2-lora.pt, lambda_m=0.020",
+    "C": "same as B, K4, first candidate, no critic"
+  },
+  "motor_steps": 240,
+  "control_cap": 1000,
+  "terminal_hold_steps": 20,
+  "control_hz": 20,
+  "execution_prefix": 5,
+  "vlm_calls_max": 9,
+  "observer_output_cap": 8192
+}

@@ -1,0 +1,162 @@
+{
+  "case": "org1-test-004-b",
+  "family": "org1-test-004",
+  "arm": "B",
+  "split": "test",
+  "technical": null,
+  "fixture": "evaluation/fixtures/test/org1-test-004/reset.npz",
+  "end_condition": "insert_withdraw",
+  "measured": {
+    "core": true,
+    "tidy": true,
+    "as_instructed": true,
+    "tidy_required": false,
+    "events": {
+      "grasped": 185,
+      "lifted": 205,
+      "transported": 284,
+      "inserted_stable": 496,
+      "core_ever": 547,
+      "tidy_ever": 547
+    },
+    "final": {
+      "seated": true,
+      "tidy": true,
+      "clear": true,
+      "returned": true,
+      "gap_ready": true,
+      "grasped": true,
+      "lifted": true,
+      "transported": true,
+      "released": true,
+      "stable_insertion_ever": true,
+      "protected_intact": true,
+      "protected_fallen": [],
+      "incoming_ever_fallen": false,
+      "background_violation": false,
+      "violation_by_predicate": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "step_success": true,
+      "pad_height_above_table_mm": 141.99610799018825,
+      "pad_separation_mm": 86.97387705143564,
+      "native_stable_at_end": true,
+      "adjacent_m": [
+        0.006122737120373395,
+        0.008953056948979465
+      ],
+      "core_tail_steps": 62,
+      "tidy_tail_steps": 62
+    },
+    "violation": false,
+    "background_violation": false,
+    "predicate_violation": [
+      [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "fallen_neighbors": [],
+    "incoming_ever_fallen": false
+  },
+  "termination": "self_reported_done",
+  "active_steps": 569,
+  "hold_steps": 20,
+  "steps": 589,
+  "sim_seconds": 29.44999999999428,
+  "started_at": "2026-11-29T23:30:40.576924+00:00",
+  "finished_at": "2026-11-29T23:32:44.560040+00:00",
+  "wall_actual_s": 123.82476251298795,
+  "wall_standalone_s": 175.27479051298795,
+  "first_action_actual_s": 1.4035192509763874,
+  "first_action_standalone_s": 52.85354725097639,
+  "first_active_actual_s": 1.4035213339957409,
+  "first_active_standalone_s": 52.853549333995744,
+  "shared_initial": {
+    "token": "0347b1140ba14b0d98b04ee8299cfa22",
+    "step": 0,
+    "duration_s": 51.337,
+    "published_to_finished_s": 51.450028,
+    "usage": {
+      "totalTokens": 6394,
+      "inputTokens": 4044,
+      "cachedInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 2350,
+      "reasoningOutputTokens": 736
+    }
+  },
+  "initial_reused_in_this_attempt": true,
+  "added_initial_wait_s": 51.450028,
+  "reviews": 2,
+  "keeps": 2,
+  "rewrite_attempts": 0,
+  "rewrite_loaded": 0,
+  "rewrite_executed": 0,
+  "rewrite_applied_action": 0
+}

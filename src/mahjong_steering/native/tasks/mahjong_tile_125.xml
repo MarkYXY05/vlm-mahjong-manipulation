@@ -1,0 +1,18 @@
+<mujoco model="native_mahjong_tile_40x30x20mm">
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom name="collision" type="box" size="0.0125 0.01875 0.025" mass="0.068359375" friction="1 .005 .0001" rgba=".95 .94 .86 1" group="0" />
+        <geom name="ivory_visual" type="box" size="0.0125 0.01875 0.025" mass="0" rgba=".95 .94 .86 1" group="1" contype="0" conaffinity="0" />
+        <geom name="blue_back" type="box" pos="-0.0125625 0 0" size="6.25e-05 0.018125 0.024375" mass="0" rgba=".08 .32 .65 1" group="1" contype="0" conaffinity="0" />
+        <geom name="pip_a" type="sphere" pos="0.012625 -0.00625 -0.00875" size="0.00275" mass="0" rgba=".1 .18 .12 1" group="1" contype="0" conaffinity="0" />
+        <geom name="pip_b" type="sphere" pos="0.012625 0.00625 -0.00875" size="0.00275" mass="0" rgba=".1 .18 .12 1" group="1" contype="0" conaffinity="0" />
+        <geom name="pip_c" type="sphere" pos="0.012625 -0.00625 0.00875" size="0.00275" mass="0" rgba=".1 .18 .12 1" group="1" contype="0" conaffinity="0" />
+        <geom name="pip_d" type="sphere" pos="0.012625 0.00625 0.00875" size="0.00275" mass="0" rgba=".1 .18 .12 1" group="1" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0 0 -0.025" size="0.00125" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.025" size="0.00125" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.022535 0 0" size="0.00125" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

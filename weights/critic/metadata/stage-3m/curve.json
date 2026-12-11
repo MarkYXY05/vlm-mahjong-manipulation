@@ -1,0 +1,86 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.004918724989622847,
+    "validation_loss": 0.0011502646898862267,
+    "updates": 207,
+    "elapsed": 11.874588302999655
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.0023349531403927476,
+    "validation_loss": 0.001181951046530813,
+    "updates": 414,
+    "elapsed": 23.024653211999976
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.0017026713685174251,
+    "validation_loss": 0.0013796195482284625,
+    "updates": 621,
+    "elapsed": 33.2018093480001
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.001634749087539946,
+    "validation_loss": 0.0011079391584350362,
+    "updates": 828,
+    "elapsed": 42.655128837999655
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.0012498234546001186,
+    "validation_loss": 0.0008938282806389843,
+    "updates": 1035,
+    "elapsed": 51.31148481800028
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.0011829126044708156,
+    "validation_loss": 0.0009473491890139794,
+    "updates": 1242,
+    "elapsed": 58.75948936399982
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.0008967337020215422,
+    "validation_loss": 0.0008005484866553941,
+    "updates": 1449,
+    "elapsed": 66.40011734400014
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.0009009875287291294,
+    "validation_loss": 0.0006958819761307873,
+    "updates": 1656,
+    "elapsed": 73.84542774900001
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.0007320906420505084,
+    "validation_loss": 0.0009378222791839387,
+    "updates": 1863,
+    "elapsed": 81.9388687669998
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.0009132362797056309,
+    "validation_loss": 0.0008399834622450768,
+    "updates": 2070,
+    "elapsed": 90.71550282199951
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.000873744975543792,
+    "validation_loss": 0.0012893045271753693,
+    "updates": 2277,
+    "elapsed": 99.77063206799994
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.0008605851513314647,
+    "validation_loss": 0.0005895510599240516,
+    "updates": 2484,
+    "elapsed": 109.05558961499992
+  }
+]

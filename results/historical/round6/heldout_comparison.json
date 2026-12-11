@@ -1,0 +1,13 @@
+{
+  "registered_utc": "2026-11-22T17:37:26.690935+00:00",
+  "planned_families": 25,
+  "primary": "Compare the frozen R5 incumbent and coverage-trained critic at fixed lambda=1.",
+  "control": "Initial-only critic trained with the pooled critic's optimizer budget and selected on the same validation states; fixed lambda=1.",
+  "motor": "Same frozen RBF insertion proposer, 15 mm prepared upright start.",
+  "execution": "Each controller independently re-observes its actually reached state. Common initial state, seed block and noise draws at equal decision index. K=8 proposals, eight control ticks plus six hold ticks, up to four decisions. Use only the original direct-release trigger and release A.",
+  "labels": "Original final-second stable placement with full-history preservation, ever-violation, release reach and four-decision timeout.",
+  "denominators": "Report all attempted layouts and every technically completed pair. A failed preparation cannot be called a safe rollout.",
+  "uncertainty": "Paired differences by independent family with 95% percentile bootstrap; 10,000 draws, seed 4711. Report discordant counts alongside rates.",
+  "recording": "First preassigned eligible held-out family, irrespective of outcome. Show actual motions for incumbent versus coverage model; disclose failures.",
+  "split": "Hold out all 25 families and their geometry until training and selection are fixed. No training, cherry-picking, changing starts or test tuning."
+}

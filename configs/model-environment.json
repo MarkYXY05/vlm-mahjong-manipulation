@@ -1,0 +1,44 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "vram_bytes": 17170956288,
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "transformers": "4.53.2",
+  "jax": "0.5.3",
+  "train_python": "3.11.18",
+  "sim": {
+    "python": "3.8.20",
+    "mujoco": "3.2.3",
+    "robosuite": "1.4.1",
+    "numpy": "1.22.4"
+  },
+  "system": "6.18.58.1-microsoft-standard-WSL2",
+  "windows_task_commit": "4135416b",
+  "windows_base": "1d7c157aa5d9dcd34db2824497010e6d6aba263e",
+  "mac_source": "018f389d47b2cbfbf1e9d6dc072f6911d1b526b7",
+  "openpi": "215abfb217dbac7d5f1273282331b9b1866c0479",
+  "siglip2": {
+    "model": "google/siglip2-so400m-patch14-224",
+    "revision": "78e403963a4f6a3640d07803284752326fdf4edf"
+  },
+  "dinov2": {
+    "model": "facebook/dinov2-with-registers-large",
+    "revision": "e4c89a4e05589de9b3e188688a303d0f3c04d0f3"
+  },
+  "observer": "session GPT-6.2-Astra high, real fixed/wrist RGB and observed history, no external API",
+  "markerless": {
+    "compiled_scene_bodies": 77,
+    "declared_regions_checked": 566,
+    "all_region_alphas_zero": true
+  },
+  "f_cases": 72,
+  "solver_hz": 500,
+  "control_hz": 20,
+  "policy_steps": 240,
+  "max_semantic_decisions": 9,
+  "ranking": "argmax predicted stage progress minus common lambda times any active predicate risk",
+  "zero_risk_tie": "smallest candidate index",
+  "seed": 28662,
+  "selection": "lowest stage/family-equal validation loss; 12 joint epochs, fixed data; no sealed test accessed",
+  "mac_numbered_audit": "2885921a3bf86655f6128c34a54aee22fdd78851"
+}

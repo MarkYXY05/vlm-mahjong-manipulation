@@ -1,0 +1,121 @@
+{
+  "input_id": "f47e21694d67433b44083cc88ffb3ab86ada319e",
+  "source": "B",
+  "answer": {
+    "incoming": [
+      408,
+      409
+    ],
+    "anchors": {
+      "a_left": [
+        193,
+        509
+      ],
+      "a_right": [
+        297,
+        505
+      ],
+      "b_left": [
+        485,
+        512
+      ],
+      "b_right": [
+        561,
+        513
+      ]
+    },
+    "box_top": null,
+    "orders": [
+      {
+        "pair": "b",
+        "stage": "pick",
+        "target": "incoming",
+        "contact": [
+          408,
+          409
+        ],
+        "arrow": [
+          115,
+          104
+        ],
+        "stop": [
+          523,
+          513
+        ],
+        "method": "front_back_pinch",
+        "held": false,
+        "seated": false,
+        "permitted": [
+          "incoming"
+        ],
+        "upright": true,
+        "protect": {
+          "incoming": [
+            "upright"
+          ],
+          "a_left": [
+            "upright",
+            "keep_position",
+            "keep_order"
+          ],
+          "a_right": [
+            "upright",
+            "keep_position",
+            "keep_order"
+          ],
+          "b_left": [
+            "upright",
+            "keep_position",
+            "keep_order"
+          ],
+          "b_right": [
+            "upright",
+            "keep_position",
+            "keep_order"
+          ],
+          "background_tiles": [
+            "upright",
+            "keep_position"
+          ]
+        },
+        "prompt": "Center over the isolated 3-dot tile, pinch its front and back faces, and lift straight up while keeping it upright.",
+        "reason": "The 3-dot tile stands ungrasped behind the row. The gap between the 5-bamboo and 2-bamboo appears wider than the incoming tile, so a front-back pinch needs no boundary push."
+      }
+    ]
+  },
+  "receipt": {
+    "requested_model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "max_output_tokens": 8192,
+    "started_utc": "2026-11-30T04:06:35.865716+00:00",
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "received",
+        "http_seconds": 34.523944958811626,
+        "x_request_id": "req_43ad00c2eeb14438a4b67969d74e384a"
+      }
+    ],
+    "model": "gpt-6.2-astra",
+    "response_id": "resp_02ed097c57ca17d6016b0cf64cd23487d2ab01ba3c52cd527e",
+    "usage": {
+      "input_tokens": 2272,
+      "input_tokens_details": {
+        "cache_write_tokens": 1618,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1618
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 1458,
+      "output_tokens_details": {
+        "reasoning_tokens": 1104
+      },
+      "total_tokens": 3730
+    },
+    "estimate_usd": 0.079732,
+    "completed_utc": "2026-11-30T04:07:10.391478+00:00",
+    "api_elapsed_s": 34.52561299991794
+  }
+}

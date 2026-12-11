@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+if [[ -n "${SIM_PYTHON:-}" ]]; then exec bash sim.sh "$@"; fi
+exec docker run --rm -i --network host --user "$(id -u):$(id -g)" -e HOME=/tmp -e PYTHONDONTWRITEBYTECODE=1 -e F_RANK_SOCKET \
+  -v "$(cd ../.. && pwd):$(cd ../.. && pwd)" -w "$PWD" "${SIM_IMAGE:-mahjong-abcd:sim}" bash ./sim.sh "$@"

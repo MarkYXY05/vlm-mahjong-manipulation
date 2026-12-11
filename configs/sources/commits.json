@@ -1,0 +1,86 @@
+[
+  {
+    "id": "native",
+    "repository": "MarkYXY05/libero-mahjong-steering",
+    "commit": "a2b994bc0d8317c3aefa4348741148e8dd0ec545",
+    "url": "https://github.com/MarkYXY05/libero-mahjong-steering/tree/a2b994bc0d8317c3aefa4348741148e8dd0ec545",
+    "contents": "Family registry, compact native K=4 data, reset fixtures, released model pack and TTG v2 export."
+  },
+  {
+    "id": "windows",
+    "repository": "MarkYXY05/libero-mahjong-steering",
+    "commit": "535108d72857fe8468394076de8d37d063697a82",
+    "url": "https://github.com/MarkYXY05/libero-mahjong-steering/tree/535108d72857fe8468394076de8d37d063697a82",
+    "contents": "Stage and batch collectors, source order, action ranking and supervision."
+  },
+  {
+    "id": "gcp",
+    "repository": "MarkYXY05/libero-mahjong-steering",
+    "commit": "2885921a3bf86655f6128c34a54aee22fdd78851",
+    "url": "https://github.com/MarkYXY05/libero-mahjong-steering/tree/2885921a3bf86655f6128c34a54aee22fdd78851",
+    "contents": "Resumed multistage trajectories and motion correction training."
+  },
+  {
+    "id": "correction",
+    "repository": "MarkYXY05/libero-mahjong-steering",
+    "commit": "de1a46fbda7150db393148707337a569cf3e3346",
+    "url": "https://github.com/MarkYXY05/libero-mahjong-steering/tree/de1a46fbda7150db393148707337a569cf3e3346",
+    "contents": "Grasp correction samples, paired interventions and fit summaries."
+  },
+  {
+    "id": "native-validation",
+    "repository": "MarkYXY05/libero-mahjong-steering",
+    "commit": "f1c183f1268d9e0d3615c88dbc8c2f56563b94be",
+    "url": "https://github.com/MarkYXY05/libero-mahjong-steering/tree/f1c183f1268d9e0d3615c88dbc8c2f56563b94be",
+    "contents": "Guided validation, help events and recordings."
+  },
+  {
+    "id": "program",
+    "repository": "MarkYXY05/libero-mahjong-steering",
+    "commit": "a41e95eff164e654bae42dd7ede002d4f7235875",
+    "url": "https://github.com/MarkYXY05/libero-mahjong-steering/tree/a41e95eff164e654bae42dd7ede002d4f7235875",
+    "contents": "Fifteen test orders with paired program runs."
+  },
+  {
+    "id": "locked",
+    "repository": "MarkYXY05/robot-policy-steering",
+    "commit": "cb00f21b1bd486225e5b52b627c481a81047c7ec",
+    "url": "https://github.com/MarkYXY05/robot-policy-steering/tree/cb00f21b1bd486225e5b52b627c481a81047c7ec",
+    "contents": "Locked A through D results and recording archive."
+  },
+  {
+    "id": "aft",
+    "repository": "MarkYXY05/robot-policy-steering",
+    "commit": "23f2a9952ad987ec67964949cc6085e39bd2a8c0",
+    "url": "https://github.com/MarkYXY05/robot-policy-steering/tree/23f2a9952ad987ec67964949cc6085e39bd2a8c0",
+    "contents": "E teachers and selected branch windows for direct imitation."
+  },
+  {
+    "id": "stage-export",
+    "repository": "MarkYXY05/robot-policy-steering",
+    "commit": "bc5a17a1b96863f6be8468a0f5ffcd1c46498e1b",
+    "url": "https://github.com/MarkYXY05/robot-policy-steering/tree/bc5a17a1b96863f6be8468a0f5ffcd1c46498e1b",
+    "contents": "Existing motor log export."
+  },
+  {
+    "id": "followup",
+    "repository": "MarkYXY05/robot-policy-steering",
+    "commit": "407b89d7b671b76259b9473b71231758cc186e32",
+    "url": "https://github.com/MarkYXY05/robot-policy-steering/tree/407b89d7b671b76259b9473b71231758cc186e32",
+    "contents": "A-FT ledger, pickup, carry and paired gap routing."
+  },
+  {
+    "id": "early-motor",
+    "repository": "MarkYXY05/robot-policy-steering",
+    "commit": "47c910e8650a02211f505aba07618c23581a7f6b",
+    "url": "https://github.com/MarkYXY05/robot-policy-steering/tree/47c910e8650a02211f505aba07618c23581a7f6b",
+    "contents": "Historical episode qualification records."
+  },
+  {
+    "id": "early-steering",
+    "repository": "MarkYXY05/robot-policy-steering",
+    "commit": "e52891c44e1cd3e3f7664cf2131702847c50dadd",
+    "url": "https://github.com/MarkYXY05/robot-policy-steering/tree/e52891c44e1cd3e3f7664cf2131702847c50dadd",
+    "contents": "Earlier motor seed and insertion studies."
+  }
+]

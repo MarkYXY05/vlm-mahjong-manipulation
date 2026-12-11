@@ -1,0 +1,10 @@
+* text=auto
+*.npz binary
+*.pt binary
+*.gz binary
+*.png binary
+*.csv text eol=lf
+*.jsonl text eol=lf
+*.sh text eol=lf
+*.hdf5 binary
+*.mp4 binary

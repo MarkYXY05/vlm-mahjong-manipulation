@@ -1,0 +1,23 @@
+{
+  "reviewed_against_commit": "4135416b87333069ecffdf689db3a2cd98388f22",
+  "task_document": "Project/docs/WINDOWS_PRETRAINED_ACTION_CRITICS_ZH.md",
+  "population": "Windows E supplementary paired narrow-gap rows. Stage E-v1 splits were fixed before collection, independently of the joint-team geometry registry.",
+  "approach": "Always manipulate left then right. Full physical reference episodes use simulator state for neighbor contact placement. Current-session visual answer handles only the loose incoming tile. Natural K4s are sampled from the frozen pi05_libero at physically reached grip states. Controlled K4s are separate.",
+  "supervision_available": [
+    "E-v1 open/close progress in m with E thresholds",
+    "signed per-side change and endpoint stage/side completion",
+    "new 120 ms sustained side-support fall per incoming/left/right with stage active mask",
+    "causal two-view root RGB and proprioception with registered stage prompt",
+    "40-step actual actions, dual video, 500 Hz contact/pose trajectory"
+  ],
+  "joint_v2_progress_known": false,
+  "joint_permission_condition_labels_known": false,
+  "unmeasured": [
+    "VLM-selected per-contact region, direction and movement permissions",
+    "pose-specific gripper sweep clearance used by joint v2",
+    "long follow-up of preselected K4 groups",
+    "full per-object order, original position and acquired-goal-loss labels under a common work-order specification"
+  ],
+  "treatment": "Read the labeled E-stage objectives under their own version and physical falls under the active mask. Mask unobserved joint-v2 targets. Keep teacher, controlled and frozen sources identified. The team allocation and formal blind-test counts are unclaimed.",
+  "model_fit_this_release": false
+}

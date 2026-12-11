@@ -1,0 +1,2876 @@
+{
+  "counts": {
+    "train": {
+      "registered": 32,
+      "accounted": 32,
+      "screen_v2_passes": 21,
+      "camera_archives": 12,
+      "admitted": 12,
+      "admitted_families": [
+        "upright-pitch-139mm",
+        "upright-pitch-141mm",
+        "upright-pitch-142mm",
+        "upright-pitch-143mm",
+        "upright-pitch-145mm",
+        "upright-pitch-147mm"
+      ]
+    },
+    "validation": {
+      "registered": 12,
+      "accounted": 12,
+      "screen_v2_passes": 7,
+      "camera_archives": 4,
+      "admitted": 4,
+      "admitted_families": [
+        "upright-pitch-144.6mm",
+        "upright-pitch-152.6mm"
+      ]
+    }
+  },
+  "records": [
+    {
+      "layout_id": "adapt-p139-straight",
+      "family_id": "upright-pitch-139mm",
+      "split": "train",
+      "seed": 842000,
+      "cohort": "historical_training_camera",
+      "layout_path": "layouts/adapt-p139-straight.json",
+      "source_trace": "../mahjong_release_sensitivity_01/demonstrations/adapt-p139-straight/attempt-01/trace.npz",
+      "source_camera": "../mahjong_release_sensitivity_01/demonstrations/adapt-p139-straight/attempt-01/demonstration.npz",
+      "screen": {
+        "trace": "../mahjong_release_sensitivity_01/demonstrations/adapt-p139-straight/attempt-01/trace.npz",
+        "v1_pass": true,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.006540886765167911,
+          "angular_diameter_deg": 0.008344718455826957,
+          "drift_mm_s": 0.0003003494332060044,
+          "angular_drift_deg_s": 0.002641116081320359,
+          "peak_100ms_mm_s": 0.01787612438168377,
+          "peak_100ms_deg_s": 0.02273945489575028
+        },
+        "max_center_error_last_second_mm": 1.0752053052899955,
+        "max_speed_last_second_mm_s": 2.9500196768218547
+      },
+      "camera_archive": "../mahjong_release_sensitivity_01/demonstrations/adapt-p139-straight/attempt-01/demonstration.npz",
+      "camera_trace": "../mahjong_release_sensitivity_01/demonstrations/adapt-p139-straight/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": true,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.006540886765167911,
+          "angular_diameter_deg": 0.008344718455826957,
+          "drift_mm_s": 0.0003003494332060044,
+          "angular_drift_deg_s": 0.002641116081320359,
+          "peak_100ms_mm_s": 0.01787612438168377,
+          "peak_100ms_deg_s": 0.02273945489575028
+        },
+        "max_center_error_last_second_mm": 1.0752053052899955,
+        "max_speed_last_second_mm_s": 2.9500196768218547
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "adapt-p139-varied",
+      "family_id": "upright-pitch-139mm",
+      "split": "train",
+      "seed": 842001,
+      "cohort": "historical_training_camera",
+      "layout_path": "layouts/adapt-p139-varied.json",
+      "source_trace": "../mahjong_release_sensitivity_01/demonstrations/adapt-p139-varied/attempt-01/trace.npz",
+      "source_camera": "../mahjong_release_sensitivity_01/demonstrations/adapt-p139-varied/attempt-01/camera_evidence.npz",
+      "screen": {
+        "trace": "../mahjong_release_sensitivity_01/demonstrations/adapt-p139-varied/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.012185592904167016,
+          "angular_diameter_deg": 0.015307168260091469,
+          "drift_mm_s": 0.0002450381018858762,
+          "angular_drift_deg_s": 0.00013738387485325257,
+          "peak_100ms_mm_s": 0.11968556547288071,
+          "peak_100ms_deg_s": 0.15239751828104828
+        },
+        "max_center_error_last_second_mm": 0.5236915994887127,
+        "max_speed_last_second_mm_s": 5.758211868132134
+      },
+      "camera_archive": "../mahjong_release_sensitivity_01/demonstrations/adapt-p139-varied/attempt-01/camera_evidence.npz",
+      "camera_trace": "../mahjong_release_sensitivity_01/demonstrations/adapt-p139-varied/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.012185592904167016,
+          "angular_diameter_deg": 0.015307168260091469,
+          "drift_mm_s": 0.0002450381018858762,
+          "angular_drift_deg_s": 0.00013738387485325257,
+          "peak_100ms_mm_s": 0.11968556547288071,
+          "peak_100ms_deg_s": 0.15239751828104828
+        },
+        "max_center_error_last_second_mm": 0.5236915994887127,
+        "max_speed_last_second_mm_s": 5.758211868132134
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "supp-p139-draw01",
+      "family_id": "upright-pitch-139mm",
+      "split": "train",
+      "seed": 843100,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p139-draw01.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p139-draw01/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p139-draw01/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.01278236917851872,
+          "angular_diameter_deg": 0.016264246081875492,
+          "drift_mm_s": 0.00017621100970550253,
+          "angular_drift_deg_s": 0.001301729792578935,
+          "peak_100ms_mm_s": 0.1242870491998148,
+          "peak_100ms_deg_s": 0.15892174397626424
+        },
+        "max_center_error_last_second_mm": 6.423196927215162,
+        "max_speed_last_second_mm_s": 5.807170718779326
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "supp-p141-draw01",
+      "family_id": "upright-pitch-141mm",
+      "split": "train",
+      "seed": 843101,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p141-draw01.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p141-draw01/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p141-draw01/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.07402486684404612,
+          "angular_diameter_deg": 0.09437166271259295,
+          "drift_mm_s": 8.646702157809688e-05,
+          "angular_drift_deg_s": 0.00033256882779449174,
+          "peak_100ms_mm_s": 0.029073768931182506,
+          "peak_100ms_deg_s": 0.036662518365988606
+        },
+        "max_center_error_last_second_mm": 3.9408408329950575,
+        "max_speed_last_second_mm_s": 14.544860166198035
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "supp-p142-draw01",
+      "family_id": "upright-pitch-142mm",
+      "split": "train",
+      "seed": 843102,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p142-draw01.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p142-draw01/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p142-draw01/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.011807264729916112,
+          "angular_diameter_deg": 0.015049409829416566,
+          "drift_mm_s": 2.1339756152942473e-05,
+          "angular_drift_deg_s": 0.00020215799204272432,
+          "peak_100ms_mm_s": 0.1178757067625872,
+          "peak_100ms_deg_s": 0.1504757087721629
+        },
+        "max_center_error_last_second_mm": 0.7466266480647867,
+        "max_speed_last_second_mm_s": 5.745717587488889
+      },
+      "camera_archive": "demonstrations/supp-p142-draw01/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/supp-p142-draw01/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.011807264729916112,
+          "angular_diameter_deg": 0.015049409829416566,
+          "drift_mm_s": 2.1339756152942473e-05,
+          "angular_drift_deg_s": 0.00020215799204272432,
+          "peak_100ms_mm_s": 0.1178757067625872,
+          "peak_100ms_deg_s": 0.1504757087721629
+        },
+        "max_center_error_last_second_mm": 0.7466266480647867,
+        "max_speed_last_second_mm_s": 5.745717587488889
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "supp-p143-draw01",
+      "family_id": "upright-pitch-143mm",
+      "split": "train",
+      "seed": 843103,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p143-draw01.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p143-draw01/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p143-draw01/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.029056111984145025,
+          "angular_diameter_deg": 0.03689132701122514,
+          "drift_mm_s": 0.0005327733599340154,
+          "angular_drift_deg_s": 0.0025326046529750416,
+          "peak_100ms_mm_s": 0.2375237227284158,
+          "peak_100ms_deg_s": 0.30231475804065894
+        },
+        "max_center_error_last_second_mm": 1.6721247279729254,
+        "max_speed_last_second_mm_s": 8.684913259271418
+      },
+      "camera_archive": "demonstrations/supp-p143-draw01/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/supp-p143-draw01/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.029056111984145025,
+          "angular_diameter_deg": 0.03689132701122514,
+          "drift_mm_s": 0.0005327733599340154,
+          "angular_drift_deg_s": 0.0025326046529750416,
+          "peak_100ms_mm_s": 0.2375237227284158,
+          "peak_100ms_deg_s": 0.30231475804065894
+        },
+        "max_center_error_last_second_mm": 1.6721247279729254,
+        "max_speed_last_second_mm_s": 8.684913259271418
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "supp-p145-draw01",
+      "family_id": "upright-pitch-145mm",
+      "split": "train",
+      "seed": 843104,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p145-draw01.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p145-draw01/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p145-draw01/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.012268329234268514,
+          "angular_diameter_deg": 0.015490235576287894,
+          "drift_mm_s": 0.0003547324903406483,
+          "angular_drift_deg_s": 0.0028407914499242277,
+          "peak_100ms_mm_s": 0.11862765289356984,
+          "peak_100ms_deg_s": 0.15196920564539784
+        },
+        "max_center_error_last_second_mm": 2.3053169787636185,
+        "max_speed_last_second_mm_s": 5.748613795011346
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "supp-p147-draw01",
+      "family_id": "upright-pitch-147mm",
+      "split": "train",
+      "seed": 843105,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p147-draw01.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p147-draw01/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p147-draw01/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.03479255894072177,
+          "angular_diameter_deg": 0.04402953026847741,
+          "drift_mm_s": 0.0007854504169381686,
+          "angular_drift_deg_s": 0.0028407689900395994,
+          "peak_100ms_mm_s": 0.27511451637164047,
+          "peak_100ms_deg_s": 0.3514885962177069
+        },
+        "max_center_error_last_second_mm": 2.5921103059224078,
+        "max_speed_last_second_mm_s": 9.615823118240135
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "supp-p139-draw02",
+      "family_id": "upright-pitch-139mm",
+      "split": "train",
+      "seed": 843106,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p139-draw02.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p139-draw02/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p139-draw02/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": false,
+          "controlled_insertion": false,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": false,
+          "controlled_insertion": false,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.0473000436167383,
+          "angular_diameter_deg": 0.06018494318138162,
+          "drift_mm_s": 0.00016235418177280812,
+          "angular_drift_deg_s": 0.001462941951757435,
+          "peak_100ms_mm_s": 0.3583333923962669,
+          "peak_100ms_deg_s": 0.454086827462291
+        },
+        "max_center_error_last_second_mm": 8.802170876946828,
+        "max_speed_last_second_mm_s": 11.586260530652373
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "supp-p141-draw02",
+      "family_id": "upright-pitch-141mm",
+      "split": "train",
+      "seed": 843107,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p141-draw02.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p141-draw02/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p141-draw02/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.01277419694577915,
+          "angular_diameter_deg": 0.01622334007242619,
+          "drift_mm_s": 5.619014824490746e-05,
+          "angular_drift_deg_s": 0.0016224671908132988,
+          "peak_100ms_mm_s": 0.12663474509596304,
+          "peak_100ms_deg_s": 0.16158806980024978
+        },
+        "max_center_error_last_second_mm": 0.5246376332973625,
+        "max_speed_last_second_mm_s": 5.817950966594494
+      },
+      "camera_archive": "demonstrations/supp-p141-draw02/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/supp-p141-draw02/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.01277419694577915,
+          "angular_diameter_deg": 0.01622334007242619,
+          "drift_mm_s": 5.619014824490746e-05,
+          "angular_drift_deg_s": 0.0016224671908132988,
+          "peak_100ms_mm_s": 0.12663474509596304,
+          "peak_100ms_deg_s": 0.16158806980024978
+        },
+        "max_center_error_last_second_mm": 0.5246376332973625,
+        "max_speed_last_second_mm_s": 5.817950966594494
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "supp-p142-draw02",
+      "family_id": "upright-pitch-142mm",
+      "split": "train",
+      "seed": 843108,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p142-draw02.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p142-draw02/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p142-draw02/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.05568547687050771,
+          "angular_diameter_deg": 0.07110128076240405,
+          "drift_mm_s": 0.00024397912610439674,
+          "angular_drift_deg_s": 0.003446763822065754,
+          "peak_100ms_mm_s": 0.5515508186157914,
+          "peak_100ms_deg_s": 0.7044822361634482
+        },
+        "max_center_error_last_second_mm": 1.5555273341875704,
+        "max_speed_last_second_mm_s": 12.548873193826962
+      },
+      "camera_archive": "demonstrations/supp-p142-draw02/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/supp-p142-draw02/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.05568547687050771,
+          "angular_diameter_deg": 0.07110128076240405,
+          "drift_mm_s": 0.00024397912610439674,
+          "angular_drift_deg_s": 0.003446763822065754,
+          "peak_100ms_mm_s": 0.5515508186157914,
+          "peak_100ms_deg_s": 0.7044822361634482
+        },
+        "max_center_error_last_second_mm": 1.5555273341875704,
+        "max_speed_last_second_mm_s": 12.548873193826962
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "supp-p143-draw02",
+      "family_id": "upright-pitch-143mm",
+      "split": "train",
+      "seed": 843109,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p143-draw02.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p143-draw02/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p143-draw02/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.07387769394371135,
+          "angular_diameter_deg": 0.09404156864956936,
+          "drift_mm_s": 0.00017937335438490543,
+          "angular_drift_deg_s": 7.603524193465848e-05,
+          "peak_100ms_mm_s": 0.0050604460502679865,
+          "peak_100ms_deg_s": 0.006384041893416279
+        },
+        "max_center_error_last_second_mm": 0.7548718664407397,
+        "max_speed_last_second_mm_s": 14.528090524836482
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "supp-p145-draw02",
+      "family_id": "upright-pitch-145mm",
+      "split": "train",
+      "seed": 843110,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p145-draw02.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p145-draw02/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p145-draw02/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.07380125316433436,
+          "angular_diameter_deg": 0.0940373606001327,
+          "drift_mm_s": 0.0001033365528535417,
+          "angular_drift_deg_s": 0.0009274601125818168,
+          "peak_100ms_mm_s": 0.003687901537281142,
+          "peak_100ms_deg_s": 0.0047055104927622585
+        },
+        "max_center_error_last_second_mm": 0.6702630721021527,
+        "max_speed_last_second_mm_s": 14.529248971273123
+      },
+      "camera_archive": "demonstrations/supp-p145-draw02/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/supp-p145-draw02/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.07380125316433436,
+          "angular_diameter_deg": 0.0940373606001327,
+          "drift_mm_s": 0.0001033365528535417,
+          "angular_drift_deg_s": 0.0009274601125818168,
+          "peak_100ms_mm_s": 0.003687901537281142,
+          "peak_100ms_deg_s": 0.0047055104927622585
+        },
+        "max_center_error_last_second_mm": 0.6702630721021527,
+        "max_speed_last_second_mm_s": 14.529248971273123
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "supp-p147-draw02",
+      "family_id": "upright-pitch-147mm",
+      "split": "train",
+      "seed": 843111,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p147-draw02.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p147-draw02/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p147-draw02/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.04688174662620301,
+          "angular_diameter_deg": 0.059872098517405554,
+          "drift_mm_s": 5.7082472763320747e-05,
+          "angular_drift_deg_s": 0.0029128489060549624,
+          "peak_100ms_mm_s": 0.35368680558409293,
+          "peak_100ms_deg_s": 0.4495624930914765
+        },
+        "max_center_error_last_second_mm": 9.051562872794062,
+        "max_speed_last_second_mm_s": 11.577209533305332
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "supp-p139-draw03",
+      "family_id": "upright-pitch-139mm",
+      "split": "train",
+      "seed": 843112,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p139-draw03.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p139-draw03/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p139-draw03/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.012049854664170016,
+          "angular_diameter_deg": 0.015452205894365497,
+          "drift_mm_s": 0.00018480898429757388,
+          "angular_drift_deg_s": 0.003097592042977803,
+          "peak_100ms_mm_s": 0.11884147964464845,
+          "peak_100ms_deg_s": 0.15146148577886187
+        },
+        "max_center_error_last_second_mm": 1.6949115603810208,
+        "max_speed_last_second_mm_s": 5.750021977789584
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "supp-p141-draw03",
+      "family_id": "upright-pitch-141mm",
+      "split": "train",
+      "seed": 843113,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p141-draw03.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p141-draw03/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p141-draw03/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.012819488404365637,
+          "angular_diameter_deg": 0.01628868198784881,
+          "drift_mm_s": 9.567997872642636e-05,
+          "angular_drift_deg_s": 0.00040908805200822395,
+          "peak_100ms_mm_s": 0.1221201023298688,
+          "peak_100ms_deg_s": 0.15563421700121507
+        },
+        "max_center_error_last_second_mm": 1.9017140364170104,
+        "max_speed_last_second_mm_s": 5.82992804071199
+      },
+      "camera_archive": "demonstrations/supp-p141-draw03/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/supp-p141-draw03/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.012819488404365637,
+          "angular_diameter_deg": 0.01628868198784881,
+          "drift_mm_s": 9.567997872642636e-05,
+          "angular_drift_deg_s": 0.00040908805200822395,
+          "peak_100ms_mm_s": 0.1221201023298688,
+          "peak_100ms_deg_s": 0.15563421700121507
+        },
+        "max_center_error_last_second_mm": 1.9017140364170104,
+        "max_speed_last_second_mm_s": 5.82992804071199
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "supp-p142-draw03",
+      "family_id": "upright-pitch-142mm",
+      "split": "train",
+      "seed": 843114,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p142-draw03.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p142-draw03/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p142-draw03/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.02899071699826735,
+          "angular_diameter_deg": 0.036902174673685374,
+          "drift_mm_s": 0.0002650705217392705,
+          "angular_drift_deg_s": 0.00044980396473527683,
+          "peak_100ms_mm_s": 0.23818884806148719,
+          "peak_100ms_deg_s": 0.30366616892792475
+        },
+        "max_center_error_last_second_mm": 0.8551324929936777,
+        "max_speed_last_second_mm_s": 8.675950400831626
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "supp-p143-draw03",
+      "family_id": "upright-pitch-143mm",
+      "split": "train",
+      "seed": 843115,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p143-draw03.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/demonstrations/supp-p143-draw03/attempt-01/trace.npz",
+      "source_camera": "../mahjong_adaptation_supplement_01/demonstrations/supp-p143-draw03/attempt-01/demonstration.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/demonstrations/supp-p143-draw03/attempt-01/trace.npz",
+        "v1_pass": true,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.008464413191746477,
+          "angular_diameter_deg": 0.010211337973150415,
+          "drift_mm_s": 0.0010950226274427893,
+          "angular_drift_deg_s": 0.0012890577952741923,
+          "peak_100ms_mm_s": 0.07953208746537682,
+          "peak_100ms_deg_s": 0.10130071992910514
+        },
+        "max_center_error_last_second_mm": 1.904109665676519,
+        "max_speed_last_second_mm_s": 3.7094899025969834
+      },
+      "camera_archive": "../mahjong_adaptation_supplement_01/demonstrations/supp-p143-draw03/attempt-01/demonstration.npz",
+      "camera_trace": "../mahjong_adaptation_supplement_01/demonstrations/supp-p143-draw03/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": true,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.008464413191746477,
+          "angular_diameter_deg": 0.010211337973150415,
+          "drift_mm_s": 0.0010950226274427893,
+          "angular_drift_deg_s": 0.0012890577952741923,
+          "peak_100ms_mm_s": 0.07953208746537682,
+          "peak_100ms_deg_s": 0.10130071992910514
+        },
+        "max_center_error_last_second_mm": 1.904109665676519,
+        "max_speed_last_second_mm_s": 3.7094899025969834
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "supp-p145-draw03",
+      "family_id": "upright-pitch-145mm",
+      "split": "train",
+      "seed": 843116,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p145-draw03.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p145-draw03/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p145-draw03/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.056128713228992606,
+          "angular_diameter_deg": 0.07143780000568441,
+          "drift_mm_s": 0.0007425693408240799,
+          "angular_drift_deg_s": 0.0035773770981818867,
+          "peak_100ms_mm_s": 0.5543555913613759,
+          "peak_100ms_deg_s": 0.7062204820927573
+        },
+        "max_center_error_last_second_mm": 2.284776592156551,
+        "max_speed_last_second_mm_s": 12.626376599157851
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "supp-p147-draw03",
+      "family_id": "upright-pitch-147mm",
+      "split": "train",
+      "seed": 843117,
+      "cohort": "historical_training_screen",
+      "layout_path": "layouts/supp-p147-draw03.json",
+      "source_trace": "../mahjong_adaptation_supplement_01/screens/supp-p147-draw03/attempt-01/trace.npz",
+      "screen": {
+        "trace": "../mahjong_adaptation_supplement_01/screens/supp-p147-draw03/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.02865381679539225,
+          "angular_diameter_deg": 0.03646099255713874,
+          "drift_mm_s": 0.0003804035565820886,
+          "angular_drift_deg_s": 0.0004112368006061765,
+          "peak_100ms_mm_s": 0.23567191500358692,
+          "peak_100ms_deg_s": 0.3002519191055668
+        },
+        "max_center_error_last_second_mm": 2.0530904345589223,
+        "max_speed_last_second_mm_s": 8.646226664083573
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "v2-train-p139-d1",
+      "family_id": "upright-pitch-139mm",
+      "split": "train",
+      "seed": 861120,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p139-d1.json",
+      "screen": {
+        "trace": "screens/v2-train-p139-d1/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.02861162310212898,
+          "angular_diameter_deg": 0.03651047613121096,
+          "drift_mm_s": 0.00029987879097322415,
+          "angular_drift_deg_s": 0.00038040653093159287,
+          "peak_100ms_mm_s": 0.23554819603666557,
+          "peak_100ms_deg_s": 0.30023679055478114
+        },
+        "max_center_error_last_second_mm": 1.0614037092959272,
+        "max_speed_last_second_mm_s": 8.646602296947398
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "v2-train-p141-d1",
+      "family_id": "upright-pitch-141mm",
+      "split": "train",
+      "seed": 861121,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p141-d1.json",
+      "screen": {
+        "trace": "screens/v2-train-p141-d1/attempt-01/trace.npz",
+        "v1_pass": true,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.006182580304222309,
+          "angular_diameter_deg": 0.008157389318844358,
+          "drift_mm_s": 0.00020139311763484524,
+          "angular_drift_deg_s": 0.0029115965279834844,
+          "peak_100ms_mm_s": 0.012120220215795374,
+          "peak_100ms_deg_s": 0.015610944858852458
+        },
+        "max_center_error_last_second_mm": 1.0377809811264238,
+        "max_speed_last_second_mm_s": 2.885364213799497
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "v2-train-p142-d1",
+      "family_id": "upright-pitch-142mm",
+      "split": "train",
+      "seed": 861122,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p142-d1.json",
+      "screen": {
+        "trace": "screens/v2-train-p142-d1/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.18357343297208578,
+          "angular_diameter_deg": 0.2336800958220718,
+          "drift_mm_s": 0.0005515322698540668,
+          "angular_drift_deg_s": 0.0007149512425026264,
+          "peak_100ms_mm_s": 0.8370372813310136,
+          "peak_100ms_deg_s": 1.041878196702104
+        },
+        "max_center_error_last_second_mm": 0.6350457117108785,
+        "max_speed_last_second_mm_s": 23.59545913603422
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "v2-train-p143-d1",
+      "family_id": "upright-pitch-143mm",
+      "split": "train",
+      "seed": 861123,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p143-d1.json",
+      "screen": {
+        "trace": "screens/v2-train-p143-d1/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": false,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.141294989159285,
+          "angular_diameter_deg": 0.18031284998657482,
+          "drift_mm_s": 0.004136613191419111,
+          "angular_drift_deg_s": 0.005657495681812756,
+          "peak_100ms_mm_s": 1.3914518121820396,
+          "peak_100ms_deg_s": 1.7748424898076949
+        },
+        "max_center_error_last_second_mm": 0.9692637840880494,
+        "max_speed_last_second_mm_s": 20.54956889948459
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "v2-train-p145-d1",
+      "family_id": "upright-pitch-145mm",
+      "split": "train",
+      "seed": 861124,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p145-d1.json",
+      "screen": {
+        "trace": "screens/v2-train-p145-d1/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.07384627084751143,
+          "angular_diameter_deg": 0.09416430773315541,
+          "drift_mm_s": 0.00021412758567032264,
+          "angular_drift_deg_s": 0.0030390387218260776,
+          "peak_100ms_mm_s": 0.0011272760534781821,
+          "peak_100ms_deg_s": 0.0032605024281056353
+        },
+        "max_center_error_last_second_mm": 0.8648778206803251,
+        "max_speed_last_second_mm_s": 14.525599055927001
+      },
+      "camera_archive": "demonstrations/v2-train-p145-d1/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/v2-train-p145-d1/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.07384627084751143,
+          "angular_diameter_deg": 0.09416430773315541,
+          "drift_mm_s": 0.00021412758567032264,
+          "angular_drift_deg_s": 0.0030390387218260776,
+          "peak_100ms_mm_s": 0.0011272760534781821,
+          "peak_100ms_deg_s": 0.0032605024281056353
+        },
+        "max_center_error_last_second_mm": 0.8648778206803251,
+        "max_speed_last_second_mm_s": 14.525599055927001
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "v2-train-p147-d1",
+      "family_id": "upright-pitch-147mm",
+      "split": "train",
+      "seed": 861125,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p147-d1.json",
+      "screen": {
+        "trace": "screens/v2-train-p147-d1/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.028665838469984464,
+          "angular_diameter_deg": 0.03645984903476991,
+          "drift_mm_s": 0.00017309444279487723,
+          "angular_drift_deg_s": 0.00047530491686508767,
+          "peak_100ms_mm_s": 0.23566582612450113,
+          "peak_100ms_deg_s": 0.3002079553276842
+        },
+        "max_center_error_last_second_mm": 0.6421372424858015,
+        "max_speed_last_second_mm_s": 8.645900836829476
+      },
+      "camera_archive": "demonstrations/v2-train-p147-d1/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/v2-train-p147-d1/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.028665838469984464,
+          "angular_diameter_deg": 0.03645984903476991,
+          "drift_mm_s": 0.00017309444279487723,
+          "angular_drift_deg_s": 0.00047530491686508767,
+          "peak_100ms_mm_s": 0.23566582612450113,
+          "peak_100ms_deg_s": 0.3002079553276842
+        },
+        "max_center_error_last_second_mm": 0.6421372424858015,
+        "max_speed_last_second_mm_s": 8.645900836829476
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "v2-train-p139-d2",
+      "family_id": "upright-pitch-139mm",
+      "split": "train",
+      "seed": 861126,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p139-d2.json",
+      "screen": {
+        "trace": "screens/v2-train-p139-d2/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": false,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.22795526113849782,
+          "angular_diameter_deg": 0.2897276669024694,
+          "drift_mm_s": 0.009088002686871734,
+          "angular_drift_deg_s": 0.012415642040450113,
+          "peak_100ms_mm_s": 1.633080913744803,
+          "peak_100ms_deg_s": 2.0501228613482785
+        },
+        "max_center_error_last_second_mm": 2.733166902583502,
+        "max_speed_last_second_mm_s": 26.695572369609227
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "v2-train-p141-d2",
+      "family_id": "upright-pitch-141mm",
+      "split": "train",
+      "seed": 861127,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p141-d2.json",
+      "screen": {
+        "trace": "screens/v2-train-p141-d2/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.012831009489101368,
+          "angular_diameter_deg": 0.016193729190069305,
+          "drift_mm_s": 0.00023254934187055145,
+          "angular_drift_deg_s": 0.0011069400540361792,
+          "peak_100ms_mm_s": 0.12485807800148534,
+          "peak_100ms_deg_s": 0.1594322847545027
+        },
+        "max_center_error_last_second_mm": 0.634346078305347,
+        "max_speed_last_second_mm_s": 5.82445948910895
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "v2-train-p142-d2",
+      "family_id": "upright-pitch-142mm",
+      "split": "train",
+      "seed": 861128,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p142-d2.json",
+      "screen": {
+        "trace": "screens/v2-train-p142-d2/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.05543177178554664,
+          "angular_diameter_deg": 0.07062936628417754,
+          "drift_mm_s": 0.00028435855421710045,
+          "angular_drift_deg_s": 0.0014147290428813974,
+          "peak_100ms_mm_s": 0.5492329429094553,
+          "peak_100ms_deg_s": 0.700190129525708
+        },
+        "max_center_error_last_second_mm": 0.5988901245243975,
+        "max_speed_last_second_mm_s": 12.618826624700887
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "v2-train-p143-d2",
+      "family_id": "upright-pitch-143mm",
+      "split": "train",
+      "seed": 861129,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p143-d2.json",
+      "screen": {
+        "trace": "screens/v2-train-p143-d2/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": false,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": false,
+          "controlled_insertion": false,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": false,
+          "controlled_insertion": false,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.1404101242114361,
+          "angular_diameter_deg": 0.17897329537223106,
+          "drift_mm_s": 0.001633408377109406,
+          "angular_drift_deg_s": 0.004040717505312291,
+          "peak_100ms_mm_s": 1.38479967505612,
+          "peak_100ms_deg_s": 1.7638451665657326
+        },
+        "max_center_error_last_second_mm": 7.836653453766964,
+        "max_speed_last_second_mm_s": 20.541899206946134
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "v2-train-p145-d2",
+      "family_id": "upright-pitch-145mm",
+      "split": "train",
+      "seed": 861130,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p145-d2.json",
+      "screen": {
+        "trace": "screens/v2-train-p145-d2/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.04691698974314522,
+          "angular_diameter_deg": 0.05976268360070199,
+          "drift_mm_s": 0.00018670567557364844,
+          "angular_drift_deg_s": 0.0007702219858745603,
+          "peak_100ms_mm_s": 0.35364532039503166,
+          "peak_100ms_deg_s": 0.44919833897718425
+        },
+        "max_center_error_last_second_mm": 0.7419388699731504,
+        "max_speed_last_second_mm_s": 11.571059126129828
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "v2-train-p147-d2",
+      "family_id": "upright-pitch-147mm",
+      "split": "train",
+      "seed": 861131,
+      "cohort": "prospective_train",
+      "layout_path": "layouts/v2-train-p147-d2.json",
+      "screen": {
+        "trace": "screens/v2-train-p147-d2/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.05566487375755924,
+          "angular_diameter_deg": 0.0709768510888571,
+          "drift_mm_s": 0.0004119931657688475,
+          "angular_drift_deg_s": 0.003475724358305812,
+          "peak_100ms_mm_s": 0.5523067949397761,
+          "peak_100ms_deg_s": 0.7036640439674303
+        },
+        "max_center_error_last_second_mm": 0.6037920495273038,
+        "max_speed_last_second_mm_s": 12.623906473501028
+      },
+      "camera_archive": "demonstrations/v2-train-p147-d2/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/v2-train-p147-d2/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.05566487375755924,
+          "angular_diameter_deg": 0.0709768510888571,
+          "drift_mm_s": 0.0004119931657688475,
+          "angular_drift_deg_s": 0.003475724358305812,
+          "peak_100ms_mm_s": 0.5523067949397761,
+          "peak_100ms_deg_s": 0.7036640439674303
+        },
+        "max_center_error_last_second_mm": 0.6037920495273038,
+        "max_speed_last_second_mm_s": 12.623906473501028
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "v2-validation-p130.6-d1",
+      "family_id": "upright-pitch-130.6mm",
+      "split": "validation",
+      "seed": 861132,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p130.6-d1.json",
+      "screen": {
+        "trace": "screens/v2-validation-p130.6-d1/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.02974462594586999,
+          "angular_diameter_deg": 0.03833872218136327,
+          "drift_mm_s": 0.0009059511429447293,
+          "angular_drift_deg_s": 0.011702034826908984,
+          "peak_100ms_mm_s": 0.2377770025296289,
+          "peak_100ms_deg_s": 0.30243720161019
+        },
+        "max_center_error_last_second_mm": 2.322199562154684,
+        "max_speed_last_second_mm_s": 8.664897815594077
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "v2-validation-p144.6-d1",
+      "family_id": "upright-pitch-144.6mm",
+      "split": "validation",
+      "seed": 861133,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p144.6-d1.json",
+      "screen": {
+        "trace": "screens/v2-validation-p144.6-d1/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.0557107716386034,
+          "angular_diameter_deg": 0.07067666963075825,
+          "drift_mm_s": 0.0005220606939686154,
+          "angular_drift_deg_s": 0.005603312477878201,
+          "peak_100ms_mm_s": 0.5487688656242937,
+          "peak_100ms_deg_s": 0.6989655255359359
+        },
+        "max_center_error_last_second_mm": 1.33830323750555,
+        "max_speed_last_second_mm_s": 12.616555345307294
+      },
+      "camera_archive": "demonstrations/v2-validation-p144.6-d1/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/v2-validation-p144.6-d1/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.0557107716386034,
+          "angular_diameter_deg": 0.07067666963075825,
+          "drift_mm_s": 0.0005220606939686154,
+          "angular_drift_deg_s": 0.005603312477878201,
+          "peak_100ms_mm_s": 0.5487688656242937,
+          "peak_100ms_deg_s": 0.6989655255359359
+        },
+        "max_center_error_last_second_mm": 1.33830323750555,
+        "max_speed_last_second_mm_s": 12.616555345307294
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "v2-validation-p152.6-d1",
+      "family_id": "upright-pitch-152.6mm",
+      "split": "validation",
+      "seed": 861134,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p152.6-d1.json",
+      "screen": {
+        "trace": "screens/v2-validation-p152.6-d1/attempt-01/trace.npz",
+        "v1_pass": true,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.006201042211429227,
+          "angular_diameter_deg": 0.007997339627983668,
+          "drift_mm_s": 0.00020844864392099998,
+          "angular_drift_deg_s": 0.0022475204724389797,
+          "peak_100ms_mm_s": 0.019494497442320905,
+          "peak_100ms_deg_s": 0.02445097705509788
+        },
+        "max_center_error_last_second_mm": 0.8213370761777448,
+        "max_speed_last_second_mm_s": 2.91565283518069
+      },
+      "camera_archive": "demonstrations/v2-validation-p152.6-d1/attempt-01/demonstration.npz",
+      "camera_trace": "demonstrations/v2-validation-p152.6-d1/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": true,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.006201042211429227,
+          "angular_diameter_deg": 0.007997339627983668,
+          "drift_mm_s": 0.00020844864392099998,
+          "angular_drift_deg_s": 0.0022475204724389797,
+          "peak_100ms_mm_s": 0.019494497442320905,
+          "peak_100ms_deg_s": 0.02445097705509788
+        },
+        "max_center_error_last_second_mm": 0.8213370761777448,
+        "max_speed_last_second_mm_s": 2.91565283518069
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "v2-validation-p130.6-d2",
+      "family_id": "upright-pitch-130.6mm",
+      "split": "validation",
+      "seed": 861135,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p130.6-d2.json",
+      "screen": {
+        "trace": "screens/v2-validation-p130.6-d2/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": false,
+          "controlled_insertion": false,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": false
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": false,
+          "controlled_insertion": false,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": false
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.028584462785676966,
+          "angular_diameter_deg": 0.03646263810441756,
+          "drift_mm_s": 0.0002943230791981097,
+          "angular_drift_deg_s": 0.000703297929911248,
+          "peak_100ms_mm_s": 0.23559259540778513,
+          "peak_100ms_deg_s": 0.3002070102080548
+        },
+        "max_center_error_last_second_mm": 4.121754493049426,
+        "max_speed_last_second_mm_s": 8.645988506272548
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "v2-validation-p144.6-d2",
+      "family_id": "upright-pitch-144.6mm",
+      "split": "validation",
+      "seed": 861136,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p144.6-d2.json",
+      "screen": {
+        "trace": "screens/v2-validation-p144.6-d2/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.029695316442197764,
+          "angular_diameter_deg": 0.0378244829454427,
+          "drift_mm_s": 0.0008332113318415793,
+          "angular_drift_deg_s": 0.006048127976177746,
+          "peak_100ms_mm_s": 0.24279054865977476,
+          "peak_100ms_deg_s": 0.3095298391871982
+        },
+        "max_center_error_last_second_mm": 0.7688245053876176,
+        "max_speed_last_second_mm_s": 8.668690108477485
+      },
+      "camera_archive": "demonstrations/v2-validation-p144.6-d2/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/v2-validation-p144.6-d2/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.029695316442197764,
+          "angular_diameter_deg": 0.0378244829454427,
+          "drift_mm_s": 0.0008332113318415793,
+          "angular_drift_deg_s": 0.006048127976177746,
+          "peak_100ms_mm_s": 0.24279054865977476,
+          "peak_100ms_deg_s": 0.3095298391871982
+        },
+        "max_center_error_last_second_mm": 0.7688245053876176,
+        "max_speed_last_second_mm_s": 8.668690108477485
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "v2-validation-p152.6-d2",
+      "family_id": "upright-pitch-152.6mm",
+      "split": "validation",
+      "seed": 861137,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p152.6-d2.json",
+      "screen": {
+        "trace": "screens/v2-validation-p152.6-d2/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.029115241692648952,
+          "angular_diameter_deg": 0.03694714288035806,
+          "drift_mm_s": 0.00038038119483680224,
+          "angular_drift_deg_s": 0.0026743242021876924,
+          "peak_100ms_mm_s": 0.23884081180396222,
+          "peak_100ms_deg_s": 0.30415587248034576
+        },
+        "max_center_error_last_second_mm": 0.6890897530361476,
+        "max_speed_last_second_mm_s": 8.686929410530094
+      },
+      "camera_archive": "demonstrations/v2-validation-p152.6-d2/attempt-01/camera_evidence.npz",
+      "camera_trace": "demonstrations/v2-validation-p152.6-d2/attempt-01/trace.npz",
+      "qualified": {
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.029115241692648952,
+          "angular_diameter_deg": 0.03694714288035806,
+          "drift_mm_s": 0.00038038119483680224,
+          "angular_drift_deg_s": 0.0026743242021876924,
+          "peak_100ms_mm_s": 0.23884081180396222,
+          "peak_100ms_deg_s": 0.30415587248034576
+        },
+        "max_center_error_last_second_mm": 0.6890897530361476,
+        "max_speed_last_second_mm_s": 8.686929410530094
+      },
+      "admitted": true,
+      "exclusion": null
+    },
+    {
+      "layout_id": "v2-validation-p130.6-d3",
+      "family_id": "upright-pitch-130.6mm",
+      "split": "validation",
+      "seed": 861138,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p130.6-d3.json",
+      "screen": {
+        "trace": "screens/v2-validation-p130.6-d3/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.0555156411856565,
+          "angular_diameter_deg": 0.07061711996418564,
+          "drift_mm_s": 0.00131319490785116,
+          "angular_drift_deg_s": 0.0019059341432379878,
+          "peak_100ms_mm_s": 0.5485156207340945,
+          "peak_100ms_deg_s": 0.6995023450894315
+        },
+        "max_center_error_last_second_mm": 2.375459919733179,
+        "max_speed_last_second_mm_s": 12.619393190640372
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "v2-validation-p144.6-d3",
+      "family_id": "upright-pitch-144.6mm",
+      "split": "validation",
+      "seed": 861139,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p144.6-d3.json",
+      "screen": {
+        "trace": "screens/v2-validation-p144.6-d3/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.10437714959153256,
+          "angular_diameter_deg": 0.13314435936647018,
+          "drift_mm_s": 0.0015005251550737014,
+          "angular_drift_deg_s": 0.004399487104072999,
+          "peak_100ms_mm_s": 0.5922399928059259,
+          "peak_100ms_deg_s": 0.7456923767014803
+        },
+        "max_center_error_last_second_mm": 0.44189363456099046,
+        "max_speed_last_second_mm_s": 17.529099703453756
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "v2-validation-p152.6-d3",
+      "family_id": "upright-pitch-152.6mm",
+      "split": "validation",
+      "seed": 861140,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p152.6-d3.json",
+      "screen": {
+        "trace": "screens/v2-validation-p152.6-d3/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": false,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": false,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.006504855523450699,
+          "angular_diameter_deg": 0.008332611219570414,
+          "drift_mm_s": 0.00028852694822811923,
+          "angular_drift_deg_s": 0.0026994154142394016,
+          "peak_100ms_mm_s": 0.01819962026823458,
+          "peak_100ms_deg_s": 0.0231600706941907
+        },
+        "max_center_error_last_second_mm": 11.714084859746388,
+        "max_speed_last_second_mm_s": 2.948485299392969
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "v2-validation-p130.6-d4",
+      "family_id": "upright-pitch-130.6mm",
+      "split": "validation",
+      "seed": 861141,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p130.6-d4.json",
+      "screen": {
+        "trace": "screens/v2-validation-p130.6-d4/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": false,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": false,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": false,
+          "controlled_insertion": false,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": false,
+          "controlled_insertion": false,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.09184507271736998,
+          "angular_diameter_deg": 0.1148550254177741,
+          "drift_mm_s": 0.005323721638137017,
+          "angular_drift_deg_s": 0.0028893552295760805,
+          "peak_100ms_mm_s": 0.6683210132876835,
+          "peak_100ms_deg_s": 0.7191443363522988
+        },
+        "max_center_error_last_second_mm": 5.786259174361412,
+        "max_speed_last_second_mm_s": 17.881191469721877
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "failed_physical_screen"
+    },
+    {
+      "layout_id": "v2-validation-p144.6-d4",
+      "family_id": "upright-pitch-144.6mm",
+      "split": "validation",
+      "seed": 861142,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p144.6-d4.json",
+      "screen": {
+        "trace": "screens/v2-validation-p144.6-d4/attempt-01/trace.npz",
+        "v1_pass": false,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": false,
+          "final_stable_release": false,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.01186190903210659,
+          "angular_diameter_deg": 0.015054565222513397,
+          "drift_mm_s": 7.71823800068586e-05,
+          "angular_drift_deg_s": 0.00039684962016381983,
+          "peak_100ms_mm_s": 0.11793167180311918,
+          "peak_100ms_deg_s": 0.1504939258314293
+        },
+        "max_center_error_last_second_mm": 1.5799017977426308,
+        "max_speed_last_second_mm_s": 5.745439032144928
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    },
+    {
+      "layout_id": "v2-validation-p152.6-d4",
+      "family_id": "upright-pitch-152.6mm",
+      "split": "validation",
+      "seed": 861143,
+      "cohort": "prospective_validation",
+      "layout_path": "layouts/v2-validation-p152.6-d4.json",
+      "screen": {
+        "trace": "screens/v2-validation-p152.6-d4/attempt-01/trace.npz",
+        "v1_pass": true,
+        "v2_pass": true,
+        "v2_quiet": true,
+        "nonmotion_gates_pass": true,
+        "v1_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "nonmotion_milestones": {
+          "starts_outside_destination": true,
+          "bilateral_contact": true,
+          "bilateral_unsupported_lift": true,
+          "raised_carried_crossing": true,
+          "controlled_insertion": true,
+          "any_stable_release": true,
+          "final_stable_release": true,
+          "neighbors_preserved": true
+        },
+        "samples": 10126,
+        "motion": {
+          "diameter_mm": 0.006408942760510546,
+          "angular_diameter_deg": 0.00892975713514355,
+          "drift_mm_s": 0.000340935683060907,
+          "angular_drift_deg_s": 0.004394165390740221,
+          "peak_100ms_mm_s": 0.019206335418153912,
+          "peak_100ms_deg_s": 0.024700155313854923
+        },
+        "max_center_error_last_second_mm": 1.6480678569781044,
+        "max_speed_last_second_mm_s": 2.9362279069925923
+      },
+      "camera_archive": null,
+      "camera_trace": null,
+      "qualified": null,
+      "admitted": false,
+      "exclusion": "preregistered_camera_quota"
+    }
+  ],
+  "source": "Project/outputs/mahjong_motor_v2_01/dataset.json"
+}

@@ -1,0 +1,58 @@
+{
+  "A": {
+    "input_roots": 40,
+    "label_selected_candidates": 137,
+    "label_selected_roots": 38,
+    "exported_candidates": 137,
+    "exported_roots": 38
+  },
+  "B": {
+    "input_roots": 319,
+    "label_selected_candidates": 992,
+    "label_selected_roots": 290,
+    "exported_candidates": 992,
+    "exported_roots": 290
+  },
+  "Cc": {
+    "input_roots": 29,
+    "label_selected_candidates": 74,
+    "label_selected_roots": 28,
+    "exported_candidates": 74,
+    "exported_roots": 28
+  },
+  "D": {
+    "input_roots": 90,
+    "label_selected_candidates": 252,
+    "label_selected_roots": 75,
+    "exported_candidates": 252,
+    "exported_roots": 75
+  },
+  "Ec": {
+    "input_roots": 56,
+    "label_selected_candidates": 121,
+    "label_selected_roots": 56,
+    "exported_candidates": 121,
+    "exported_roots": 56
+  },
+  "En": {
+    "input_roots": 112,
+    "label_selected_candidates": 82,
+    "label_selected_roots": 28,
+    "exported_candidates": 82,
+    "exported_roots": 28
+  },
+  "F": {
+    "input_roots": 96,
+    "label_selected_candidates": 88,
+    "label_selected_roots": 26,
+    "exported_candidates": 88,
+    "exported_roots": 26
+  },
+  "G": {
+    "input_roots": 169,
+    "label_selected_candidates": 547,
+    "label_selected_roots": 152,
+    "exported_candidates": 547,
+    "exported_roots": 152
+  }
+}

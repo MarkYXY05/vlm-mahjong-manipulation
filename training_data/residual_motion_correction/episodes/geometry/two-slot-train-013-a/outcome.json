@@ -1,0 +1,221 @@
+{
+  "family_id": "two-slot-train-013",
+  "episode_id": "geometry/two-slot-train-013-a",
+  "split": "train",
+  "source_kind": "geometric_imitation",
+  "method": "geometry",
+  "seed": 32110013,
+  "case_id": "two-slot-train-013-a",
+  "start_type": "reset_with_shared_visual_preposition",
+  "point_source": "/work/Project/outputs/libero_mahjong_v1/two_slot_v2/episodes/two-slot-train-013-a/localization.json",
+  "point_source_receipt": {
+    "bytes": 1752,
+    "crc32": "1ad66844"
+  },
+  "residual_cap_m": null,
+  "root_id": null,
+  "branch_id": null,
+  "exact_source_rgb": true,
+  "target_top_world_m": [
+    -0.12803840477333706,
+    -0.015045411553023592,
+    0.9400000000000001
+  ],
+  "target_reprojection_max_abs": 0.0,
+  "controller": {
+    "use_delta": true,
+    "input_min_xy": [
+      -1.0,
+      -1.0
+    ],
+    "input_max_xy": [
+      1.0,
+      1.0
+    ],
+    "output_min_xy_m": [
+      -0.05,
+      -0.05
+    ],
+    "output_max_xy_m": [
+      0.05,
+      0.05
+    ]
+  },
+  "handoff_time_s": 5.049999999999666,
+  "handoff_action_count": 101,
+  "actor": {
+    "model": "pi05_libero",
+    "checkpoint": "gs://openpi-assets/checkpoints/pi05_libero",
+    "openpi_revision": "215abfb217dbac7d5f1273282331b9b1866c0479",
+    "device": "Tesla V100-SXM2-16GB",
+    "backend": "gpu",
+    "jax_version": "0.5.3",
+    "horizon": 10,
+    "noise_dim": 32,
+    "output_dim": 7,
+    "noise_generator": "numpy.PCG64/standard_normal/float32",
+    "critic_enabled": false
+  },
+  "termination": "qualified_held_after_corridor",
+  "policy_steps": 35,
+  "prepared": true,
+  "intervention_xy_m": null,
+  "intervention_executed_steps": 0,
+  "direct_upright_lift": true,
+  "direct_lift": true,
+  "upright_before_grasp": true,
+  "fell_before_grasp": false,
+  "fell_then_lifted": false,
+  "incoming_ever_fallen": false,
+  "protected_fallen": [],
+  "direct_protected_lift": true,
+  "grasped": true,
+  "lifted": true,
+  "current_held": true,
+  "current_held_details": {
+    "clearance_m": 0.11904743864587986,
+    "contiguous_grasp_s": 0.7599999999999163,
+    "both_pads": true,
+    "protected_fallen": []
+  },
+  "first_event_seconds": {
+    "grasped": 6.139999999999546,
+    "lifted": 6.1879999999995405
+  },
+  "first_robot_contact": {
+    "time_s": 5.631999999999602,
+    "time_from_handoff_s": 0.5819999999999359,
+    "pad_minus_actual_tile_top_xyz_m": [
+      -0.0022894604103999294,
+      0.0004834750675181774,
+      -0.02733824476052149
+    ],
+    "signed_world_x_m": -0.0022894604103999294,
+    "absolute_world_x_m": 0.0022894604103999294,
+    "signed_away_from_robot_base_m": -0.002302917088111823,
+    "pad_minus_vlm_top_xyz_m": [
+      -0.0036067205541202574,
+      -0.00037572613366881197,
+      -0.02755375560095563
+    ]
+  },
+  "first_pad_contact": {
+    "time_s": 6.023999999999559,
+    "time_from_handoff_s": 0.9739999999998927,
+    "pad_minus_actual_tile_top_xyz_m": [
+      -0.0015860886300579358,
+      0.0019360386379125346,
+      -0.026690791131083302
+    ],
+    "signed_world_x_m": -0.0015860886300579358,
+    "absolute_world_x_m": 0.0015860886300579358,
+    "signed_away_from_robot_base_m": -0.0016433781058949283,
+    "pad_minus_vlm_top_xyz_m": [
+      -0.002904032967561032,
+      0.001076361801780279,
+      -0.026906443002391423
+    ]
+  },
+  "no_robot_contact": false,
+  "empty_grasp": false,
+  "physical": {
+    "selected": false,
+    "grasped": true,
+    "lifted": true,
+    "transported": false,
+    "released": false,
+    "placed_stable": false,
+    "stable_insert": false,
+    "protected_fallen": [],
+    "incoming_fallen": false,
+    "pickup_chain": false,
+    "success": false,
+    "first_event_seconds": {
+      "grasped": 6.139999999999546,
+      "lifted": 6.1879999999995405
+    },
+    "first_failure_stage": "transported",
+    "simulation_seconds": 6.799999999999473,
+    "per_tile": {
+      "incoming": {
+        "base_on_table": false,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 0.9017843233541487
+      },
+      "a_left": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 8.537736462515939e-07
+      },
+      "a_right": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 8.537736462515939e-07
+      },
+      "b_left": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 8.537736462515939e-07
+      },
+      "b_right": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 8.537736462515939e-07
+      }
+    },
+    "geometry": {
+      "selected_slot": "a",
+      "slots": {
+        "a": {
+          "clear_gap_m": 0.057828207856953875,
+          "incoming_row_extent_m": 0.03215885100058949,
+          "incoming_clearances_m": [
+            0.16916349746138454,
+            -0.14349414060502017
+          ]
+        },
+        "b": {
+          "clear_gap_m": 0.07586022709106781,
+          "incoming_row_extent_m": 0.03299381796229581,
+          "incoming_clearances_m": [
+            -0.09528107847106998,
+            0.13814748759984197
+          ]
+        }
+      },
+      "clear_gap_m": 0.057828207856953875,
+      "incoming_row_extent_m": 0.03215885100058949,
+      "incoming_clearances_m": [
+        0.16916349746138454,
+        -0.14349414060502017
+      ]
+    },
+    "chosen_slot": "a",
+    "object_names": [
+      "incoming",
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right"
+    ],
+    "active_mask": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protected_fallen_by_object": {
+      "a_left": false,
+      "a_right": false,
+      "b_left": false,
+      "b_right": false
+    }
+  },
+  "primary_rule": "Original sustained physical side-support fall; no new instantaneous tilt cutoff"
+}

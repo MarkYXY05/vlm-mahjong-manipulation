@@ -1,0 +1,31 @@
+{
+  "training_source": [
+    220000,
+    220239
+  ],
+  "calibration": [
+    230000,
+    230035
+  ],
+  "new_layout": [
+    240000,
+    240047
+  ],
+  "familiar_combo_boards": [
+    220000,
+    220047
+  ],
+  "held_programs": [
+    "back_blue",
+    "front_gold"
+  ],
+  "qualification": "at least two distinct positive eligible training targets per admitted training board",
+  "motor_steps": 2100,
+  "critic_steps": 1400,
+  "policy_horizon": 36,
+  "executed_prefix": 12,
+  "lambda_values": [
+    0,
+    1
+  ]
+}

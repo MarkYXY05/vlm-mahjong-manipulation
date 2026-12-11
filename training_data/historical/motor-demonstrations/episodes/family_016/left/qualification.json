@@ -1,0 +1,56 @@
+{
+  "layout_id": "family_016",
+  "family_id": "upright-pitch-133.9737mm",
+  "split": "train",
+  "pitch_mm": 133.9737,
+  "yaw_deg": 1.157803159796364,
+  "center_xy": [
+    -0.002221633851196421,
+    0.09830338751445283
+  ],
+  "seed": 202611306,
+  "side": "left",
+  "checks": {
+    "bilateral": true,
+    "unsupported": true,
+    "protected": true,
+    "upright": true,
+    "height": true,
+    "clear": true,
+    "near_edge": true,
+    "off_center": true,
+    "robot_clear": true
+  },
+  "accepted": true,
+  "gates": {
+    "eligible": true,
+    "controlled_until_release": true,
+    "neighbors_preserved": true,
+    "centered": true,
+    "fits_gap": true,
+    "upright": true,
+    "aligned": true,
+    "quiet": true,
+    "table_supported": true,
+    "released": true,
+    "unpropped": true
+  },
+  "peak_neighbor_displacement_m": [
+    1.7948290204602531e-06,
+    1.6320235252933179e-06
+  ],
+  "peak_neighbor_rotation_deg": [
+    0.0129968409531153,
+    0.014640816592539348
+  ],
+  "final_center_error_m": 0.0007053042689267019,
+  "tail_max_center_error_m": 0.0007060211280469004,
+  "control_steps": 282,
+  "physics_samples": 56401,
+  "replay_max_abs": 0.0,
+  "wall_seconds": 76.5619999999999,
+  "sha256": {
+    "episode.npz": "402861c3a508e9bd1b206d806aa055010f257651d46ec62e94ce383ec9704752",
+    "trace.npz": "69bb5ea953ef10d3c843c1ce081db887d089b067529357f964ef22f3bf2976eb"
+  }
+}

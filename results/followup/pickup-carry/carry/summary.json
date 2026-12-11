@@ -1,0 +1,100 @@
+{
+  "train_demonstrations": 72,
+  "train_blocker_demonstrations": 54,
+  "train_families": 24,
+  "validation_layouts": 16,
+  "results": {
+    "pickup": {
+      "none": {
+        "layouts": 6,
+        "contact": 4,
+        "grasp": 3,
+        "lift": 3,
+        "carry": 2,
+        "protected_intact": 6,
+        "stable_insertion": 0,
+        "successful_placement": 0,
+        "held_within_50_mm_of_gap": 1
+      },
+      "fixed": {
+        "layouts": 5,
+        "contact": 5,
+        "grasp": 5,
+        "lift": 5,
+        "carry": 1,
+        "protected_intact": 5,
+        "stable_insertion": 0,
+        "successful_placement": 0,
+        "held_within_50_mm_of_gap": 1
+      },
+      "return": {
+        "layouts": 5,
+        "contact": 3,
+        "grasp": 1,
+        "lift": 1,
+        "carry": 0,
+        "protected_intact": 5,
+        "stable_insertion": 0,
+        "successful_placement": 0,
+        "held_within_50_mm_of_gap": 0
+      },
+      "all": {
+        "layouts": 16,
+        "contact": 12,
+        "grasp": 9,
+        "lift": 9,
+        "carry": 3,
+        "protected_intact": 16,
+        "stable_insertion": 0,
+        "successful_placement": 0,
+        "held_within_50_mm_of_gap": 2
+      }
+    },
+    "carry": {
+      "none": {
+        "layouts": 6,
+        "contact": 4,
+        "grasp": 3,
+        "lift": 3,
+        "carry": 2,
+        "protected_intact": 6,
+        "stable_insertion": 0,
+        "successful_placement": 0,
+        "held_within_50_mm_of_gap": 1
+      },
+      "fixed": {
+        "layouts": 5,
+        "contact": 4,
+        "grasp": 3,
+        "lift": 3,
+        "carry": 1,
+        "protected_intact": 5,
+        "stable_insertion": 0,
+        "successful_placement": 0,
+        "held_within_50_mm_of_gap": 0
+      },
+      "return": {
+        "layouts": 5,
+        "contact": 4,
+        "grasp": 3,
+        "lift": 3,
+        "carry": 1,
+        "protected_intact": 5,
+        "stable_insertion": 0,
+        "successful_placement": 0,
+        "held_within_50_mm_of_gap": 0
+      },
+      "all": {
+        "layouts": 16,
+        "contact": 12,
+        "grasp": 9,
+        "lift": 9,
+        "carry": 4,
+        "protected_intact": 16,
+        "stable_insertion": 0,
+        "successful_placement": 0,
+        "held_within_50_mm_of_gap": 1
+      }
+    }
+  }
+}

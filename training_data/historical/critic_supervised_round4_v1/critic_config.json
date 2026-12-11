@@ -1,0 +1,50 @@
+{
+  "hidden_widths": [
+    32,
+    16
+  ],
+  "beta": 1.0,
+  "learning_rate": 0.003,
+  "epochs": 150,
+  "batch_size": 16,
+  "seed": 711,
+  "optimizer": "Adam",
+  "normalization": "Clip each raw context and executable prefix coordinate to its training minimum and maximum, then apply float64 training mean and population standard deviation before casting to model precision. Constant training coordinates map to zero.",
+  "validation_violation_cost": 1.0,
+  "study_stage": "insertion",
+  "candidate_count": 8,
+  "lambda_grid": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "progress_only_comparator": {
+    "beta": 0.0,
+    "epoch_selection": "validation_progress_mse",
+    "matched_seed_architecture_optimizer_schedule": true
+  },
+  "branch_contract": {
+    "generator_id": "mahjong_insertion_rbf_residual_v1",
+    "label_version": "upright_branch_v1"
+  },
+  "positive_lambda_grid": [
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "penalty_selection_unit": "equal_family_mean_of_eligible_root_utility",
+  "validation_gate": {
+    "minimum_roots": 12,
+    "minimum_families": 8,
+    "safe_and_violating_classes": true
+  },
+  "probability_transform": "raw_sigmoid_no_calibration",
+  "statistics": {
+    "bootstrap_seed": 4711,
+    "bootstrap_resamples": 10000,
+    "interval": "percentile_95"
+  }
+}

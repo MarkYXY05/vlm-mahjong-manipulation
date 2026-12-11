@@ -1,0 +1,40 @@
+{
+  "validation_layouts": 16,
+  "teacher_families": 24,
+  "teacher_demonstrations": 96,
+  "teacher_ticks": 17641,
+  "teacher_windows": 16777,
+  "counts": {
+    "current": {
+      "contact": 0,
+      "grasp": 0,
+      "lift": 0,
+      "carry": 0,
+      "protected_intact": 15,
+      "first_close_xy_mm_median": 69.17,
+      "first_close_above_top_mm_median": 81.12,
+      "best_low_close_xy_mm_median": 142.83
+    },
+    "control": {
+      "contact": 0,
+      "grasp": 0,
+      "lift": 0,
+      "carry": 0,
+      "protected_intact": 15,
+      "first_close_xy_mm_median": 52.61,
+      "first_close_above_top_mm_median": 152.12,
+      "best_low_close_xy_mm_median": 148.89
+    },
+    "pickup": {
+      "contact": 12,
+      "grasp": 9,
+      "lift": 9,
+      "carry": 3,
+      "protected_intact": 16,
+      "first_close_xy_mm_median": 21.31,
+      "first_close_above_top_mm_median": -26.02,
+      "best_low_close_xy_mm_median": 12.36
+    }
+  },
+  "passed_pilot": false
+}

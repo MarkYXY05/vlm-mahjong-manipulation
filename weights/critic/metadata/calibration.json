@@ -1,0 +1,32 @@
+{
+  "lambda_m": 0.02,
+  "grid": [
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "metrics": {
+    "0.005": [
+      0.14285714285714285,
+      -0.34693877551020413,
+      -0.01673300421065951
+    ],
+    "0.01": [
+      0.14285714285714285,
+      -0.34693877551020413,
+      -0.016722524748395383
+    ],
+    "0.02": [
+      0.14285714285714285,
+      -0.34693877551020413,
+      -0.01671204528613126
+    ],
+    "0.04": [
+      0.14285714285714285,
+      -0.34693877551020413,
+      -0.01671496503942243
+    ]
+  },
+  "protocol": "F development families only; common lambda selected by both-model mean stage/family-equal safe-useful, then fewer violations, then progress, then closest to 0.020 m. Old upright-only table keeps 0.020 m."
+}

@@ -1,0 +1,126 @@
+{
+  "model": "motor",
+  "board_limit": null,
+  "seed": 7187,
+  "steps": 2100,
+  "batch": 48,
+  "parameters": 177785,
+  "selected_step": 2100,
+  "validation_loss": 0.05093391356058419,
+  "train_rows": 147652,
+  "validation_rows": 24051,
+  "validation_history": [
+    {
+      "step": 1,
+      "validation_loss": 0.670556778088212,
+      "elapsed_s": 0.37
+    },
+    {
+      "step": 100,
+      "validation_loss": 0.17833139188587666,
+      "elapsed_s": 4.43
+    },
+    {
+      "step": 200,
+      "validation_loss": 0.13369038188830018,
+      "elapsed_s": 8.53
+    },
+    {
+      "step": 300,
+      "validation_loss": 0.11194997606799006,
+      "elapsed_s": 12.63
+    },
+    {
+      "step": 400,
+      "validation_loss": 0.09936069999821484,
+      "elapsed_s": 16.73
+    },
+    {
+      "step": 500,
+      "validation_loss": 0.09101407625712454,
+      "elapsed_s": 20.91
+    },
+    {
+      "step": 600,
+      "validation_loss": 0.08728451048955321,
+      "elapsed_s": 25.03
+    },
+    {
+      "step": 700,
+      "validation_loss": 0.08469869359396398,
+      "elapsed_s": 29.15
+    },
+    {
+      "step": 800,
+      "validation_loss": 0.08090778288897127,
+      "elapsed_s": 33.28
+    },
+    {
+      "step": 900,
+      "validation_loss": 0.07649767748080194,
+      "elapsed_s": 37.56
+    },
+    {
+      "step": 1000,
+      "validation_loss": 0.07312595413532108,
+      "elapsed_s": 41.65
+    },
+    {
+      "step": 1100,
+      "validation_loss": 0.07120066799689084,
+      "elapsed_s": 45.77
+    },
+    {
+      "step": 1200,
+      "validation_loss": 0.07124972937162966,
+      "elapsed_s": 49.87
+    },
+    {
+      "step": 1300,
+      "validation_loss": 0.06564061006065458,
+      "elapsed_s": 54.02
+    },
+    {
+      "step": 1400,
+      "validation_loss": 0.06282824440859258,
+      "elapsed_s": 58.95
+    },
+    {
+      "step": 1500,
+      "validation_loss": 0.06198734510689974,
+      "elapsed_s": 63.81
+    },
+    {
+      "step": 1600,
+      "validation_loss": 0.05459071975201368,
+      "elapsed_s": 68.67
+    },
+    {
+      "step": 1700,
+      "validation_loss": 0.056333144777454436,
+      "elapsed_s": 73.53
+    },
+    {
+      "step": 1800,
+      "validation_loss": 0.05268825334496796,
+      "elapsed_s": 78.4
+    },
+    {
+      "step": 1900,
+      "validation_loss": 0.05276749935001135,
+      "elapsed_s": 83.25
+    },
+    {
+      "step": 2000,
+      "validation_loss": 0.0517426555743441,
+      "elapsed_s": 88.21
+    },
+    {
+      "step": 2100,
+      "validation_loss": 0.05093391356058419,
+      "elapsed_s": 93.67
+    }
+  ],
+  "teacher_context": true,
+  "device": "cpu"
+}

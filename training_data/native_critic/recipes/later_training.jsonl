@@ -1,0 +1,7 @@
+{"uid":"M:right-entry-extra-train-002-numbered-b-open_0","family_group":"right-entry-extra-train-002","source_split":"train","use":"additional_eligible_training"}
+{"uid":"M:right-entry-extra-train-002-numbered-b-open_1","family_group":"right-entry-extra-train-002","source_split":"train","use":"additional_eligible_training"}
+{"uid":"M:right-entry-extra-train-004-numbered-a-compact_0","family_group":"right-entry-extra-train-004","source_split":"train","use":"additional_eligible_training"}
+{"uid":"M:right-entry-extra-train-004-numbered-a-seated_compact_q20","family_group":"right-entry-extra-train-004","source_split":"train","use":"additional_eligible_training"}
+{"uid":"M:right-entry-extra-train-004-numbered-b-open_0","family_group":"right-entry-extra-train-004","source_split":"train","use":"additional_eligible_training"}
+{"uid":"M:two-slot-train-013-b-legacy_compact_0","family_group":"native-vlm-train-013","source_split":"train","use":"additional_eligible_training"}
+{"uid":"M:two-slot-train-014-b-legacy_compact_0","family_group":"native-vlm-train-014","source_split":"train","use":"additional_eligible_training"}

@@ -1,0 +1,257 @@
+{
+  "branches": [
+    {
+      "branch": "data/gcp-contact-transfer-nov29",
+      "commit": "b85db2a26b3dcd663ab22b9991da4daa2924700c"
+    },
+    {
+      "branch": "data/gcp-numbered-residual-nov29",
+      "commit": "de1a46fbda7150db393148707337a569cf3e3346"
+    },
+    {
+      "branch": "data/gcp-two-slot-nov29",
+      "commit": "018f389d47b2cbfbf1e9d6dc072f6911d1b526b7"
+    },
+    {
+      "branch": "handoff/critic-baselines-nov28",
+      "commit": "2f87b153019a27789a429c5983c428eaa9aacc67"
+    },
+    {
+      "branch": "main",
+      "commit": "9dfb1ffc28ad208f09af9e2b3700d93272ac15af"
+    },
+    {
+      "branch": "windows-vlm-release-3a",
+      "commit": "7e984f382afc1d66b8897517483206b6dfa265b5"
+    },
+    {
+      "branch": "windows-working-branch",
+      "commit": "535108d72857fe8468394076de8d37d063697a82"
+    }
+  ],
+  "releases": [
+    {
+      "assets": [
+        {
+          "bytes": 55105506,
+          "name": "F-closed-dual_risk.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-multistage-f-nov29-v1/F-closed-dual_risk.zip"
+        },
+        {
+          "bytes": 47161282,
+          "name": "F-closed-dual_zero.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-multistage-f-nov29-v1/F-closed-dual_zero.zip"
+        },
+        {
+          "bytes": 43690230,
+          "name": "F-closed-legacy_risk.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-multistage-f-nov29-v1/F-closed-legacy_risk.zip"
+        },
+        {
+          "bytes": 48052814,
+          "name": "F-closed-small_risk.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-multistage-f-nov29-v1/F-closed-small_risk.zip"
+        },
+        {
+          "bytes": 48722510,
+          "name": "F-closed-small_zero.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-multistage-f-nov29-v1/F-closed-small_zero.zip"
+        },
+        {
+          "bytes": 218334318,
+          "name": "F-native-train-1.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-multistage-f-nov29-v1/F-native-train-1.zip"
+        },
+        {
+          "bytes": 178010337,
+          "name": "F-native-train-2.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-multistage-f-nov29-v1/F-native-train-2.zip"
+        },
+        {
+          "bytes": 83259902,
+          "name": "F-native-validation.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-multistage-f-nov29-v1/F-native-validation.zip"
+        },
+        {
+          "bytes": 39945164,
+          "name": "F-setup-and-compact.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-multistage-f-nov29-v1/F-setup-and-compact.zip"
+        }
+      ],
+      "tag": "windows-multistage-f-nov29-v1",
+      "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/tag/windows-multistage-f-nov29-v1"
+    },
+    {
+      "assets": [
+        {
+          "bytes": 130606330,
+          "name": "critic-development-history.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-critic-training-complete-v1/critic-development-history.zip"
+        },
+        {
+          "bytes": 142185313,
+          "name": "critic-models.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-critic-training-complete-v1/critic-models.zip"
+        },
+        {
+          "bytes": 87171604,
+          "name": "critic-results-and-videos.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-critic-training-complete-v1/critic-results-and-videos.zip"
+        },
+        {
+          "bytes": 152908924,
+          "name": "critic-source-decision-captures.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-critic-training-complete-v1/critic-source-decision-captures.zip"
+        },
+        {
+          "bytes": 471970022,
+          "name": "critic-training-data.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-critic-training-complete-v1/critic-training-data.zip"
+        },
+        {
+          "bytes": 226613367,
+          "name": "critic-training-resume.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/windows-critic-training-complete-v1/critic-training-resume.zip"
+        }
+      ],
+      "tag": "windows-critic-training-complete-v1",
+      "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/tag/windows-critic-training-complete-v1"
+    },
+    {
+      "assets": [
+        {
+          "bytes": 410588236,
+          "name": "two_slot_first_contact_v1--complete.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-two-slot-data-2026-11-29/two_slot_first_contact_v1--complete.zip"
+        },
+        {
+          "bytes": 952206802,
+          "name": "two_slot_pair_order_v1--complete.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-two-slot-data-2026-11-29/two_slot_pair_order_v1--complete.zip"
+        },
+        {
+          "bytes": 485234637,
+          "name": "two_slot_right_entry_v1--candidate-rollouts.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-two-slot-data-2026-11-29/two_slot_right_entry_v1--candidate-rollouts.zip"
+        },
+        {
+          "bytes": 176489056,
+          "name": "two_slot_right_entry_v1--data-models-and-deliverables.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-two-slot-data-2026-11-29/two_slot_right_entry_v1--data-models-and-deliverables.zip"
+        },
+        {
+          "bytes": 415515095,
+          "name": "two_slot_right_entry_v1--episodes-and-visual-queries.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-two-slot-data-2026-11-29/two_slot_right_entry_v1--episodes-and-visual-queries.zip"
+        },
+        {
+          "bytes": 455841252,
+          "name": "two_slot_seated_withdraw_v1--complete.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-two-slot-data-2026-11-29/two_slot_seated_withdraw_v1--complete.zip"
+        },
+        {
+          "bytes": 428884379,
+          "name": "two_slot_v2--complete.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-two-slot-data-2026-11-29/two_slot_v2--complete.zip"
+        }
+      ],
+      "tag": "gcp-two-slot-data-2026-11-29",
+      "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/tag/gcp-two-slot-data-2026-11-29"
+    },
+    {
+      "assets": [
+        {
+          "bytes": 153002403,
+          "name": "grasp_25mm_review_part01_of_03.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/grasp_25mm_review_part01_of_03.zip"
+        },
+        {
+          "bytes": 151004154,
+          "name": "grasp_25mm_review_part02_of_03.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/grasp_25mm_review_part02_of_03.zip"
+        },
+        {
+          "bytes": 32448454,
+          "name": "grasp_25mm_review_part03_of_03.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/grasp_25mm_review_part03_of_03.zip"
+        },
+        {
+          "bytes": 18549422,
+          "name": "grasp_outcome_refinement.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/grasp_outcome_refinement.zip"
+        },
+        {
+          "bytes": 29595341,
+          "name": "grasp_remaining_and_imitation.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/grasp_remaining_and_imitation.zip"
+        },
+        {
+          "bytes": 118222790,
+          "name": "original_disk_research_nov29.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/original_disk_research_nov29.zip"
+        },
+        {
+          "bytes": 83370263,
+          "name": "resumed_research_part01.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/resumed_research_part01.zip"
+        },
+        {
+          "bytes": 109408873,
+          "name": "resumed_research_part02.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/resumed_research_part02.zip"
+        },
+        {
+          "bytes": 87977482,
+          "name": "resumed_research_part03.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/resumed_research_part03.zip"
+        },
+        {
+          "bytes": 33985655,
+          "name": "resumed_research_part04.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/resumed_research_part04.zip"
+        },
+        {
+          "bytes": 8506761,
+          "name": "resumed_research_part05.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-multistage-resume-2026-11-29/resumed_research_part05.zip"
+        }
+      ],
+      "tag": "gcp-multistage-resume-2026-11-29",
+      "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/tag/gcp-multistage-resume-2026-11-29"
+    },
+    {
+      "assets": [
+        {
+          "bytes": 89447670,
+          "name": "episodes_geometric.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-contact-transfer-2026-11-29/episodes_geometric.zip"
+        },
+        {
+          "bytes": 91095717,
+          "name": "episodes_linear.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-contact-transfer-2026-11-29/episodes_linear.zip"
+        },
+        {
+          "bytes": 73775883,
+          "name": "episodes_mlp.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-contact-transfer-2026-11-29/episodes_mlp.zip"
+        },
+        {
+          "bytes": 48324490,
+          "name": "episodes_raw.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-contact-transfer-2026-11-29/episodes_raw.zip"
+        },
+        {
+          "bytes": 33378974,
+          "name": "review_code_and_weights.zip",
+          "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/download/gcp-contact-transfer-2026-11-29/review_code_and_weights.zip"
+        }
+      ],
+      "tag": "gcp-contact-transfer-2026-11-29",
+      "url": "https://github.com/MarkYXY05/libero-mahjong-steering/releases/tag/gcp-contact-transfer-2026-11-29"
+    }
+  ],
+  "distinct_paths": 52374,
+  "file_versions": 52380,
+  "archive_members": 34929
+}

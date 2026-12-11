@@ -1,0 +1,260 @@
+You operate one simulated Panda with a parallel gripper. You are the only author of its task control code. Use the two actual camera images, joint and gripper state, calibration and the work order provided below to estimate positions yourself. Inspect both images. State which camera, pixel location or visual feature and coordinate frame support the estimates you use. Design a feedback program to perform the complete work order, including final withdrawal. You may use multiple attempts and can give up explicitly if appropriate. Your program can read fresh pixels and proprioception on every tick. Return a short visual interpretation and a single fenced Python code block to execute now. Do not call external tools.
+
+Python 3.8 entry point: def act(s, fixed, wrist): return a command dict. np (NumPy) and math are available. Both RGB arrays have shape (256,256,3), dtype uint8. They are copies of the current synchronized camera frames. Module globals persist across ticks of this version. A replacement starts with fresh globals. s['step'] counts actions already executed in the episode and s['version_step'] counts actions with this version since installation (both initially 0). In a kept program neither value resets.
+
+State fields: tcp is the world xyz midpoint of the actual finger pads (meters), pads are the two world xyz pad centers in left/right gripper order, width is their center separation (m), eef is the flange-control site xyz, quat is its world xyzw quaternion, joints are arm angles, fingers are the two gripper joint positions, grip is the last commanded gripper signal. table is the world xyz of the table surface origin. base and base_R give the base origin and base-to-world rotation. All vectors/matrices in s are Python lists. Cameras are s['cameras']['fixed'/'wrist'], with origin (world xyz), R (3x3 camera-to-world rotation) and fov_deg (vertical field of view in degrees). Wrist calibration updates with the arm. The query images are full-resolution 768x768; the live program sees the same views at 256x256. For an N x N image, pixel center (u,v) from the top left, f=(N/2)/tan(fov_deg*pi/360), c=(N-1)/2; the world ray is origin + t * (R @ [(c-u)/f, (c-v)/f, -1]). You can choose any plane for ray intersection or use both views. World positive Z is up.
+
+Each returned command lasts exactly one tick (20 Hz). Optional fields only:
+target: [world x,y,z] for the pad midpoint, or delta: [dx,dy,dz] in world meters. Use at most one. Motion is limited to 0.012 m of commanded translation per tick; target coordinates are clipped to table+[(-.36,-.36,.003),(.36,.36,.48)].
+rot: a world-frame incremental rotation vector [rx,ry,rz] in radians, limited to norm 0.08 per tick, default zero. Zero retains orientation during that tick. Recompute targets using measured feedback.
+grip: +1 closes, -1 opens, omitted retains the previous signal. A zero-motion command can continue closing/opening. Gripper motion is gradual.
+intent: optional one string such as "begin:pick" and "end:pick"; valid attempt names open, pick, insert, compact, withdraw. Emit each once at the boundary of a real attempt.
+done: true ends the control program immediately without applying other motion. A common 20-tick zero-motion hold with the current grip follows termination. The control budget is 1000 ticks. No reward, success or phase signal is available. Finish when your own observations indicate completion or you decide to stop.
+
+
+Return a complete Python program defining def act(s, fixed, wrist). It is called once per control step. The arguments are the public state dict and two RGB uint8 NumPy arrays of shape (256, 256, 3), indexed [row, column, channel]. Every call receives fresh observations. Module variables, lists, dicts and helper functions persist between calls of this program version. Use global for rebinding a module variable inside a function. A revised program starts with fresh globals.
+
+Return a dict with any of these optional fields: target=[x,y,z] in world coordinates OR delta=[dx,dy,dz] in world coordinates, rot=[rx,ry,rz] in world-frame radians, grip between -1 and +1 (+1 closes), intent as a string of at most 512 characters, done as a bool. Three-element numeric arrays and tuples are also accepted. Values must be finite.
+
+The interpreter supports def, return, lambda, default and named arguments, global, assignment and unpacking, augmented assignment, if/elif/else, for, while, break, continue, pass, assert, comprehensions and generator expressions. Use ordinary arithmetic, comparisons, bitwise mask operators, matrix multiplication, indexing, slicing including ..., list/tuple/set/dict literals, and f-strings. Names np and math are already available. import numpy as np, import math, and named imports from these modules also work.
+
+Builtins: abs, all, any, bool, dict, divmod, enumerate, filter, float, int, isinstance, len, list, map, max, min, pow, range, reversed, round, set, sorted, str, sum, tuple, zip. Use intent for explanations. print has no output. Dicts provide get, items, keys, values, copy, setdefault, update, pop, clear. Lists provide append, extend, insert, pop, remove, reverse, clear, copy, count, index. Use sorted with an optional key function for sorting.
+
+Arrays expose shape, size, ndim, dtype, T and the methods all, any, argmax, argmin, argsort, astype, clip, copy, diagonal, flatten, item, max, mean, min, nonzero, prod, ptp, ravel, repeat, reshape, round, squeeze, std, sum, swapaxes, take, tolist, transpose, var, fill, cumsum. Numeric dtypes np.bool_, np.int8/16/32/64, np.uint8/16/32/64, np.float16/32/64 are available. Use numeric or boolean arrays.
+
+Available np functions: abs, absolute, add, all, allclose, amax, amin, any, arange, arccos, arcsin, arctan, arctan2, argmax, argmin, argpartition, argsort, argwhere, array, array_equal, asarray, atleast_1d, atleast_2d, average, bincount, broadcast_arrays, broadcast_to, ceil, clip, column_stack, concatenate, convolve, copy, cos, count_nonzero, cross, cumsum, deg2rad, diff, divide, dot, dstack, einsum, empty_like (zero-initialized), exp, expand_dims, eye, flatnonzero, flip, fliplr, flipud, floor, floor_divide, full, full_like, gradient, heaviside, histogram, histogram2d, hstack, hypot, identity, indices, interp, intersect1d, isclose, isfinite, isinf, isin, isnan, linspace, log, log10, logical_and, logical_not, logical_or, logical_xor, max, maximum, mean, median, meshgrid, min, minimum, moveaxis, multiply, nanargmax, nanargmin, nanmax, nanmean, nanmedian, nanmin, nanpercentile, nanquantile, nanstd, nansum, nonzero, ones, ones_like, outer, pad, partition, percentile, power, prod, ptp, quantile, rad2deg, ravel, repeat, reshape, rint, roll, round, row_stack, searchsorted, sign, sin, sort, split, sqrt, square, squeeze, stack, std, subtract, sum, swapaxes, take, tan, tensordot, tile, transpose, tril, triu, trunc, unique, unravel_index, var, vstack, where, zeros, zeros_like. np.pi, np.e, np.nan, np.inf, np.newaxis, np.mgrid and np.ogrid are available. np.linalg provides norm, solve, inv, pinv, lstsq, svd, det, eigh, eigvalsh and matrix_rank. math provides standard scalar trigonometry, roots, logarithms, rounding, angle conversions and constants.
+
+The program may use only these in-memory operations. Classes, decorators, arbitrary modules, external libraries, files, IO, networking, processes, private attributes, runtime reflection, and dynamic code execution are outside the language. Each step has a five-second wall limit and a two-million-operation interpreter budget. Prefer NumPy operations for bulk pixel work.
+
+
+Work order: Pick up the isolated loose 3-dot tile and insert it upright between the 5-dot and 4-dot tiles. If more space is needed, move a target boundary tile outward just enough for insertion. Release the incoming tile standing in the target gap. Immediately open the gripper fully, lift it straight up and away, and keep it clear for one second. Keep the inserted tile seated. Keep the other pair and background tiles upright and in place.
+
+Current public robot state: {"step":100,"version_step":100,"tcp":[-0.10577020144234668,0.020961920411319997,1.0268358130478665],"pads":[[-0.14897591417160097,0.016037451424995845,1.0268772428841746],[-0.06256448871309239,0.02588638939764415,1.0267943832115585]],"width":0.08697093132010146,"eef":[-0.10577555059172306,0.020960683306572976,1.0232766308625607],"quat":[0.7460750916183019,-0.6658616324000548,-0.00022471486051370447,0.0004400767065624225],"joints":[0.0638778455796285,0.3772100958897987,-0.025161010079140286,-2.2049253437701717,0.016832347183618455,2.5810344753143326,2.269431604618846],"fingers":[0.03998246342523625,-0.039988467894865355],"grip":-1.0,"base":[-0.66,0.0,0.912],"base_R":[[1.0,0.0,0.0],[0.0,1.0,0.0],[0.0,0.0,1.0]],"table":[0.0,0.0,0.9],"cameras":{"fixed":{"origin":[0.6586131746834771,0.0,1.6103500240372424],"R":[[-7.268184498698815e-08,-0.6282664504107425,0.7779982437565529],[0.9999999999999858,7.268184498698815e-08,1.521152659944569e-07],[-1.521152659944569e-07,0.7779982437565529,0.6282664504107283]],"fov_deg":45.0},"wrist":{"origin":[-0.10002520121432162,-0.028683497370526632,1.120248271931354],"R":[[-0.9935667486469275,0.11324430552916075,0.0009182855701325601],[-0.11324402099822102,-0.993567141541978,0.00035630921193428004],[0.0009527283582949949,0.00025002663482803696,0.9999995148975594]],"fov_deg":75.0}}}
+
+Images in order: current fixed table camera, then current wrist camera.
+
+Your remaining scheduled review ticks after this decision: 200.
+
+Scheduled observation. Simulation is paused. You may keep your current program by replying KEEP on its own line after your visual notes, or return one full replacement function/program in a fenced Python block to execute from the current pose. Preserve useful estimates yourself; installed replacements start with fresh globals. You can choose new actions and a new plan.
+
+Your previous decisions and observations in this episode follow.
+
+At tick 0 (initial):
+In the fixed image (768-pixel coordinates), the isolated 3-dot tile is at about \((365,421)\) on its top face. The 5- and 4-dot tops are at \((502,518)\) and \((578,517)\). In the wrist image these correspond to about \((415,284)\), \((199,55)\), and \((80,60)\). I use the green top edges and the two calibrated views to estimate world-frame centers and yaw. The target centers appear about 7 cm apart for tiles about 3 cm wide, so I would leave both boundaries in place and grasp across the loose tile’s **thickness**, keeping the fingers out of the side clearances.
+
+```python
+phase = "init"
+age = 0
+tries = 0
+P = None
+G = None
+a0 = 0.
+a1 = 0.
+pickz = 0.
+carryz = 0.
+home = None
+abortpos = None
+last_width = 0.
+
+def phase_to(p):
+    global phase, age
+    phase = p
+    age = 0
+
+def ray(cam, u, v):
+    f = 128. / math.tan(math.radians(cam["fov_deg"])*.5)
+    return np.array(cam["R"]) @ np.array([(127.5-u)/f, (127.5-v)/f, -1.])
+
+def onplane(cam, uv, z):
+    o = np.array(cam["origin"])
+    d = ray(cam, uv[0], uv[1])
+    return o + d*((z-o[2])/d[2])
+
+def edge(im, uv, w, h):
+    x,y = uv
+    yy,xx = np.indices((256,256))
+    a = im.astype(np.int16)
+    sel = ((abs(xx-x)<w) & (abs(yy-y)<h) &
+           (a[:,:,1]>a[:,:,0]+13) & (a[:,:,1]>a[:,:,2]+4))
+    vs,us = sel.nonzero()
+    if len(us)<4:
+        return np.array(uv), None
+    c = np.array([us.mean(),vs.mean()])
+    dx = us-c[0]
+    slope = float(np.sum(dx*(vs-c[1]))/max(1.,np.sum(dx*dx)))
+    return c, slope
+
+def pix(u,v):
+    return (np.array([u,v])+.5)/3.-.5
+
+def tile(s, fixed, wrist, fedge, wedge, wtop, slope0):
+    cf,cw = s["cameras"]["fixed"],s["cameras"]["wrist"]
+    pf,_ = edge(fixed, pix(*fedge), 5.5, 1.9)
+    pw,k = edge(wrist, pix(*wedge), 8.1, 2.8)
+    df,dw = ray(cf,*pf),ray(cw,*pw)
+    of,ow = np.array(cf["origin"]),np.array(cw["origin"])
+    ts = np.linalg.pinv(np.column_stack((df,-dw))) @ (ow-of)
+    z = .5*((of+ts[0]*df)[2]+(ow+ts[1]*dw)[2])
+    z = float(np.clip(z,s["table"][2]+.029,s["table"][2]+.050))
+    uv = pw + (pix(*wtop)-pix(*wedge))
+    center = onplane(cw,uv,z)
+    slope = slope0 if k is None or abs(k-slope0)>.12 else k
+    along = onplane(cw,uv+np.array([1.,slope]),z)-center
+    ang = math.atan2(-along[0],along[1])
+    return center,ang
+
+def wrap(q):
+    return math.atan2(math.sin(q),math.cos(q))
+
+def rotation(s, angle):
+    x,y,z,w = s["quat"]
+    up = -np.array([2*(x*z+y*w),2*(y*z-x*w),1-2*(x*x+y*y)])
+    pad = np.array(s["pads"][1])-np.array(s["pads"][0])
+    e = wrap(angle-math.atan2(pad[1],pad[0]))
+    r = .65*np.cross(up,np.array([0.,0.,1.]))
+    r[2] = .65*e
+    return r*min(1.,.075/max(.00001,np.linalg.norm(r))), abs(e)+np.linalg.norm(up[:2])
+
+def at(v,z):
+    return np.array([v[0],v[1],z])
+
+def drive(s,goal,angle,grip,speed=.010):
+    d = goal-np.array(s["tcp"])
+    r,err = rotation(s,angle)
+    return {"delta":d*min(1.,speed/max(.000001,np.linalg.norm(d))),
+            "rot":r,"grip":grip}, np.linalg.norm(d), err
+
+def act(s, fixed, wrist):
+    global age,P,G,a0,a1,home,pickz,carryz,tries,last_width,abortpos
+    tcp = np.array(s["tcp"])
+    floor = s["table"][2]
+    if phase == "init":
+        P,a0 = tile(s,fixed,wrist,(366,416),(414,298),(415,284),.13)
+        b,ab = tile(s,fixed,wrist,(502,512),(200,68),(199,55),-.04)
+        c,ac = tile(s,fixed,wrist,(578,510),(81,73),(80,60),-.04)
+        G = .5*(b+c)
+        a1 = .5*(ab+ac)
+        home = tcp.copy()
+        pickz = floor+.60*(P[2]-floor)
+        carryz = max(P[2],G[2])+.102
+        phase_to("approach")
+        return {"grip":-1,"intent":"begin:pick"}
+    age += 1
+    if age>170 and phase not in ("abort","done"):
+        abortpos = tcp.copy()
+        phase_to("abort")
+    if phase=="approach":
+        cmd,d,e = drive(s,at(P,carryz),a0,-1)
+        if d<.003 and e<.05:
+            phase_to("lower")
+        return cmd
+    if phase=="lower":
+        cmd,d,e = drive(s,at(P,pickz),a0,-1,.004)
+        if d<.0018 and e<.035:
+            phase_to("close")
+        return cmd
+    if phase=="close":
+        cmd,d,e = drive(s,at(P,pickz),a0,1,.002)
+        if age>=22:
+            if s["width"]<.012:
+                tries += 1
+                if tries<2:
+                    pickz = max(floor+.017,pickz-.004)
+                    phase_to("retry")
+                else:
+                    abortpos = tcp.copy()
+                    phase_to("abort")
+                cmd["intent"]="end:pick"
+            else:
+                last_width = s["width"]
+                pickz = tcp[2]
+                phase_to("lift")
+        return cmd
+    if phase=="retry":
+        cmd,d,e = drive(s,at(P,carryz),a0,-1,.004)
+        if d<.003 and s["width"]>.080:
+            phase_to("approach")
+            cmd["intent"]="begin:pick"
+        return cmd
+    if phase=="lift":
+        cmd,d,e = drive(s,at(P,carryz),a0,1,.005)
+        if age>6 and s["width"]<max(.011,last_width-.009):
+            abortpos=tcp.copy()
+            phase_to("abort")
+            cmd["intent"]="end:pick"
+        elif d<.003:
+            phase_to("transfer")
+            cmd["intent"]="end:pick"
+        return cmd
+    if phase=="transfer":
+        cmd,d,e = drive(s,at(G,carryz),a1,1,.007)
+        if age==1:
+            cmd["intent"]="begin:insert"
+        if s["width"]<.011:
+            abortpos=tcp.copy()
+            phase_to("abort")
+            cmd["intent"]="end:insert"
+        elif d<.002 and e<.035:
+            phase_to("seat")
+        return cmd
+    if phase=="seat":
+        # The bottom was on this same world-Z plane at acquisition.
+        cmd,d,e = drive(s,at(G,pickz-.0005),a1,1,
+                        .004 if tcp[2]>pickz+.035 else .0018)
+        if d<.0014 or (age>55 and abs(tcp[2]-pickz)<.003):
+            phase_to("release")
+        return cmd
+    if phase=="release":
+        cmd = {"grip":-1}
+        if age==1:
+            cmd["intent"]="end:insert"
+        if s["width"]>=.083 or (age>=20 and s["width"]>.079):
+            abortpos=tcp.copy()
+            phase_to("withdraw")
+        return cmd
+    if phase=="withdraw":
+        cmd,d,e = drive(s,at(abortpos,floor+.225),a1,-1,.008)
+        if age==1:
+            cmd["intent"]="begin:withdraw"
+        if d<.004:
+            phase_to("clear")
+        return cmd
+    if phase=="clear":
+        cmd={"grip":-1}
+        if age>=21:
+            cmd["intent"]="end:withdraw"
+            phase_to("done")
+        return cmd
+    if phase=="abort":
+        if age<18:
+            return {"grip":-1}
+        goal = at(abortpos,max(abortpos[2],floor+.22))
+        if np.linalg.norm(goal-tcp)<.005 or age>110:
+            phase_to("done")
+        return {"target":goal,"grip":-1}
+    return {"done":True}
+```
+
+Your sampled action history (after each indicated tick) follows. It includes every attempt marker, every tenth tick and the most recent tick. Each line gives [tick, applied public request, measured pad midpoint, measured pad width].
+
+[1,{"grip":-1,"intent":"begin:pick"},[-0.2083,-0.0,1.1769],0.0847]
+
+[10,{"delta":[0.006079618254162873,0.0012458377090002022,-0.00784130922018018],"rot":[-0.0003081739616114014,-0.002579652555011789,-0.07495498930361345],"grip":-1},[-0.1965,0.001,1.1584],0.0855]
+
+[20,{"delta":[0.006144018490749118,0.0012937709943894133,-0.0077831351908732496],"rot":[-0.0005643246087535753,-0.002343787614591879,-0.07496124463583594],"grip":-1},[-0.1813,0.0037,1.1371],0.086]
+
+[30,{"delta":[0.006204025918083824,0.0013543147150286907,-0.007725017414893051],"rot":[-0.0007420689758119949,-0.002098631166189042,-0.07496695992811392],"grip":-1},[-0.1657,0.0065,1.1161],0.0864]
+
+[40,{"delta":[0.0062805647950553755,0.001420714462577114,-0.0076508872865135875],"rot":[-0.0009179723190029819,-0.0018111762727956488,-0.07497250807683044],"grip":-1},[-0.1499,0.0096,1.0953],0.0866]
+
+[50,{"delta":[0.006397998300667763,0.0014751671908504135,-0.007542512810972939],"rot":[-0.0010424006904262784,-0.0014638916295743026,-0.07497846638934048],"grip":-1},[-0.1339,0.0132,1.0747],0.0867]
+
+[60,{"delta":[0.006632286649832829,0.0015915558913810934,-0.007312983224311361],"rot":[-0.0010469452286046386,-0.0010465437294322419,-0.07498538958964397],"grip":-1},[-0.1175,0.0168,1.0545],0.0868]
+
+[70,{"delta":[2.8382218970099404e-05,0.00013861942834081376,-0.0007719419943994499],"rot":[-0.0007282187362526111,-0.0014435009209600726,-0.07498257132536439],"grip":-1},[-0.1061,0.0195,1.0429],0.0869]
+
+[80,{"delta":[-0.00047721113203284815,2.278773300414677e-06,-0.0003557589311278253],"rot":[0.0002911561725376177,-0.0028345149914995467,-0.06442881575113032],"grip":-1},[-0.1058,0.0196,1.0426],0.0869]
+
+[90,{"delta":[-1.9839918904730852e-05,-4.67650995973415e-05,-0.003999677412376841],"rot":[0.000709665492686097,-0.0014315575081810714,-0.008646907251564197],"grip":-1},[-0.1057,0.0209,1.0372],0.087]
+
+[100,{"delta":[-2.094742695111172e-05,-5.554171212522917e-05,-0.003999559516186542],"rot":[0.0002529759317026272,-0.0006427778583861937,-0.00169779629750089],"grip":-1},[-0.1058,0.021,1.0268],0.087]

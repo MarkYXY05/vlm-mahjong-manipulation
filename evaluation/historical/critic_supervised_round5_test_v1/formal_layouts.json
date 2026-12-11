@@ -1,0 +1,462 @@
+{
+  "registered_utc": "2026-11-14T02:35:29.888757+00:00",
+  "user_facing_date": "2026-11-13",
+  "registration_seed": 2026111305,
+  "layouts": [
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p12624",
+      "family_id": "upright-pitch-126.24mm",
+      "split": "test",
+      "pitch_mm": 126.24,
+      "layout_path": "layouts/r5p12624.json",
+      "variation": [
+        0.421,
+        1,
+        -1,
+        2,
+        -2
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9000000,
+      "stratum": 0
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p12699",
+      "family_id": "upright-pitch-126.99mm",
+      "split": "test",
+      "pitch_mm": 126.99,
+      "layout_path": "layouts/r5p12699.json",
+      "variation": [
+        -0.853,
+        2,
+        0,
+        -3,
+        2
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9001000,
+      "stratum": 0
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p12837",
+      "family_id": "upright-pitch-128.37mm",
+      "split": "test",
+      "pitch_mm": 128.37,
+      "layout_path": "layouts/r5p12837.json",
+      "variation": [
+        0.767,
+        0,
+        2,
+        0,
+        1
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9002000,
+      "stratum": 0
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p12886",
+      "family_id": "upright-pitch-128.86mm",
+      "split": "test",
+      "pitch_mm": 128.86,
+      "layout_path": "layouts/r5p12886.json",
+      "variation": [
+        1.159,
+        -2,
+        3,
+        0,
+        3
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9003000,
+      "stratum": 0
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p12972",
+      "family_id": "upright-pitch-129.72mm",
+      "split": "test",
+      "pitch_mm": 129.72,
+      "layout_path": "layouts/r5p12972.json",
+      "variation": [
+        -0.86,
+        -3,
+        1,
+        -1,
+        1
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9004000,
+      "stratum": 0
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p12997",
+      "family_id": "upright-pitch-129.97mm",
+      "split": "test",
+      "pitch_mm": 129.97,
+      "layout_path": "layouts/r5p12997.json",
+      "variation": [
+        -0.027,
+        -3,
+        1,
+        3,
+        3
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9005000,
+      "stratum": 1
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13032",
+      "family_id": "upright-pitch-130.32mm",
+      "split": "test",
+      "pitch_mm": 130.32,
+      "layout_path": "layouts/r5p13032.json",
+      "variation": [
+        -0.201,
+        2,
+        0,
+        0,
+        2
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9006000,
+      "stratum": 1
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13275",
+      "family_id": "upright-pitch-132.75mm",
+      "split": "test",
+      "pitch_mm": 132.75,
+      "layout_path": "layouts/r5p13275.json",
+      "variation": [
+        1.23,
+        -2,
+        -2,
+        0,
+        3
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9007000,
+      "stratum": 1
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13292",
+      "family_id": "upright-pitch-132.92mm",
+      "split": "test",
+      "pitch_mm": 132.92,
+      "layout_path": "layouts/r5p13292.json",
+      "variation": [
+        -1.17,
+        1,
+        -1,
+        3,
+        -1
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9008000,
+      "stratum": 1
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13331",
+      "family_id": "upright-pitch-133.31mm",
+      "split": "test",
+      "pitch_mm": 133.31,
+      "layout_path": "layouts/r5p13331.json",
+      "variation": [
+        1.073,
+        0,
+        3,
+        -2,
+        -3
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9009000,
+      "stratum": 1
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13450",
+      "family_id": "upright-pitch-134.50mm",
+      "split": "test",
+      "pitch_mm": 134.5,
+      "layout_path": "layouts/r5p13450.json",
+      "variation": [
+        -1.108,
+        -3,
+        3,
+        0,
+        3
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9010000,
+      "stratum": 2
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13493",
+      "family_id": "upright-pitch-134.93mm",
+      "split": "test",
+      "pitch_mm": 134.93,
+      "layout_path": "layouts/r5p13493.json",
+      "variation": [
+        0.965,
+        1,
+        2,
+        -1,
+        1
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9011000,
+      "stratum": 2
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13514",
+      "family_id": "upright-pitch-135.14mm",
+      "split": "test",
+      "pitch_mm": 135.14,
+      "layout_path": "layouts/r5p13514.json",
+      "variation": [
+        -0.383,
+        1,
+        2,
+        -3,
+        0
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9012000,
+      "stratum": 2
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13535",
+      "family_id": "upright-pitch-135.35mm",
+      "split": "test",
+      "pitch_mm": 135.35,
+      "layout_path": "layouts/r5p13535.json",
+      "variation": [
+        0.591,
+        -2,
+        -1,
+        0,
+        3
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9013000,
+      "stratum": 2
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13561",
+      "family_id": "upright-pitch-135.61mm",
+      "split": "test",
+      "pitch_mm": 135.61,
+      "layout_path": "layouts/r5p13561.json",
+      "variation": [
+        -0.485,
+        -3,
+        0,
+        0,
+        3
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9014000,
+      "stratum": 2
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13773",
+      "family_id": "upright-pitch-137.73mm",
+      "split": "test",
+      "pitch_mm": 137.73,
+      "layout_path": "layouts/r5p13773.json",
+      "variation": [
+        -0.411,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9015000,
+      "stratum": 3
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13805",
+      "family_id": "upright-pitch-138.05mm",
+      "split": "test",
+      "pitch_mm": 138.05,
+      "layout_path": "layouts/r5p13805.json",
+      "variation": [
+        0.199,
+        -3,
+        2,
+        3,
+        -3
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9016000,
+      "stratum": 3
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13819",
+      "family_id": "upright-pitch-138.19mm",
+      "split": "test",
+      "pitch_mm": 138.19,
+      "layout_path": "layouts/r5p13819.json",
+      "variation": [
+        1.321,
+        0,
+        3,
+        2,
+        -1
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9017000,
+      "stratum": 3
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p13836",
+      "family_id": "upright-pitch-138.36mm",
+      "split": "test",
+      "pitch_mm": 138.36,
+      "layout_path": "layouts/r5p13836.json",
+      "variation": [
+        0.389,
+        -1,
+        2,
+        2,
+        -3
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9018000,
+      "stratum": 3
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p14023",
+      "family_id": "upright-pitch-140.23mm",
+      "split": "test",
+      "pitch_mm": 140.23,
+      "layout_path": "layouts/r5p14023.json",
+      "variation": [
+        0.27,
+        -1,
+        1,
+        0,
+        0
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9019000,
+      "stratum": 3
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p14149",
+      "family_id": "upright-pitch-141.49mm",
+      "split": "test",
+      "pitch_mm": 141.49,
+      "layout_path": "layouts/r5p14149.json",
+      "variation": [
+        -0.853,
+        2,
+        0,
+        -2,
+        1
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9020000,
+      "stratum": 4
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p14220",
+      "family_id": "upright-pitch-142.20mm",
+      "split": "test",
+      "pitch_mm": 142.2,
+      "layout_path": "layouts/r5p14220.json",
+      "variation": [
+        0.442,
+        -1,
+        0,
+        1,
+        3
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9021000,
+      "stratum": 4
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p14235",
+      "family_id": "upright-pitch-142.35mm",
+      "split": "test",
+      "pitch_mm": 142.35,
+      "layout_path": "layouts/r5p14235.json",
+      "variation": [
+        -0.667,
+        -3,
+        -1,
+        2,
+        -2
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9022000,
+      "stratum": 4
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p14386",
+      "family_id": "upright-pitch-143.86mm",
+      "split": "test",
+      "pitch_mm": 143.86,
+      "layout_path": "layouts/r5p14386.json",
+      "variation": [
+        0.79,
+        2,
+        -2,
+        3,
+        0
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9023000,
+      "stratum": 4
+    },
+    {
+      "source": "MahjongTabletopProbe-v1/upright-three",
+      "layout_id": "r5p14472",
+      "family_id": "upright-pitch-144.72mm",
+      "split": "test",
+      "pitch_mm": 144.72,
+      "layout_path": "layouts/r5p14472.json",
+      "variation": [
+        0.36,
+        -3,
+        -1,
+        3,
+        -1
+      ],
+      "env_seed": 100000,
+      "noise_seed_base": 9024000,
+      "stratum": 4
+    }
+  ],
+  "candidate_count": 8,
+  "intended_roots_per_layout": 2,
+  "total_planned_root_slots": 50,
+  "training_source": "R4 fixed train384/validation192; no new training physics",
+  "sample_design": "Five fresh pitch families in each of the same five R4 strata126.01..145mm, small yaw/offset variation; both sides. No failed-start replacement, no mirror substitution, no strong distribution-shift claim."
+}

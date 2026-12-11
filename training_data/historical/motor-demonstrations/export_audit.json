@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "hdf5_episodes": 76,
+  "distinct_families": {
+    "train": 38,
+    "validation": 9
+  },
+  "hdf5_matches_source": true,
+  "observations_correctly_shifted": true,
+  "no_split_family_overlap": true,
+  "windows_finite_unique_and_inherit_split": true,
+  "export_hashes_match": true
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "multistage_masked_joint_v1",
+  "readable_by": "method/joint_loader.py",
+  "legacy_low_level_reader": "critic_fit.BranchDataset",
+  "legacy_fit_cli_compatible": false,
+  "required_goal_dim": 10,
+  "required_object_feature_dim": 2,
+  "windows_revision": "1d7c157a",
+  "gcp_label_domain": "gcp_multistage_gap46mm",
+  "e_label_domain": "windows_E_gap32mm",
+  "labels_interchangeable": false,
+  "joint_permission_condition_labels_known": false,
+  "object_crops_known": false,
+  "world_target_xy_known": false,
+  "true_geometry_used_as_predictor": false,
+  "retained_observations": [
+    "real dual-camera history",
+    "proprioception",
+    "actual K4 five-command prefixes",
+    "original VLM contact/direction/target IDs",
+    "declared object permissions"
+  ],
+  "separate_progress_endpoints": [
+    "native",
+    "2s",
+    "first"
+  ],
+  "instruction": "Keep domain/masks; no general safe label from unknown predicates; no development gradients.",
+  "root_entry_filters": [
+    "all",
+    "released_compact",
+    "compact_release_unconfirmed"
+  ]
+}

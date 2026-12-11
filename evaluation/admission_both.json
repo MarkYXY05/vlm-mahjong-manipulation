@@ -1,0 +1,391 @@
+[
+  {
+    "family": "org1-validation-001",
+    "seed": 853310001,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-002",
+    "seed": 853310100,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-003",
+    "seed": 853310200,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-004",
+    "seed": 853310302,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-005",
+    "seed": 853310401,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-006",
+    "seed": 853310500,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-007",
+    "seed": 853310602,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-008",
+    "seed": 853310700,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-009",
+    "seed": 853310800,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-010",
+    "seed": 853310903,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-011",
+    "seed": 853311000,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-012",
+    "seed": 853311100,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-013",
+    "seed": 853311201,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-014",
+    "seed": 853311303,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-015",
+    "seed": 853311401,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-016",
+    "seed": 853311501,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-017",
+    "seed": 853311601,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-018",
+    "seed": 853311700,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-019",
+    "seed": 853311803,
+    "rejected": [
+      {
+        "seed": 853311801,
+        "reason": "insufficient isolated pickup clearance"
+      }
+    ]
+  },
+  {
+    "family": "org1-validation-020",
+    "seed": 853311901,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-021",
+    "seed": 853312002,
+    "rejected": [
+      {
+        "seed": 853312001,
+        "reason": "Registered obstacle intersects the reset footprint of a_right"
+      }
+    ]
+  },
+  {
+    "family": "org1-validation-022",
+    "seed": 853312100,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-023",
+    "seed": 853312200,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-024",
+    "seed": 853312300,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-025",
+    "seed": 853312401,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-026",
+    "seed": 853312500,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-027",
+    "seed": 853312601,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-028",
+    "seed": 853312703,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-029",
+    "seed": 853312806,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-030",
+    "seed": 853312905,
+    "rejected": [
+      {
+        "seed": 853312903,
+        "reason": "insufficient isolated pickup clearance"
+      }
+    ]
+  },
+  {
+    "family": "org1-validation-031",
+    "seed": 853313003,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-032",
+    "seed": 853313101,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-033",
+    "seed": 853313200,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-034",
+    "seed": 853313301,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-035",
+    "seed": 853313401,
+    "rejected": []
+  },
+  {
+    "family": "org1-validation-036",
+    "seed": 853313500,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-001",
+    "seed": 865970002,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-002",
+    "seed": 865970100,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-003",
+    "seed": 865970200,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-004",
+    "seed": 865970308,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-005",
+    "seed": 865970409,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-006",
+    "seed": 865970505,
+    "rejected": [
+      {
+        "seed": 865970500,
+        "reason": "insufficient isolated pickup clearance"
+      }
+    ]
+  },
+  {
+    "family": "org1-test-007",
+    "seed": 865970603,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-008",
+    "seed": 865970701,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-009",
+    "seed": 865970801,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-010",
+    "seed": 865970903,
+    "rejected": [
+      {
+        "seed": 865970900,
+        "reason": "insufficient isolated pickup clearance"
+      },
+      {
+        "seed": 865970901,
+        "reason": "insufficient isolated pickup clearance"
+      }
+    ]
+  },
+  {
+    "family": "org1-test-011",
+    "seed": 865971000,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-012",
+    "seed": 865971100,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-013",
+    "seed": 865971202,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-014",
+    "seed": 865971302,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-015",
+    "seed": 865971404,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-016",
+    "seed": 865971501,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-017",
+    "seed": 865971600,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-018",
+    "seed": 865971701,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-019",
+    "seed": 865971801,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-020",
+    "seed": 865971902,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-021",
+    "seed": 865972000,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-022",
+    "seed": 865972103,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-023",
+    "seed": 865972203,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-024",
+    "seed": 865972300,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-025",
+    "seed": 865972401,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-026",
+    "seed": 865972501,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-027",
+    "seed": 865972600,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-028",
+    "seed": 865972701,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-029",
+    "seed": 865972803,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-030",
+    "seed": 865972900,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-031",
+    "seed": 865973000,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-032",
+    "seed": 865973102,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-033",
+    "seed": 865973203,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-034",
+    "seed": 865973301,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-035",
+    "seed": 865973403,
+    "rejected": []
+  },
+  {
+    "family": "org1-test-036",
+    "seed": 865973515,
+    "rejected": []
+  }
+]

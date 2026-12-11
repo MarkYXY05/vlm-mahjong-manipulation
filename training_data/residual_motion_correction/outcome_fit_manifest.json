@@ -1,0 +1,45 @@
+{
+  "schema": "grasp_residual_motion_correction_dataset_v1",
+  "episodes": [
+    {
+      "family_id": "two-slot-train-013",
+      "episode_id": "b_zero/two-slot-train-013-a",
+      "split": "train",
+      "source_kind": "residual_intervention",
+      "root_id": "two-slot-train-013-a-first_low_precontact_query",
+      "branch_id": "b_zero",
+      "tuples": "episodes/b_zero/two-slot-train-013-a/tuples.jsonl",
+      "outcome": "episodes/b_zero/two-slot-train-013-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-train-013",
+      "episode_id": "b_geometry/two-slot-train-013-a",
+      "split": "train",
+      "source_kind": "residual_intervention",
+      "root_id": "two-slot-train-013-a-first_low_precontact_query",
+      "branch_id": "b_geometry",
+      "tuples": "episodes/b_geometry/two-slot-train-013-a/tuples.jsonl",
+      "outcome": "episodes/b_geometry/two-slot-train-013-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-train-014",
+      "episode_id": "b_zero/two-slot-train-014-a",
+      "split": "train",
+      "source_kind": "residual_intervention",
+      "root_id": "two-slot-train-014-a-first_low_precontact_query",
+      "branch_id": "b_zero",
+      "tuples": "episodes/b_zero/two-slot-train-014-a/tuples.jsonl",
+      "outcome": "episodes/b_zero/two-slot-train-014-a/outcome.json"
+    },
+    {
+      "family_id": "two-slot-train-014",
+      "episode_id": "b_geometry/two-slot-train-014-a",
+      "split": "train",
+      "source_kind": "residual_intervention",
+      "root_id": "two-slot-train-014-a-first_low_precontact_query",
+      "branch_id": "b_geometry",
+      "tuples": "episodes/b_geometry/two-slot-train-014-a/tuples.jsonl",
+      "outcome": "episodes/b_geometry/two-slot-train-014-a/outcome.json"
+    }
+  ]
+}

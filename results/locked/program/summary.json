@@ -1,0 +1,419 @@
+{
+  "batch": "pure_vlm_test_high_v1",
+  "protocol": {
+    "split": "test",
+    "enrolled": [
+      "org1-test-004-b",
+      "org1-test-005-b",
+      "org1-test-007-a",
+      "org1-test-009-a",
+      "org1-test-010-a",
+      "org1-test-013-b",
+      "org1-test-014-a",
+      "org1-test-020-a",
+      "org1-test-023-b",
+      "org1-test-024-a",
+      "org1-test-025-b",
+      "org1-test-026-a",
+      "org1-test-029-b",
+      "org1-test-032-b",
+      "org1-test-034-a"
+    ],
+    "source": "organized-v1 a2b994b",
+    "task_version": "ivory-jade-insert-withdraw-v2",
+    "appearance": "ivory-jade-v1",
+    "scorer": "closed_loop_eval_nov29/endpoints.py Endpoints.result()['as_instructed']",
+    "model": "gpt-6.2-astra",
+    "reasoning": "high",
+    "auth_mode": "chatgpt",
+    "control_hz": 20,
+    "physics_hz": 500,
+    "active_step_cap": 1000,
+    "terminal_hold": 20,
+    "reviews": [
+      100,
+      200
+    ],
+    "max_B_decisions": 3,
+    "fixed_motor_policy_steps": 0,
+    "technical": "Retain interrupted prefixes. Resume from the same fixture and saved decisions.",
+    "replacement": "A submitted replacement is attempted once. A valid first act return, including done, counts as loaded and executed. A failed program ends with the common hold.",
+    "deployment": "Raw clock begins just after applying the registered settled snapshot, before public sensor capture. Ends at the last physical capture and score, before encoder flush. In B the standalone clock adds the shared first response wait including its service queue. First action is the instant just before the first physical command, with a separate first active action column.",
+    "accounting": "Input includes cached input. Output includes reasoning. Actual upstream turns are deduplicated; standalone A and B each include the shared initial turn."
+  },
+  "groups": {
+    "A": {
+      "successes": 11,
+      "denominator": 15,
+      "stage_counts": {
+        "grasped": {
+          "passed": 13,
+          "applicable": 15
+        },
+        "lifted": {
+          "passed": 13,
+          "applicable": 15
+        },
+        "transported": {
+          "passed": 13,
+          "applicable": 15
+        },
+        "released": {
+          "passed": 12,
+          "applicable": 15
+        },
+        "ever_inserted": {
+          "passed": 11,
+          "applicable": 15
+        },
+        "terminal_insert_stable": {
+          "passed": 11,
+          "applicable": 15
+        },
+        "clear_after_insert": {
+          "passed": 11,
+          "applicable": 15
+        },
+        "hand_clear": {
+          "passed": 13,
+          "applicable": 15
+        },
+        "fixed_blocker_ok": {
+          "passed": 5,
+          "applicable": 5
+        },
+        "return_blocker_ok": {
+          "passed": 4,
+          "applicable": 5
+        },
+        "background_intact_if_present": {
+          "passed": 10,
+          "applicable": 10
+        },
+        "protected_intact": {
+          "passed": 15,
+          "applicable": 15
+        },
+        "no_recorded_falls": {
+          "passed": 15,
+          "applicable": 15
+        },
+        "success": {
+          "passed": 11,
+          "applicable": 15
+        }
+      },
+      "incoming_fall_episodes": 0,
+      "neighbor_fall_episodes": 0,
+      "stable_after_fall_episodes": 0,
+      "success_after_fall_episodes": 0,
+      "reviews": 0,
+      "keeps": 0,
+      "rewrite_attempts": 0,
+      "rewrite_loaded": 0,
+      "rewrite_executed": 0,
+      "rewrite_applied_action": 0,
+      "independent_decisions": 15,
+      "standalone_model_s": 1060.289,
+      "standalone_tokens": {
+        "inputTokens": 60855,
+        "cachedInputTokens": 0,
+        "outputTokens": 46460,
+        "reasoningOutputTokens": 17419,
+        "totalTokens": 107315
+      },
+      "clocks": {
+        "first_action_actual_s": {
+          "sum": 1090.561,
+          "mean": 72.70406666666666,
+          "median": 74.8889
+        },
+        "first_action_standalone_s": {
+          "sum": 1090.561,
+          "mean": 72.70406666666666,
+          "median": 74.8889
+        },
+        "wall_actual_s": {
+          "sum": 2700.619,
+          "mean": 180.04126666666667,
+          "median": 179.6011
+        },
+        "wall_standalone_s": {
+          "sum": 2700.619,
+          "mean": 180.04126666666667,
+          "median": 179.6011
+        },
+        "sim_seconds": {
+          "sum": 424.05,
+          "mean": 28.27,
+          "median": 27.5
+        }
+      }
+    },
+    "B": {
+      "successes": 13,
+      "denominator": 15,
+      "stage_counts": {
+        "grasped": {
+          "passed": 14,
+          "applicable": 15
+        },
+        "lifted": {
+          "passed": 14,
+          "applicable": 15
+        },
+        "transported": {
+          "passed": 14,
+          "applicable": 15
+        },
+        "released": {
+          "passed": 13,
+          "applicable": 15
+        },
+        "ever_inserted": {
+          "passed": 13,
+          "applicable": 15
+        },
+        "terminal_insert_stable": {
+          "passed": 13,
+          "applicable": 15
+        },
+        "clear_after_insert": {
+          "passed": 13,
+          "applicable": 15
+        },
+        "hand_clear": {
+          "passed": 14,
+          "applicable": 15
+        },
+        "fixed_blocker_ok": {
+          "passed": 5,
+          "applicable": 5
+        },
+        "return_blocker_ok": {
+          "passed": 5,
+          "applicable": 5
+        },
+        "background_intact_if_present": {
+          "passed": 10,
+          "applicable": 10
+        },
+        "protected_intact": {
+          "passed": 15,
+          "applicable": 15
+        },
+        "no_recorded_falls": {
+          "passed": 15,
+          "applicable": 15
+        },
+        "success": {
+          "passed": 13,
+          "applicable": 15
+        }
+      },
+      "incoming_fall_episodes": 0,
+      "neighbor_fall_episodes": 0,
+      "stable_after_fall_episodes": 0,
+      "success_after_fall_episodes": 0,
+      "reviews": 28,
+      "keeps": 25,
+      "rewrite_attempts": 3,
+      "rewrite_loaded": 3,
+      "rewrite_executed": 3,
+      "rewrite_applied_action": 3,
+      "independent_decisions": 43,
+      "standalone_model_s": 1482.817,
+      "standalone_tokens": {
+        "inputTokens": 275858,
+        "cachedInputTokens": 0,
+        "outputTokens": 59623,
+        "reasoningOutputTokens": 22658,
+        "totalTokens": 335481
+      },
+      "clocks": {
+        "first_action_actual_s": {
+          "sum": 21.1162,
+          "mean": 1.4077466666666667,
+          "median": 1.366
+        },
+        "first_action_standalone_s": {
+          "sum": 1084.9054,
+          "mean": 72.32702666666667,
+          "median": 74.7678
+        },
+        "wall_actual_s": {
+          "sum": 2102.8948,
+          "mean": 140.19298666666666,
+          "median": 139.1001
+        },
+        "wall_standalone_s": {
+          "sum": 3166.6839,
+          "mean": 211.11226,
+          "median": 214.4516
+        },
+        "sim_seconds": {
+          "sum": 427.8,
+          "mean": 28.52,
+          "median": 27.5
+        }
+      }
+    }
+  },
+  "actual": {
+    "test": {
+      "requests": 43,
+      "completed": 43,
+      "known_duration_s": 1482.817,
+      "missing_usage": 0,
+      "tokens": {
+        "inputTokens": 275858,
+        "cachedInputTokens": 0,
+        "outputTokens": 59623,
+        "reasoningOutputTokens": 22658,
+        "totalTokens": 335481
+      }
+    },
+    "development_gate": {
+      "requests": 1,
+      "completed": 1,
+      "known_duration_s": 4.081,
+      "missing_usage": 0,
+      "tokens": {
+        "inputTokens": 2365,
+        "cachedInputTokens": 0,
+        "outputTokens": 28,
+        "reasoningOutputTokens": 0,
+        "totalTokens": 2393
+      }
+    },
+    "entire_session": {
+      "requests": 44,
+      "completed": 44,
+      "known_duration_s": 1486.898,
+      "missing_usage": 0,
+      "tokens": {
+        "inputTokens": 278223,
+        "cachedInputTokens": 0,
+        "outputTokens": 59651,
+        "reasoningOutputTokens": 22658,
+        "totalTokens": 337874
+      }
+    }
+  },
+  "review_boundaries": {
+    "100": {
+      "reviews": 14,
+      "keeps": 13,
+      "rewrites": 1,
+      "executed": 1,
+      "duration_s": 193.644,
+      "tokens": {
+        "inputTokens": 99297,
+        "cachedInputTokens": 0,
+        "outputTokens": 5259,
+        "reasoningOutputTokens": 2280,
+        "totalTokens": 104556
+      }
+    },
+    "200": {
+      "reviews": 14,
+      "keeps": 12,
+      "rewrites": 2,
+      "executed": 2,
+      "duration_s": 228.884,
+      "tokens": {
+        "inputTokens": 115706,
+        "cachedInputTokens": 0,
+        "outputTokens": 7904,
+        "reasoningOutputTokens": 2959,
+        "totalTokens": 123610
+      }
+    }
+  },
+  "stage_rules": {
+    "grasped": {
+      "label": "Grasp",
+      "criterion": "Both finger pads contact the incoming tile for at least 0.1 s."
+    },
+    "lifted": {
+      "label": "Lift",
+      "criterion": "Both pads hold the tile with at least 10 mm clearance under its base."
+    },
+    "transported": {
+      "label": "Carry",
+      "criterion": "After lift, move the tile at least 30 mm horizontally from its initial position while both pads maintain contact."
+    },
+    "released": {
+      "label": "Release",
+      "criterion": "After grasp, command the gripper open and break contact with the tile."
+    },
+    "ever_inserted": {
+      "label": "Stable insertion",
+      "criterion": "Record grasp, lift, transport and release, then keep the tile upright and seated between the specified neighbors for one second."
+    },
+    "terminal_insert_stable": {
+      "label": "Terminal stable insertion",
+      "criterion": "During the final second the table alone supports the tile in the target without robot contact. Position extent is at most 2 mm and rotation from the start of the window is at most 3 degrees."
+    },
+    "clear_after_insert": {
+      "label": "Clearance after insertion",
+      "criterion": "Meet the hand-clearance criterion at or after the first stable insertion."
+    },
+    "hand_clear": {
+      "label": "Terminal hand clearance",
+      "criterion": "Pad midpoint at least 105 mm above the table, pad separation at least 45 mm, and no robot contact with the incoming tile or the four main neighbors."
+    },
+    "fixed_blocker_ok": {
+      "label": "Fixed blocker",
+      "criterion": "On fixed-blocker orders, no position violation during the episode. At the end the blocker is within tolerance and out of robot contact."
+    },
+    "return_blocker_ok": {
+      "label": "Returned blocker",
+      "criterion": "On return orders, final depth and lateral displacements are at most 10 and 12 mm respectively, with no robot contact."
+    },
+    "background_intact_if_present": {
+      "label": "Background protection",
+      "criterion": "When background tiles are present, none moves horizontally more than 12 mm or tilts more than 30 degrees."
+    },
+    "protected_intact": {
+      "label": "Active protections",
+      "criterion": "No latched violation of neighbor uprightness, protected position or order, seated incoming tile, or applicable background or fixed-blocker constraints."
+    },
+    "no_recorded_falls": {
+      "label": "Recorded falls",
+      "criterion": "A tile supported on its side for at least 0.12 s counts as fallen. The incoming tile may recover before insertion. A neighbor fall latches a violation."
+    },
+    "success": {
+      "label": "Complete order",
+      "criterion": "Meet the terminal conditions for 20 consecutive steps through the end and pass the final native stability check."
+    }
+  },
+  "paired": {
+    "both": [
+      "org1-test-004-b",
+      "org1-test-005-b",
+      "org1-test-007-a",
+      "org1-test-010-a",
+      "org1-test-013-b",
+      "org1-test-014-a",
+      "org1-test-020-a",
+      "org1-test-025-b",
+      "org1-test-026-a",
+      "org1-test-029-b",
+      "org1-test-034-a"
+    ],
+    "A_only": [],
+    "B_only": [
+      "org1-test-023-b",
+      "org1-test-032-b"
+    ],
+    "neither": [
+      "org1-test-009-a",
+      "org1-test-024-a"
+    ]
+  },
+  "technical_interruptions": [],
+  "batch_elapsed_s": 1353.427378,
+  "batch_first_settled_at": "2026-11-29T23:27:59.290010+00:00",
+  "batch_last_control_at": "2026-11-29T23:50:32.717388+00:00"
+}

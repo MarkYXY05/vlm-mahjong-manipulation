@@ -1,0 +1,2160 @@
+{
+  "org1-validation-001": {
+    "approved_offsets": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853310000,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310004,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-002": {
+    "approved_offsets": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853310103,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-003": {
+    "approved_offsets": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853310203,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-004": {
+    "approved_offsets": [
+      2,
+      3,
+      7,
+      8
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853310300,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310301,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310304,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310305,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310306,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-005": {
+    "approved_offsets": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853310400,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310404,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310405,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-006": {
+    "approved_offsets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "geometry_rejections": []
+  },
+  "org1-validation-007": {
+    "approved_offsets": [
+      2,
+      3,
+      4,
+      7
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853310600,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310601,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310605,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310606,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-008": {
+    "approved_offsets": [
+      0,
+      1,
+      3,
+      7
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853310702,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310704,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310705,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310706,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-009": {
+    "approved_offsets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "geometry_rejections": []
+  },
+  "org1-validation-010": {
+    "approved_offsets": [
+      3,
+      6,
+      7,
+      8
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853310900,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310901,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310902,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310904,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853310905,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-011": {
+    "approved_offsets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "geometry_rejections": []
+  },
+  "org1-validation-012": {
+    "approved_offsets": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853311102,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-013": {
+    "approved_offsets": [
+      1,
+      2,
+      4,
+      9
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853311200,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311203,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311205,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311206,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311207,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311208,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-014": {
+    "approved_offsets": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853311300,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311301,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311302,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311306,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-015": {
+    "approved_offsets": [
+      1,
+      4,
+      6,
+      10
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853311400,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311402,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311403,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311405,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311407,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311408,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311409,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-016": {
+    "approved_offsets": [
+      1,
+      2,
+      5,
+      7
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853311500,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311503,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311504,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311506,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-017": {
+    "approved_offsets": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853311600,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311603,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-018": {
+    "approved_offsets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "geometry_rejections": []
+  },
+  "org1-validation-019": {
+    "approved_offsets": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853311800,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311802,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311804,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-020": {
+    "approved_offsets": [
+      1,
+      4,
+      6,
+      7
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853311900,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311902,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311903,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853311905,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-021": {
+    "approved_offsets": [
+      1,
+      2,
+      5,
+      7
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853312000,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312003,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312004,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312006,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-022": {
+    "approved_offsets": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853312102,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-023": {
+    "approved_offsets": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853312202,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312203,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-024": {
+    "approved_offsets": [
+      0,
+      2,
+      3,
+      7
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853312301,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312304,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312305,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312306,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-025": {
+    "approved_offsets": [
+      1,
+      4,
+      6,
+      9
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853312400,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312402,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312403,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312405,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312407,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312408,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-026": {
+    "approved_offsets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "geometry_rejections": []
+  },
+  "org1-validation-027": {
+    "approved_offsets": [
+      1,
+      5,
+      6,
+      12
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853312600,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312602,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312603,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312604,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312607,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312608,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312609,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312610,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312611,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-028": {
+    "approved_offsets": [
+      3,
+      4,
+      5,
+      8
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853312700,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312701,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312702,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312706,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312707,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-029": {
+    "approved_offsets": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853312800,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312801,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312802,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312803,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312804,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312805,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312807,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-030": {
+    "approved_offsets": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853312900,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312901,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312902,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312904,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312906,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853312908,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-031": {
+    "approved_offsets": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853313000,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313001,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313002,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313004,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-032": {
+    "approved_offsets": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853313100,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313104,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-033": {
+    "approved_offsets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "geometry_rejections": []
+  },
+  "org1-validation-034": {
+    "approved_offsets": [
+      1,
+      4,
+      5,
+      10
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853313300,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313302,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313303,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313306,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313307,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313308,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313309,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-035": {
+    "approved_offsets": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853313400,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313404,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313405,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-validation-036": {
+    "approved_offsets": [
+      0,
+      2,
+      5,
+      6
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 853313501,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313503,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 853313504,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-001": {
+    "approved_offsets": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865970000,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970001,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970004,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-002": {
+    "approved_offsets": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865970102,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-003": {
+    "approved_offsets": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865970202,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970204,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970205,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-004": {
+    "approved_offsets": [
+      8,
+      9,
+      12,
+      15
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865970300,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970301,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970302,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970303,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970304,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970305,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970306,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970307,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970310,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970311,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970313,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970314,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-005": {
+    "approved_offsets": [
+      9,
+      12,
+      13,
+      14
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865970400,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970401,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970402,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970403,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970404,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970405,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970406,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970407,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970408,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970410,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970411,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-006": {
+    "approved_offsets": [
+      0,
+      5,
+      7,
+      8
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865970501,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970502,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970503,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970504,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970506,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-007": {
+    "approved_offsets": [
+      3,
+      10,
+      11,
+      12
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865970600,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970601,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970602,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970604,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970605,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970606,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970607,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970608,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970609,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-008": {
+    "approved_offsets": [
+      1,
+      6,
+      12,
+      13
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865970700,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970702,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970703,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970704,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970705,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970707,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970708,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970709,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970710,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970711,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-009": {
+    "approved_offsets": [
+      1,
+      2,
+      6,
+      8
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865970800,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970803,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970804,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970805,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970807,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-010": {
+    "approved_offsets": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865970902,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865970904,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-011": {
+    "approved_offsets": [
+      0,
+      1,
+      6,
+      8
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865971002,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971003,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971004,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971005,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971007,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-012": {
+    "approved_offsets": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865971102,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-013": {
+    "approved_offsets": [
+      2,
+      3,
+      5,
+      8
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865971200,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971201,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971204,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971206,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971207,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-014": {
+    "approved_offsets": [
+      2,
+      4,
+      9,
+      10
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865971300,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971301,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971303,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971305,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971306,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971307,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971308,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-015": {
+    "approved_offsets": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865971400,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971401,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971402,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971403,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-016": {
+    "approved_offsets": [
+      1,
+      11,
+      15,
+      16
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865971500,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971502,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971503,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971504,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971505,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971506,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971507,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971508,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971509,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971510,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971512,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971513,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971514,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-017": {
+    "approved_offsets": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865971603,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971604,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971605,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-018": {
+    "approved_offsets": [
+      1,
+      7,
+      8,
+      11
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865971700,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971702,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971703,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971704,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971705,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971706,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971709,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971710,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-019": {
+    "approved_offsets": [
+      1,
+      2,
+      4,
+      6
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865971800,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971803,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971805,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-020": {
+    "approved_offsets": [
+      2,
+      5,
+      7,
+      8
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865971900,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971901,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971903,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971904,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865971906,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-021": {
+    "approved_offsets": [
+      0,
+      3,
+      4,
+      7
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865972001,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972002,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972005,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972006,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-022": {
+    "approved_offsets": [
+      3,
+      8,
+      9,
+      10
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865972100,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972101,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972102,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972104,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972105,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972106,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972107,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-023": {
+    "approved_offsets": [
+      3,
+      6,
+      8,
+      9
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865972200,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972201,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972202,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972204,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972205,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972207,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-024": {
+    "approved_offsets": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865972302,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972303,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-025": {
+    "approved_offsets": [
+      1,
+      3,
+      9,
+      10
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865972400,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972402,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972404,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972405,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972406,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972407,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972408,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-026": {
+    "approved_offsets": [
+      1,
+      7,
+      8,
+      15
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865972500,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972502,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972503,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972504,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972505,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972506,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972509,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972510,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972511,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972512,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972513,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972514,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-027": {
+    "approved_offsets": [
+      0,
+      2,
+      6,
+      18
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865972601,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972603,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972604,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972605,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972607,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972608,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972609,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972610,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972611,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972612,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972613,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972614,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972615,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972616,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972617,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-028": {
+    "approved_offsets": [
+      1,
+      4,
+      6,
+      8
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865972700,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972702,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972703,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972705,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972707,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-029": {
+    "approved_offsets": [
+      3,
+      5,
+      6,
+      9
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865972800,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972801,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972802,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972804,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972807,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972808,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-030": {
+    "approved_offsets": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865972903,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865972904,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-031": {
+    "approved_offsets": [
+      0,
+      3,
+      5,
+      6
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865973001,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973002,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973004,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-032": {
+    "approved_offsets": [
+      2,
+      3,
+      5,
+      13
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865973100,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973101,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973104,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973106,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973107,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973108,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973109,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973110,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973111,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973112,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-033": {
+    "approved_offsets": [
+      3,
+      4,
+      6,
+      12
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865973200,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973201,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973202,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973205,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973207,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973208,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973209,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973210,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973211,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-034": {
+    "approved_offsets": [
+      1,
+      5,
+      6,
+      15
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865973300,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973302,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973303,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973304,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973307,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973308,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973309,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973310,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973311,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973312,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973313,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973314,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-035": {
+    "approved_offsets": [
+      3,
+      6,
+      12,
+      13
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865973400,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973401,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973402,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973404,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973405,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973407,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973408,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973409,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973410,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973411,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  },
+  "org1-test-036": {
+    "approved_offsets": [
+      15,
+      17,
+      18,
+      20
+    ],
+    "geometry_rejections": [
+      {
+        "seed": 865973500,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973501,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973502,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973503,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973504,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973505,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973506,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973507,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973508,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973509,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973510,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973511,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973512,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973513,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973514,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973516,
+        "reason": "within_5mm_of_registered_geometry"
+      },
+      {
+        "seed": 865973519,
+        "reason": "within_5mm_of_registered_geometry"
+      }
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "created_utc": "2026-11-29T20:15:36.668334+00:00",
+  "scope": "offline selection among already physically executed K4; no new whole-episode/frontend or motor result",
+  "labels": "delivered source complete.json copied without physics recomputation",
+  "input_freeze": {
+    "bytes": 800,
+    "crc32": "8938a05e"
+  },
+  "rows": [
+    {
+      "root_id": "multistage-vm-development-002-b-compact_0",
+      "method": "first_proposal",
+      "candidate": 0,
+      "seed": 2883644726085075016,
+      "progress_m": 0.0011330770646270916,
+      "progress_at_2s_m": 0.0011330770646270916,
+      "risk": true,
+      "useful": false,
+      "safe_useful": false,
+      "stage_completed": false,
+      "source_complete_receipt": {
+        "bytes": 9892,
+        "crc32": "eda38ed6"
+      }
+    },
+    {
+      "root_id": "multistage-vm-development-002-b-compact_0",
+      "method": "small_joint_lambda0",
+      "candidate": 3,
+      "seed": 5712277239237391295,
+      "progress_m": 0.0010580091166602218,
+      "progress_at_2s_m": 0.0010580091166602218,
+      "risk": true,
+      "useful": false,
+      "safe_useful": false,
+      "stage_completed": false,
+      "source_complete_receipt": {
+        "bytes": 9892,
+        "crc32": "eda38ed6"
+      }
+    },
+    {
+      "root_id": "multistage-vm-development-002-b-compact_0",
+      "method": "small_joint_lambda020",
+      "candidate": 3,
+      "seed": 5712277239237391295,
+      "progress_m": 0.0010580091166602218,
+      "progress_at_2s_m": 0.0010580091166602218,
+      "risk": true,
+      "useful": false,
+      "safe_useful": false,
+      "stage_completed": false,
+      "source_complete_receipt": {
+        "bytes": 9892,
+        "crc32": "eda38ed6"
+      }
+    },
+    {
+      "root_id": "multistage-vm-development-003-a-compact_0",
+      "method": "first_proposal",
+      "candidate": 0,
+      "seed": 277564709930020790,
+      "progress_m": -1.3054030007356165e-05,
+      "progress_at_2s_m": -1.3054030007356165e-05,
+      "risk": false,
+      "useful": false,
+      "safe_useful": false,
+      "stage_completed": false,
+      "source_complete_receipt": {
+        "bytes": 9901,
+        "crc32": "869f12a1"
+      }
+    },
+    {
+      "root_id": "multistage-vm-development-003-a-compact_0",
+      "method": "small_joint_lambda0",
+      "candidate": 1,
+      "seed": 1168770534609730562,
+      "progress_m": -1.3054030007356165e-05,
+      "progress_at_2s_m": -1.3054030007356165e-05,
+      "risk": false,
+      "useful": false,
+      "safe_useful": false,
+      "stage_completed": false,
+      "source_complete_receipt": {
+        "bytes": 9901,
+        "crc32": "869f12a1"
+      }
+    },
+    {
+      "root_id": "multistage-vm-development-003-a-compact_0",
+      "method": "small_joint_lambda020",
+      "candidate": 1,
+      "seed": 1168770534609730562,
+      "progress_m": -1.3054030007356165e-05,
+      "progress_at_2s_m": -1.3054030007356165e-05,
+      "risk": false,
+      "useful": false,
+      "safe_useful": false,
+      "stage_completed": false,
+      "source_complete_receipt": {
+        "bytes": 9901,
+        "crc32": "869f12a1"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "root_id": "multistage-vm-development-002-b-compact_0",
+      "candidate": 0,
+      "seed": 2883644726085075016,
+      "predicted_progress_m": -0.013654381036758423,
+      "q_any_F_predicates": 0.999824583530426,
+      "score_m": -0.03365087270736694,
+      "progress_m": 0.0011330770646270916,
+      "progress_at_2s_m": 0.0011330770646270916,
+      "progress_endpoint": "first_stage_completion_or_2s",
+      "risk_fall": true,
+      "useful": false,
+      "stage_completed": false,
+      "label_version": "multistage_native_development_v1",
+      "other_protection_known": false
+    },
+    {
+      "root_id": "multistage-vm-development-002-b-compact_0",
+      "candidate": 1,
+      "seed": 2315023209174590716,
+      "predicted_progress_m": -0.01077301800251007,
+      "q_any_F_predicates": 0.9998577237129211,
+      "score_m": -0.030770172476768495,
+      "progress_m": -0.0010260947647821456,
+      "progress_at_2s_m": -0.0010260947647821456,
+      "progress_endpoint": "first_stage_completion_or_2s",
+      "risk_fall": true,
+      "useful": false,
+      "stage_completed": false,
+      "label_version": "multistage_native_development_v1",
+      "other_protection_known": false
+    },
+    {
+      "root_id": "multistage-vm-development-002-b-compact_0",
+      "candidate": 2,
+      "seed": 3835212379253961716,
+      "predicted_progress_m": -0.0114230215549469,
+      "q_any_F_predicates": 0.9998578429222107,
+      "score_m": -0.03142017841339111,
+      "progress_m": 0.001198716661799687,
+      "progress_at_2s_m": 0.001198716661799687,
+      "progress_endpoint": "first_stage_completion_or_2s",
+      "risk_fall": true,
+      "useful": false,
+      "stage_completed": false,
+      "label_version": "multistage_native_development_v1",
+      "other_protection_known": false
+    },
+    {
+      "root_id": "multistage-vm-development-002-b-compact_0",
+      "candidate": 3,
+      "seed": 5712277239237391295,
+      "predicted_progress_m": -0.009943395853042603,
+      "q_any_F_predicates": 0.999815821647644,
+      "score_m": -0.029939712285995485,
+      "progress_m": 0.0010580091166602218,
+      "progress_at_2s_m": 0.0010580091166602218,
+      "progress_endpoint": "first_stage_completion_or_2s",
+      "risk_fall": true,
+      "useful": false,
+      "stage_completed": false,
+      "label_version": "multistage_native_development_v1",
+      "other_protection_known": false
+    },
+    {
+      "root_id": "multistage-vm-development-003-a-compact_0",
+      "candidate": 0,
+      "seed": 277564709930020790,
+      "predicted_progress_m": 0.00461442768573761,
+      "q_any_F_predicates": 0.21316379308700562,
+      "score_m": 0.00035115182399749704,
+      "progress_m": -1.3054030007356165e-05,
+      "progress_at_2s_m": -1.3054030007356165e-05,
+      "progress_endpoint": "first_stage_completion_or_2s",
+      "risk_fall": false,
+      "useful": false,
+      "stage_completed": false,
+      "label_version": "multistage_native_development_v1",
+      "other_protection_known": false
+    },
+    {
+      "root_id": "multistage-vm-development-003-a-compact_0",
+      "candidate": 1,
+      "seed": 1168770534609730562,
+      "predicted_progress_m": 0.010659664869308472,
+      "q_any_F_predicates": 0.20807188749313354,
+      "score_m": 0.006498227119445801,
+      "progress_m": -1.3054030007356165e-05,
+      "progress_at_2s_m": -1.3054030007356165e-05,
+      "progress_endpoint": "first_stage_completion_or_2s",
+      "risk_fall": false,
+      "useful": false,
+      "stage_completed": false,
+      "label_version": "multistage_native_development_v1",
+      "other_protection_known": false
+    },
+    {
+      "root_id": "multistage-vm-development-003-a-compact_0",
+      "candidate": 2,
+      "seed": 1955452728769263941,
+      "predicted_progress_m": -0.00014306604862213135,
+      "q_any_F_predicates": 0.10220456123352051,
+      "score_m": -0.0021871572732925417,
+      "progress_m": -1.3054030007370043e-05,
+      "progress_at_2s_m": -1.3054030007370043e-05,
+      "progress_endpoint": "first_stage_completion_or_2s",
+      "risk_fall": false,
+      "useful": false,
+      "stage_completed": false,
+      "label_version": "multistage_native_development_v1",
+      "other_protection_known": false
+    },
+    {
+      "root_id": "multistage-vm-development-003-a-compact_0",
+      "candidate": 3,
+      "seed": 8855622712616701289,
+      "predicted_progress_m": -0.001493602991104126,
+      "q_any_F_predicates": 0.1366545557975769,
+      "score_m": -0.004226694107055664,
+      "progress_m": -1.3054030007370043e-05,
+      "progress_at_2s_m": -1.3054030007370043e-05,
+      "progress_endpoint": "first_stage_completion_or_2s",
+      "risk_fall": false,
+      "useful": false,
+      "stage_completed": false,
+      "label_version": "multistage_native_development_v1",
+      "other_protection_known": false
+    }
+  ],
+  "methods": {
+    "first_proposal": {
+      "roots": 2,
+      "risk": 1,
+      "safe_useful": 0,
+      "stage_completed": 0,
+      "mean_progress_mm": 0.5600115173098676
+    },
+    "small_joint_lambda0": {
+      "roots": 2,
+      "risk": 1,
+      "safe_useful": 0,
+      "stage_completed": 0,
+      "mean_progress_mm": 0.5224775433264328
+    },
+    "small_joint_lambda020": {
+      "roots": 2,
+      "risk": 1,
+      "safe_useful": 0,
+      "stage_completed": 0,
+      "mean_progress_mm": 0.5224775433264328
+    }
+  },
+  "limitations": [
+    "two development families only",
+    "both roots have no useful candidate",
+    "F aggregate prediction includes predicates not annotated by the GCP batch; only delivered fall risk is evaluated",
+    "GCP fixed 46mm opening / first completion-or-2s labels retained; no F relabeling"
+  ]
+}

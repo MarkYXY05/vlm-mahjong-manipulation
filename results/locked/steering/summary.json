@@ -1,0 +1,35 @@
+{
+  "arms": {
+    "A": {
+      "completed": 15,
+      "full_orders": 0,
+      "stable_insertions": 0,
+      "local_median_seconds": 31.171438482499923
+    },
+    "B": {
+      "completed": 15,
+      "full_orders": 3,
+      "stable_insertions": 3,
+      "local_median_seconds": 289.3617560189996
+    },
+    "C": {
+      "completed": 15,
+      "full_orders": 2,
+      "stable_insertions": 3,
+      "local_median_seconds": 214.00666880600056
+    },
+    "D": {
+      "completed": 15,
+      "full_orders": 7,
+      "stable_insertions": 8,
+      "local_median_seconds": 243.69489455999997
+    }
+  },
+  "spend": {
+    "actual_estimated_usd": 23.037986,
+    "paid_requests": 278,
+    "reuse": 31,
+    "unpriced_errors": 0
+  },
+  "ledger_sha256": "19711f469b126bed4248f45c58d68620e855a3c0b7625953350ed418f30f5d14"
+}

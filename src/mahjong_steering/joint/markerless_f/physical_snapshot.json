@@ -1,0 +1,11 @@
+{
+  "roots": 117,
+  "candidates": 468,
+  "work_orders": 72,
+  "actual_held_source_approaches": 37,
+  "missing_actual_use_calibrated_approach": 35,
+  "label_version": "F-registered-executed-sweep-stage-handoff-v2",
+  "training_roots": 96,
+  "validation_roots": 21,
+  "selection": "all enrollment and geometry frozen before final paired training"
+}

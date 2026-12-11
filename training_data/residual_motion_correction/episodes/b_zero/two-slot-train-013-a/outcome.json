@@ -1,0 +1,223 @@
+{
+  "family_id": "two-slot-train-013",
+  "episode_id": "b_zero/two-slot-train-013-a",
+  "split": "train",
+  "source_kind": "residual_intervention",
+  "method": "b_zero",
+  "seed": 32110013,
+  "case_id": "two-slot-train-013-a",
+  "start_type": "reset_with_shared_visual_preposition",
+  "point_source": "/work/Project/outputs/libero_mahjong_v1/two_slot_v2/episodes/two-slot-train-013-a/localization.json",
+  "point_source_receipt": {
+    "bytes": 1752,
+    "crc32": "1ad66844"
+  },
+  "residual_cap_m": null,
+  "root_id": "two-slot-train-013-a-first_low_precontact_query",
+  "branch_id": "b_zero",
+  "exact_source_rgb": true,
+  "target_top_world_m": [
+    -0.12803840477333706,
+    -0.015045411553023592,
+    0.9400000000000001
+  ],
+  "target_reprojection_max_abs": 0.0,
+  "exact_shared_handoff": true,
+  "controller": {
+    "use_delta": true,
+    "input_min_xy": [
+      -1.0,
+      -1.0
+    ],
+    "input_max_xy": [
+      1.0,
+      1.0
+    ],
+    "output_min_xy_m": [
+      -0.05,
+      -0.05
+    ],
+    "output_max_xy_m": [
+      0.05,
+      0.05
+    ]
+  },
+  "handoff_time_s": 5.049999999999666,
+  "handoff_action_count": 101,
+  "actor": {
+    "model": "pi05_libero",
+    "checkpoint": "gs://openpi-assets/checkpoints/pi05_libero",
+    "openpi_revision": "215abfb217dbac7d5f1273282331b9b1866c0479",
+    "device": "Tesla V100-SXM2-16GB",
+    "backend": "gpu",
+    "jax_version": "0.5.3",
+    "horizon": 10,
+    "noise_dim": 32,
+    "output_dim": 7,
+    "noise_generator": "numpy.PCG64/standard_normal/float32",
+    "critic_enabled": false
+  },
+  "exact_branch_root": true,
+  "termination": "qualified_held_after_corridor",
+  "policy_steps": 35,
+  "prepared": true,
+  "intervention_xy_m": null,
+  "intervention_executed_steps": 5,
+  "direct_upright_lift": true,
+  "direct_lift": true,
+  "upright_before_grasp": true,
+  "fell_before_grasp": false,
+  "fell_then_lifted": false,
+  "incoming_ever_fallen": false,
+  "protected_fallen": [],
+  "direct_protected_lift": true,
+  "grasped": true,
+  "lifted": true,
+  "current_held": true,
+  "current_held_details": {
+    "clearance_m": 0.08671553142722022,
+    "contiguous_grasp_s": 0.6919999999999238,
+    "both_pads": true,
+    "protected_fallen": []
+  },
+  "first_event_seconds": {
+    "grasped": 6.207999999999538,
+    "lifted": 6.365999999999521
+  },
+  "first_robot_contact": {
+    "time_s": 5.641999999999601,
+    "time_from_handoff_s": 0.5919999999999348,
+    "pad_minus_actual_tile_top_xyz_m": [
+      -0.010680727064839995,
+      -0.0009283642509113864,
+      -0.027301642374806256
+    ],
+    "signed_world_x_m": -0.010680727064839995,
+    "absolute_world_x_m": 0.010680727064839995,
+    "signed_away_from_robot_base_m": -0.010648120160466871,
+    "pad_minus_vlm_top_xyz_m": [
+      -0.011997987208560323,
+      -0.0017875654520983757,
+      -0.027517153215240397
+    ]
+  },
+  "first_pad_contact": {
+    "time_s": 6.10399999999955,
+    "time_from_handoff_s": 1.053999999999884,
+    "pad_minus_actual_tile_top_xyz_m": [
+      -0.007324999760474987,
+      0.0003513247541454892,
+      -0.026786375488431546
+    ],
+    "signed_world_x_m": -0.007324999760474987,
+    "absolute_world_x_m": 0.007324999760474987,
+    "signed_away_from_robot_base_m": -0.0073322370897304714,
+    "pad_minus_vlm_top_xyz_m": [
+      -0.008642912544090386,
+      -0.000508603069947584,
+      -0.027001989526150738
+    ]
+  },
+  "no_robot_contact": false,
+  "empty_grasp": false,
+  "physical": {
+    "selected": false,
+    "grasped": true,
+    "lifted": true,
+    "transported": false,
+    "released": false,
+    "placed_stable": false,
+    "stable_insert": false,
+    "protected_fallen": [],
+    "incoming_fallen": false,
+    "pickup_chain": false,
+    "success": false,
+    "first_event_seconds": {
+      "grasped": 6.207999999999538,
+      "lifted": 6.365999999999521
+    },
+    "first_failure_stage": "transported",
+    "simulation_seconds": 6.799999999999473,
+    "per_tile": {
+      "incoming": {
+        "base_on_table": false,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 0.6916297859985183
+      },
+      "a_left": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 8.537736462515939e-07
+      },
+      "a_right": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 8.537736462515939e-07
+      },
+      "b_left": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 8.537736462515939e-07
+      },
+      "b_right": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 8.537736462515939e-07
+      }
+    },
+    "geometry": {
+      "selected_slot": "a",
+      "slots": {
+        "a": {
+          "clear_gap_m": 0.057828207856953875,
+          "incoming_row_extent_m": 0.03323826453364197,
+          "incoming_clearances_m": [
+            0.16762059962874243,
+            -0.14303065630543052
+          ]
+        },
+        "b": {
+          "clear_gap_m": 0.07586022709106781,
+          "incoming_row_extent_m": 0.03398560860092771,
+          "incoming_clearances_m": [
+            -0.09648792179109898,
+            0.13836254028123907
+          ]
+        }
+      },
+      "clear_gap_m": 0.057828207856953875,
+      "incoming_row_extent_m": 0.03323826453364197,
+      "incoming_clearances_m": [
+        0.16762059962874243,
+        -0.14303065630543052
+      ]
+    },
+    "chosen_slot": "a",
+    "object_names": [
+      "incoming",
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right"
+    ],
+    "active_mask": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protected_fallen_by_object": {
+      "a_left": false,
+      "a_right": false,
+      "b_left": false,
+      "b_right": false
+    }
+  },
+  "primary_rule": "Original sustained physical side-support fall; no new instantaneous tilt cutoff"
+}

@@ -1,0 +1,7 @@
+{
+  "selected_epoch": 40,
+  "validation_loss": 0.0004749427359153439,
+  "updates": 3840,
+  "trainable": 3856578,
+  "parameters": 720671666
+}

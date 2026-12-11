@@ -1,0 +1,82 @@
+{
+  "schema_version": "mahjong-v2-motor-hdf5-v1",
+  "created_utc": "2026-11-13T23:23:11.577223+00:00",
+  "python": "3.12.7",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "numpy": "1.26.4",
+  "h5py": "3.11.0",
+  "source": "Project/outputs/mahjong_motor_v2_01",
+  "qualification_version": "v2_pose_middle_20261108",
+  "provenance": {
+    "Project/outputs/mahjong_motor_v2_01/dataset.json": {
+      "bytes": 107566,
+      "crc32": "f549bbd7"
+    },
+    "Project/outputs/mahjong_motor_v2_01/data_audit.json": {
+      "bytes": 1081,
+      "crc32": "bbef2d40"
+    },
+    "Project/outputs/mahjong_motor_v2_01/protocol.json": {
+      "bytes": 18937,
+      "crc32": "a1f2d0c0"
+    }
+  },
+  "exporter": {
+    "path": "6758_Final_Project/scripts/prepare_motor_demonstrations.py",
+    "bytes": 15449,
+    "crc32": "68211408"
+  },
+  "counts": {
+    "train": {
+      "episodes": 12,
+      "families": [
+        "upright-pitch-139mm",
+        "upright-pitch-141mm",
+        "upright-pitch-142mm",
+        "upright-pitch-143mm",
+        "upright-pitch-145mm",
+        "upright-pitch-147mm"
+      ],
+      "control_steps": 4860
+    },
+    "validation": {
+      "episodes": 4,
+      "families": [
+        "upright-pitch-144.6mm",
+        "upright-pitch-152.6mm"
+      ],
+      "control_steps": 1620
+    }
+  },
+  "all_exported_arrays_losslessly_compared_to_archive": true,
+  "files": {
+    "index.json": {
+      "bytes": 22209,
+      "crc32": "a8a6ae19"
+    },
+    "reserved_families.json": {
+      "bytes": 4146,
+      "crc32": "b4969efd"
+    },
+    "schema.json": {
+      "bytes": 2706,
+      "crc32": "6614391c"
+    },
+    "source_denominator.json": {
+      "bytes": 107576,
+      "crc32": "0ef6b941"
+    },
+    "train.hdf5": {
+      "bytes": 31685988,
+      "crc32": "8a69a473"
+    },
+    "train_statistics.json": {
+      "bytes": 2160,
+      "crc32": "3724f175"
+    },
+    "validation.hdf5": {
+      "bytes": 10562307,
+      "crc32": "1e5527b6"
+    }
+  }
+}

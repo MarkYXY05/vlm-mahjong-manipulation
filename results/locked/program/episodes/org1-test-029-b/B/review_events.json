@@ -1,0 +1,38 @@
+[
+  {
+    "token": "a0f66cda3bfe4931937637191f888eb6",
+    "step": 100,
+    "duration_s": 10.13,
+    "published_to_finished_s": 10.309116,
+    "usage": {
+      "totalTokens": 7537,
+      "inputTokens": 7288,
+      "cachedInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 249,
+      "reasoningOutputTokens": 133
+    },
+    "decision": "keep",
+    "loaded": false,
+    "executed": false,
+    "first_action_applied": false
+  },
+  {
+    "token": "4233bb72e0634a2488336beb79216f91",
+    "step": 200,
+    "duration_s": 8.244,
+    "published_to_finished_s": 8.445735,
+    "usage": {
+      "totalTokens": 8557,
+      "inputTokens": 8357,
+      "cachedInputTokens": 0,
+      "cacheWriteInputTokens": 0,
+      "outputTokens": 200,
+      "reasoningOutputTokens": 60
+    },
+    "decision": "keep",
+    "loaded": false,
+    "executed": false,
+    "first_action_applied": false
+  }
+]

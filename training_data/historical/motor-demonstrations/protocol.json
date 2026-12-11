@@ -1,0 +1,716 @@
+{
+  "schema": "local_scripted_motor_demonstrations_v1",
+  "created_utc": "2026-11-30T00:14:29.083642+00:00",
+  "scope": "Conditional upright insertion after scripted grasp/lift; state observations, no images or human teleoperation.",
+  "teacher": "Geometry-feedback centering/lowering, still hold, opening and retreat; physically executed.",
+  "control_hz": 20,
+  "physics_hz": 4000,
+  "sides": [
+    "left",
+    "right"
+  ],
+  "layouts": [
+    {
+      "layout_id": "family_000",
+      "family_id": "upright-pitch-130.1337mm",
+      "split": "train",
+      "pitch_mm": 130.1337,
+      "yaw_deg": -1.6753206057990577,
+      "center_xy": [
+        -0.003400697242781224,
+        0.09772886358994576
+      ],
+      "seed": 202611290
+    },
+    {
+      "layout_id": "family_001",
+      "family_id": "upright-pitch-130.3737mm",
+      "split": "train",
+      "pitch_mm": 130.3737,
+      "yaw_deg": 2.1108737614390494,
+      "center_xy": [
+        0.0019748260298648682,
+        0.10113699878745053
+      ],
+      "seed": 202611291
+    },
+    {
+      "layout_id": "family_002",
+      "family_id": "upright-pitch-130.6137mm",
+      "split": "validation",
+      "pitch_mm": 130.6137,
+      "yaw_deg": -0.24796114752703247,
+      "center_xy": [
+        0.00018977614711937919,
+        0.10250660398716187
+      ],
+      "seed": 202611292
+    },
+    {
+      "layout_id": "family_003",
+      "family_id": "upright-pitch-130.8537mm",
+      "split": "train",
+      "pitch_mm": 130.8537,
+      "yaw_deg": -2.768122126480261,
+      "center_xy": [
+        0.00043451982767364356,
+        0.10218383555582027
+      ],
+      "seed": 202611293
+    },
+    {
+      "layout_id": "family_004",
+      "family_id": "upright-pitch-131.0937mm",
+      "split": "train",
+      "pitch_mm": 131.0937,
+      "yaw_deg": -2.1617125881628305,
+      "center_xy": [
+        0.004709765485167847,
+        0.0960984812992827
+      ],
+      "seed": 202611294
+    },
+    {
+      "layout_id": "family_005",
+      "family_id": "upright-pitch-131.3337mm",
+      "split": "train",
+      "pitch_mm": 131.3337,
+      "yaw_deg": 1.5299588490617086,
+      "center_xy": [
+        -0.0040789416329323515,
+        0.0985877497931306
+      ],
+      "seed": 202611295
+    },
+    {
+      "layout_id": "family_006",
+      "family_id": "upright-pitch-131.5737mm",
+      "split": "train",
+      "pitch_mm": 131.5737,
+      "yaw_deg": 1.3812770262519773,
+      "center_xy": [
+        -0.0001412893285837177,
+        0.09961973088025272
+      ],
+      "seed": 202611296
+    },
+    {
+      "layout_id": "family_007",
+      "family_id": "upright-pitch-131.8137mm",
+      "split": "validation",
+      "pitch_mm": 131.8137,
+      "yaw_deg": -2.1683158092327037,
+      "center_xy": [
+        -0.003298389227442462,
+        0.09752739838717597
+      ],
+      "seed": 202611297
+    },
+    {
+      "layout_id": "family_008",
+      "family_id": "upright-pitch-132.0537mm",
+      "split": "train",
+      "pitch_mm": 132.0537,
+      "yaw_deg": -1.8521980015183084,
+      "center_xy": [
+        0.003624708126566821,
+        0.0958610792004518
+      ],
+      "seed": 202611298
+    },
+    {
+      "layout_id": "family_009",
+      "family_id": "upright-pitch-132.2937mm",
+      "split": "train",
+      "pitch_mm": 132.2937,
+      "yaw_deg": 0.5224583025400675,
+      "center_xy": [
+        0.003976800139745252,
+        0.10139139696657766
+      ],
+      "seed": 202611299
+    },
+    {
+      "layout_id": "family_010",
+      "family_id": "upright-pitch-132.5337mm",
+      "split": "train",
+      "pitch_mm": 132.5337,
+      "yaw_deg": -1.8405231224967085,
+      "center_xy": [
+        0.003048264291435538,
+        0.1045139657719982
+      ],
+      "seed": 202611300
+    },
+    {
+      "layout_id": "family_011",
+      "family_id": "upright-pitch-132.7737mm",
+      "split": "train",
+      "pitch_mm": 132.7737,
+      "yaw_deg": 2.1208843072173167,
+      "center_xy": [
+        0.0027254806897998255,
+        0.09592072699308869
+      ],
+      "seed": 202611301
+    },
+    {
+      "layout_id": "family_012",
+      "family_id": "upright-pitch-133.0137mm",
+      "split": "validation",
+      "pitch_mm": 133.0137,
+      "yaw_deg": -0.5682889802548035,
+      "center_xy": [
+        0.0007339533636958415,
+        0.10251059221492816
+      ],
+      "seed": 202611302
+    },
+    {
+      "layout_id": "family_013",
+      "family_id": "upright-pitch-133.2537mm",
+      "split": "train",
+      "pitch_mm": 133.2537,
+      "yaw_deg": -2.786971230041272,
+      "center_xy": [
+        -0.0021355430693750246,
+        0.0969413917295256
+      ],
+      "seed": 202611303
+    },
+    {
+      "layout_id": "family_014",
+      "family_id": "upright-pitch-133.4937mm",
+      "split": "train",
+      "pitch_mm": 133.4937,
+      "yaw_deg": -1.4168014301576128,
+      "center_xy": [
+        0.001733207188854228,
+        0.10491954075361827
+      ],
+      "seed": 202611304
+    },
+    {
+      "layout_id": "family_015",
+      "family_id": "upright-pitch-133.7337mm",
+      "split": "train",
+      "pitch_mm": 133.7337,
+      "yaw_deg": 2.909713432136538,
+      "center_xy": [
+        -0.0038948780498029344,
+        0.10220680165772428
+      ],
+      "seed": 202611305
+    },
+    {
+      "layout_id": "family_016",
+      "family_id": "upright-pitch-133.9737mm",
+      "split": "train",
+      "pitch_mm": 133.9737,
+      "yaw_deg": 1.157803159796364,
+      "center_xy": [
+        -0.002221633851196421,
+        0.09830338751445283
+      ],
+      "seed": 202611306
+    },
+    {
+      "layout_id": "family_017",
+      "family_id": "upright-pitch-134.2137mm",
+      "split": "validation",
+      "pitch_mm": 134.2137,
+      "yaw_deg": 0.33542962100253515,
+      "center_xy": [
+        -0.0019589615410753446,
+        0.09619755162455683
+      ],
+      "seed": 202611307
+    },
+    {
+      "layout_id": "family_018",
+      "family_id": "upright-pitch-134.4537mm",
+      "split": "train",
+      "pitch_mm": 134.4537,
+      "yaw_deg": 1.1677640796883733,
+      "center_xy": [
+        -0.0011807970930955481,
+        0.09785621270417105
+      ],
+      "seed": 202611308
+    },
+    {
+      "layout_id": "family_019",
+      "family_id": "upright-pitch-134.6937mm",
+      "split": "train",
+      "pitch_mm": 134.6937,
+      "yaw_deg": -1.91835246195848,
+      "center_xy": [
+        0.0031804857113480337,
+        0.10391401631129182
+      ],
+      "seed": 202611309
+    },
+    {
+      "layout_id": "family_020",
+      "family_id": "upright-pitch-134.9337mm",
+      "split": "train",
+      "pitch_mm": 134.9337,
+      "yaw_deg": 1.6326036864844662,
+      "center_xy": [
+        -0.0033474020584042807,
+        0.10330804462370823
+      ],
+      "seed": 202611310
+    },
+    {
+      "layout_id": "family_021",
+      "family_id": "upright-pitch-135.1737mm",
+      "split": "train",
+      "pitch_mm": 135.1737,
+      "yaw_deg": -0.8482952917556741,
+      "center_xy": [
+        -0.002327876805290069,
+        0.10261559697503411
+      ],
+      "seed": 202611311
+    },
+    {
+      "layout_id": "family_022",
+      "family_id": "upright-pitch-135.4137mm",
+      "split": "validation",
+      "pitch_mm": 135.4137,
+      "yaw_deg": -2.073365601648586,
+      "center_xy": [
+        0.003345794556501808,
+        0.09595621629013362
+      ],
+      "seed": 202611312
+    },
+    {
+      "layout_id": "family_023",
+      "family_id": "upright-pitch-135.6537mm",
+      "split": "train",
+      "pitch_mm": 135.6537,
+      "yaw_deg": -2.6422232191157047,
+      "center_xy": [
+        -0.00026098371721742196,
+        0.10230339605687493
+      ],
+      "seed": 202611313
+    },
+    {
+      "layout_id": "family_024",
+      "family_id": "upright-pitch-135.8937mm",
+      "split": "train",
+      "pitch_mm": 135.8937,
+      "yaw_deg": -0.44202010986519236,
+      "center_xy": [
+        -0.0017001228064587657,
+        0.09679438486206116
+      ],
+      "seed": 202611314
+    },
+    {
+      "layout_id": "family_025",
+      "family_id": "upright-pitch-136.1337mm",
+      "split": "train",
+      "pitch_mm": 136.1337,
+      "yaw_deg": -0.5950230710692246,
+      "center_xy": [
+        0.002896199862571576,
+        0.09864604087969193
+      ],
+      "seed": 202611315
+    },
+    {
+      "layout_id": "family_026",
+      "family_id": "upright-pitch-136.3737mm",
+      "split": "train",
+      "pitch_mm": 136.3737,
+      "yaw_deg": 2.4687997463199878,
+      "center_xy": [
+        0.0014209599784108014,
+        0.10431791777114875
+      ],
+      "seed": 202611316
+    },
+    {
+      "layout_id": "family_027",
+      "family_id": "upright-pitch-136.6137mm",
+      "split": "validation",
+      "pitch_mm": 136.6137,
+      "yaw_deg": 0.689888590526873,
+      "center_xy": [
+        -0.004287382412863158,
+        0.09946797038364172
+      ],
+      "seed": 202611317
+    },
+    {
+      "layout_id": "family_028",
+      "family_id": "upright-pitch-136.8537mm",
+      "split": "train",
+      "pitch_mm": 136.8537,
+      "yaw_deg": -2.5234301897182494,
+      "center_xy": [
+        -0.004198475840842327,
+        0.09980257250763984
+      ],
+      "seed": 202611318
+    },
+    {
+      "layout_id": "family_029",
+      "family_id": "upright-pitch-137.0937mm",
+      "split": "train",
+      "pitch_mm": 137.0937,
+      "yaw_deg": 1.4054330513298288,
+      "center_xy": [
+        0.0005804005429045876,
+        0.09849785334020185
+      ],
+      "seed": 202611319
+    },
+    {
+      "layout_id": "family_030",
+      "family_id": "upright-pitch-137.3337mm",
+      "split": "train",
+      "pitch_mm": 137.3337,
+      "yaw_deg": -2.6627208764472137,
+      "center_xy": [
+        -0.0032654501825911423,
+        0.09856628679267647
+      ],
+      "seed": 202611320
+    },
+    {
+      "layout_id": "family_031",
+      "family_id": "upright-pitch-137.5737mm",
+      "split": "train",
+      "pitch_mm": 137.5737,
+      "yaw_deg": 2.5286229480019715,
+      "center_xy": [
+        0.0007607907470661224,
+        0.10118861514831053
+      ],
+      "seed": 202611321
+    },
+    {
+      "layout_id": "family_032",
+      "family_id": "upright-pitch-137.8137mm",
+      "split": "validation",
+      "pitch_mm": 137.8137,
+      "yaw_deg": -1.1081009067407763,
+      "center_xy": [
+        -0.002591913449716303,
+        0.10119208541068837
+      ],
+      "seed": 202611322
+    },
+    {
+      "layout_id": "family_033",
+      "family_id": "upright-pitch-138.0537mm",
+      "split": "train",
+      "pitch_mm": 138.0537,
+      "yaw_deg": 1.5274812125952408,
+      "center_xy": [
+        -0.0041905511149596935,
+        0.10350544334050671
+      ],
+      "seed": 202611323
+    },
+    {
+      "layout_id": "family_034",
+      "family_id": "upright-pitch-138.2937mm",
+      "split": "train",
+      "pitch_mm": 138.2937,
+      "yaw_deg": -2.739362893287822,
+      "center_xy": [
+        -0.0007118089500613546,
+        0.10182856989652418
+      ],
+      "seed": 202611324
+    },
+    {
+      "layout_id": "family_035",
+      "family_id": "upright-pitch-138.5337mm",
+      "split": "train",
+      "pitch_mm": 138.5337,
+      "yaw_deg": 0.8328674532137068,
+      "center_xy": [
+        -0.004050234808425628,
+        0.09757309993076708
+      ],
+      "seed": 202611325
+    },
+    {
+      "layout_id": "family_036",
+      "family_id": "upright-pitch-138.7737mm",
+      "split": "train",
+      "pitch_mm": 138.7737,
+      "yaw_deg": 2.6363363110955946,
+      "center_xy": [
+        -0.0045893001711283035,
+        0.10045523592709454
+      ],
+      "seed": 202611326
+    },
+    {
+      "layout_id": "family_037",
+      "family_id": "upright-pitch-139.0137mm",
+      "split": "validation",
+      "pitch_mm": 139.0137,
+      "yaw_deg": -1.1872818823625262,
+      "center_xy": [
+        0.0030021370691556684,
+        0.09683502896750401
+      ],
+      "seed": 202611327
+    },
+    {
+      "layout_id": "family_038",
+      "family_id": "upright-pitch-139.2537mm",
+      "split": "train",
+      "pitch_mm": 139.2537,
+      "yaw_deg": 2.346532239803034,
+      "center_xy": [
+        0.0016788721486755663,
+        0.09616130626639889
+      ],
+      "seed": 202611328
+    },
+    {
+      "layout_id": "family_039",
+      "family_id": "upright-pitch-139.4937mm",
+      "split": "train",
+      "pitch_mm": 139.4937,
+      "yaw_deg": 0.20299177065957785,
+      "center_xy": [
+        -0.004155310059889033,
+        0.1026767829691153
+      ],
+      "seed": 202611329
+    },
+    {
+      "layout_id": "family_040",
+      "family_id": "upright-pitch-139.7337mm",
+      "split": "train",
+      "pitch_mm": 139.7337,
+      "yaw_deg": -1.2077342116965146,
+      "center_xy": [
+        -0.0015379116738675836,
+        0.10407221945081181
+      ],
+      "seed": 202611330
+    },
+    {
+      "layout_id": "family_041",
+      "family_id": "upright-pitch-139.9737mm",
+      "split": "train",
+      "pitch_mm": 139.9737,
+      "yaw_deg": -2.0800043914246125,
+      "center_xy": [
+        0.003132704518833453,
+        0.09966829208904202
+      ],
+      "seed": 202611331
+    },
+    {
+      "layout_id": "family_042",
+      "family_id": "upright-pitch-140.2137mm",
+      "split": "validation",
+      "pitch_mm": 140.2137,
+      "yaw_deg": 2.5350790978299615,
+      "center_xy": [
+        0.004972524569245881,
+        0.09967229579320426
+      ],
+      "seed": 202611332
+    },
+    {
+      "layout_id": "family_043",
+      "family_id": "upright-pitch-140.4537mm",
+      "split": "train",
+      "pitch_mm": 140.4537,
+      "yaw_deg": -1.7087921270781852,
+      "center_xy": [
+        -0.0019731852892904424,
+        0.10391991945985943
+      ],
+      "seed": 202611333
+    },
+    {
+      "layout_id": "family_044",
+      "family_id": "upright-pitch-140.6937mm",
+      "split": "train",
+      "pitch_mm": 140.6937,
+      "yaw_deg": 2.4850302316926296,
+      "center_xy": [
+        0.0013854860178460467,
+        0.09639487379837343
+      ],
+      "seed": 202611334
+    },
+    {
+      "layout_id": "family_045",
+      "family_id": "upright-pitch-140.9337mm",
+      "split": "train",
+      "pitch_mm": 140.9337,
+      "yaw_deg": 0.3166617432767951,
+      "center_xy": [
+        0.0019349543615898804,
+        0.09762464690907845
+      ],
+      "seed": 202611335
+    },
+    {
+      "layout_id": "family_046",
+      "family_id": "upright-pitch-141.1737mm",
+      "split": "train",
+      "pitch_mm": 141.1737,
+      "yaw_deg": -0.34619456655763514,
+      "center_xy": [
+        0.0031201978047097163,
+        0.09662713350002114
+      ],
+      "seed": 202611336
+    },
+    {
+      "layout_id": "family_047",
+      "family_id": "upright-pitch-141.4137mm",
+      "split": "validation",
+      "pitch_mm": 141.4137,
+      "yaw_deg": 1.1152196042078488,
+      "center_xy": [
+        0.000818478232407052,
+        0.10378283750767442
+      ],
+      "seed": 202611337
+    },
+    {
+      "layout_id": "family_048",
+      "family_id": "upright-pitch-141.6537mm",
+      "split": "train",
+      "pitch_mm": 141.6537,
+      "yaw_deg": -2.8247377891047054,
+      "center_xy": [
+        0.001816099506986012,
+        0.10406840820243667
+      ],
+      "seed": 202611338
+    },
+    {
+      "layout_id": "family_049",
+      "family_id": "upright-pitch-141.8937mm",
+      "split": "train",
+      "pitch_mm": 141.8937,
+      "yaw_deg": -2.4603858181005993,
+      "center_xy": [
+        -0.002582158130755727,
+        0.10142483557184398
+      ],
+      "seed": 202611339
+    }
+  ],
+  "physics_change": "0.25 ms physics timestep to resolve resting mesh contact jitter; same assets, contacts and success thresholds.",
+  "criteria": {
+    "table_z_m": 0.82,
+    "neighbor_height_m": 0.090055,
+    "transport_clearance_m": 0.005,
+    "center_tolerance_m": 0.002,
+    "upright_tolerance_deg": 3.0,
+    "heading_tolerance_deg": 5.0,
+    "max_speed_m_s": 0.005,
+    "max_angular_speed_rad_s": 0.08726646259971647,
+    "stable_window_s": 1.0,
+    "neighbor_displacement_limit_m": 0.001,
+    "neighbor_rotation_limit_deg": 1.0
+  },
+  "provenance": {
+    "files": {
+      "Project\\execution_motor_demos\\collect.py": "4c11f0dafd921f2d01f6541ae3201d571dd71f6cd47e838cbd8773d77e09cec0",
+      "Project\\execution_motor_demos\\run_local.ps1": "e2da34fdb64e56afd786086c0c30d11aa7ddc61c581ac28f69ff79404ee53276",
+      "Project\\execution_round4\\upright_sim.py": "7d8eabc2e1a79db2b7429354fbd4f704f30920d007c2c3f6a73e4e764fd895f0",
+      "Project\\execution_2026-11-08\\upright_pilot_criteria.json": "e6839005a0a383c4b4bd49f08140efd8c58b8f3ecd22c345dca30469b4bce8ca",
+      "6758_Final_Project\\src\\policy_steering\\insertion_policy.py": "9b5b8d85bebc8ff979619f0198f0eea394403f023d3884916e33eeca02b25ecd",
+      "6758_Final_Project\\src\\policy_steering\\mahjong_assets.py": "82476a976c5c8ecb11cdf6c8060899283ec1600086dd2c66b47b5c5837c123f7",
+      "Project\\assets\\mahjong\\obj\\meshes\\mahjong\\mahjong.xml": "d072fa8b81d5b7d06ea01f48e41c89ec57679d325543eb40501c3b90e87d43cb",
+      "Project\\assets\\mahjong\\obj\\meshes\\mahjong\\assets\\majong_0.obj": "e2ebfc08ede00e5f71f42af239311045a0380b9e8d551d41d6d51efdd1cb8838",
+      "Project\\assets\\mahjong\\obj\\meshes\\mahjong\\assets\\majong_1.obj": "b0ee7e5625c82d3f8aa0b47ad0996e966ab1328ded766a1f00a0b086dbe68dee",
+      "Project\\assets\\mahjong\\obj\\meshes\\mahjong\\assets\\majong_2.obj": "01c92735d1edc0233e258dc8b8204bcc3ef09bb5cf31602d62cbf904902de32f",
+      "Project\\assets\\mahjong\\obj\\meshes\\mahjong\\assets\\material.mtl": "68a212e110359b51624876c792a70a72ce6a6d96af1bd75c9dfb959d20a89c9e",
+      "Project\\assets\\mahjong\\obj\\meshes\\mahjong\\assets\\output_image_0_0.png": "b3fa08939e5336a7d0f304b4db9847e392688ece7ac5fbf2ae8fb6e5ddbe419d",
+      "Project\\assets\\mahjong\\obj\\meshes\\mahjong\\assets\\output_image_0_1.png": "bcb0ebb19892f4fd53ec88038a4059e7b83d71c631cad463957ca44f2f72b5d5",
+      "Project\\assets\\mahjong\\obj\\meshes\\mahjong\\assets\\output_image_0_2.png": "2804d2f9ca6c5a15c8c93aad1526646cbcf21ab47930e5e90bd56e7605ce5115"
+    },
+    "previous_environment_sha256": "1c1277d24bf6b1ffb113cf8979e2a101adabd51be35e6f83c17fe9d1a79119d0",
+    "versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "mujoco": "3.3.7",
+      "robosuite": "1.5.2",
+      "h5py": "3.12.1"
+    }
+  },
+  "known_excluded_pitches_mm": [
+    126.37,
+    127.17,
+    127.97,
+    128.77,
+    129.13,
+    129.57,
+    129.72,
+    130.31,
+    130.37,
+    130.9,
+    131.17,
+    131.49,
+    131.97,
+    132.08,
+    132.67,
+    132.77,
+    133.26,
+    133.57,
+    133.85,
+    134.37,
+    134.44,
+    135.03,
+    135.17,
+    135.62,
+    135.97,
+    136.21,
+    136.77,
+    136.8,
+    137.39,
+    137.57,
+    137.98,
+    138.37,
+    138.57,
+    139.0,
+    139.16,
+    139.17,
+    139.75,
+    139.97,
+    140.34,
+    140.77,
+    140.93,
+    141.0,
+    141.52,
+    141.57,
+    142.0,
+    142.11,
+    142.37,
+    142.7,
+    143.0,
+    143.17,
+    143.97,
+    144.6,
+    144.77,
+    145.0,
+    147.0,
+    152.6
+  ],
+  "upstream_split_compatibility": "Separate local dataset. Cross-check against upstream Round 4-6 split manifests before merging or evaluating.",
+  "selection": "Every registered attempt retained; only eligible, protected final stable placements enter demonstration exports.",
+  "action_convention": "7D absolute world OSC: xyz metres, axis-angle radians, gripper [-1 open,+1 close]. Native 10D uses first two rotation matrix rows.",
+  "windows": "Eight consecutive center/lower commands with closed gripper from accepted episodes; family split inherited."
+}

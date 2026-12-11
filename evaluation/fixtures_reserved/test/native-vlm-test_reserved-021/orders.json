@@ -1,0 +1,251 @@
+[
+  {
+    "case_id": "native-vlm-test_reserved-021-a",
+    "family_id": "native-vlm-test_reserved-021",
+    "seed": 32130021,
+    "split": "test",
+    "slot": "a",
+    "layout": {
+      "layout_id": "native-vlm-test_reserved-021",
+      "incoming_xy": [
+        -0.12164074172226269,
+        -0.03258602755814125
+      ],
+      "tile_yaw_rad": 0.09020457408139829,
+      "slots": {
+        "a": {
+          "center_xy": [
+            0.015605767858607079,
+            0.15482655680042925
+          ],
+          "row_yaw_rad": 0.03192906591535509,
+          "row_axis_xy": [
+            0.03192364109635438,
+            -0.9994903106779731
+          ],
+          "neighbor_center_distance_m": 0.10118548034641763,
+          "nominal_clear_gap_m": 0.07118548034641763,
+          "clearance_band": "wide",
+          "neighbors": [
+            "a_left",
+            "a_right"
+          ]
+        },
+        "b": {
+          "center_xy": [
+            0.01651850687835993,
+            -0.13461431502382085
+          ],
+          "row_yaw_rad": 0.007959601570445583,
+          "row_axis_xy": [
+            0.007959517523611093,
+            -0.9999683225386649
+          ],
+          "neighbor_center_distance_m": 0.0739971464632261,
+          "nominal_clear_gap_m": 0.0439971464632261,
+          "clearance_band": "tidy",
+          "neighbors": [
+            "b_left",
+            "b_right"
+          ]
+        }
+      },
+      "slot_center_separation_y_m": 0.2894408718242501,
+      "naming": "a is fixed-display left cluster; *_left precedes *_right in display x",
+      "visual_marker": false,
+      "scene_profile": "near_fit_obstacle",
+      "obstacle": {
+        "name": "aisle_box",
+        "approach_to": "a",
+        "xy": [
+          -0.008822235159736931,
+          0.1214696780691035
+        ],
+        "height_m": 0.084,
+        "width_m": 0.018,
+        "depth_m": 0.018
+      },
+      "background_tiles": {
+        "a_background1": [
+          0.17408060565283984,
+          -0.21075187160055814
+        ],
+        "a_background2": [
+          0.1781970304527788,
+          -0.06470183086358894
+        ]
+      }
+    },
+    "faces": {
+      "incoming": "dot3",
+      "a_left": "dot2",
+      "a_right": "dot5",
+      "b_left": "bamboo1",
+      "b_right": "bamboo4",
+      "a_background1": "bamboo6",
+      "a_background2": "dot6"
+    },
+    "language": "Pick up the isolated loose 3-dot tile and insert it upright between the 2-dot and 5-dot tiles. Leave the target neighbors where they are as far as insertion permits. Withdraw the open gripper and keep the inserted tile seated. Keep the other pair and background tiles upright and in place. If the amber blocker is in the way, park it temporarily and return it to its starting place before finishing.",
+    "end_condition": "insert_withdraw",
+    "domain": "mixed",
+    "box_permission": "return",
+    "background_count": 2,
+    "row_stagger": false,
+    "protected": [
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right",
+      "a_background1",
+      "a_background2"
+    ],
+    "stage_sequence": [
+      "pick",
+      "transport",
+      "insert",
+      "withdraw"
+    ],
+    "conditional_stages": [
+      "park",
+      "return"
+    ],
+    "preflight": {
+      "gap_m": 0.07118692374572516,
+      "calibrated_held_width_m": 0.03111392448170895,
+      "pickup_separating_axis_margin_m": 0.11614405828216852,
+      "centered_side_gap_m": 0.02003649963200811,
+      "depth_stagger_m": 0,
+      "flanked_pick": false,
+      "opening_required": false,
+      "upright": true,
+      "background_bodies": 2,
+      "sensor_time_s": 0.5000000000000003
+    },
+    "reset": "evaluation/fixtures_reserved/test/native-vlm-test_reserved-021/reset.npz"
+  },
+  {
+    "case_id": "native-vlm-test_reserved-021-b",
+    "family_id": "native-vlm-test_reserved-021",
+    "seed": 32130021,
+    "split": "test",
+    "slot": "b",
+    "layout": {
+      "layout_id": "native-vlm-test_reserved-021",
+      "incoming_xy": [
+        -0.12164074172226269,
+        -0.03258602755814125
+      ],
+      "tile_yaw_rad": 0.09020457408139829,
+      "slots": {
+        "a": {
+          "center_xy": [
+            0.015605767858607079,
+            0.15482655680042925
+          ],
+          "row_yaw_rad": 0.03192906591535509,
+          "row_axis_xy": [
+            0.03192364109635438,
+            -0.9994903106779731
+          ],
+          "neighbor_center_distance_m": 0.10118548034641763,
+          "nominal_clear_gap_m": 0.07118548034641763,
+          "clearance_band": "wide",
+          "neighbors": [
+            "a_left",
+            "a_right"
+          ]
+        },
+        "b": {
+          "center_xy": [
+            0.01651850687835993,
+            -0.13461431502382085
+          ],
+          "row_yaw_rad": 0.007959601570445583,
+          "row_axis_xy": [
+            0.007959517523611093,
+            -0.9999683225386649
+          ],
+          "neighbor_center_distance_m": 0.0739971464632261,
+          "nominal_clear_gap_m": 0.0439971464632261,
+          "clearance_band": "tidy",
+          "neighbors": [
+            "b_left",
+            "b_right"
+          ]
+        }
+      },
+      "slot_center_separation_y_m": 0.2894408718242501,
+      "naming": "a is fixed-display left cluster; *_left precedes *_right in display x",
+      "visual_marker": false,
+      "scene_profile": "near_fit_obstacle",
+      "obstacle": {
+        "name": "aisle_box",
+        "approach_to": "a",
+        "xy": [
+          -0.008822235159736931,
+          0.1214696780691035
+        ],
+        "height_m": 0.084,
+        "width_m": 0.018,
+        "depth_m": 0.018
+      },
+      "background_tiles": {
+        "a_background1": [
+          0.17408060565283984,
+          -0.21075187160055814
+        ],
+        "a_background2": [
+          0.1781970304527788,
+          -0.06470183086358894
+        ]
+      }
+    },
+    "faces": {
+      "incoming": "dot3",
+      "a_left": "dot2",
+      "a_right": "dot5",
+      "b_left": "bamboo1",
+      "b_right": "bamboo4",
+      "a_background1": "bamboo6",
+      "a_background2": "dot6"
+    },
+    "language": "Pick up the isolated loose 3-dot tile and insert it upright between the 1-bamboo and 4-bamboo tiles. Leave that row tidy. If it needs correction, push an outer tile inward from its outside face. Withdraw the open gripper and keep the inserted tile seated. Keep the other pair and background tiles upright and in place. If the amber blocker is in the way, park it temporarily and return it to its starting place before finishing.",
+    "end_condition": "tidy_withdraw",
+    "domain": "mixed",
+    "box_permission": "return",
+    "background_count": 2,
+    "row_stagger": false,
+    "protected": [
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right",
+      "a_background1",
+      "a_background2"
+    ],
+    "stage_sequence": [
+      "pick",
+      "transport",
+      "insert",
+      "withdraw"
+    ],
+    "conditional_stages": [
+      "park",
+      "return",
+      "close"
+    ],
+    "preflight": {
+      "gap_m": 0.04399721623718908,
+      "calibrated_held_width_m": 0.03154163931091784,
+      "pickup_separating_axis_margin_m": 0.11614405828216852,
+      "centered_side_gap_m": 0.006227788463135625,
+      "depth_stagger_m": 0,
+      "flanked_pick": false,
+      "opening_required": false,
+      "upright": true,
+      "background_bodies": 2,
+      "sensor_time_s": 0.5000000000000003
+    },
+    "reset": "evaluation/fixtures_reserved/test/native-vlm-test_reserved-021/reset.npz"
+  }
+]

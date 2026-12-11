@@ -1,0 +1,198 @@
+[
+  {
+    "case_id": "org1-test-003-a",
+    "family_id": "org1-test-003",
+    "seed": 865970200,
+    "split": "test",
+    "slot": "a",
+    "layout": {
+      "layout_id": "org1-test-003",
+      "incoming_xy": [
+        -0.1320299021800194,
+        0.026187634949476027
+      ],
+      "tile_yaw_rad": 0.09476914921161064,
+      "slots": {
+        "a": {
+          "center_xy": [
+            -0.01020122098429117,
+            0.12504248500056694
+          ],
+          "row_yaw_rad": -0.060549577712703334,
+          "row_axis_xy": [
+            -0.060512586165751885,
+            -0.9981674343092608
+          ],
+          "neighbor_center_distance_m": 0.07389740595023796,
+          "nominal_clear_gap_m": 0.04389740595023796,
+          "clearance_band": "tidy",
+          "neighbors": [
+            "a_left",
+            "a_right"
+          ]
+        },
+        "b": {
+          "center_xy": [
+            -0.009937160931509377,
+            -0.14363651563848842
+          ],
+          "row_yaw_rad": -0.004599657398106479,
+          "row_axis_xy": [
+            -0.0045996411790814274,
+            -0.9999894215945605
+          ],
+          "neighbor_center_distance_m": 0.09174862733609494,
+          "nominal_clear_gap_m": 0.061748627336094944,
+          "clearance_band": "wide",
+          "neighbors": [
+            "b_left",
+            "b_right"
+          ]
+        }
+      },
+      "slot_center_separation_y_m": 0.26867900063905537,
+      "naming": "a is fixed-display left cluster; *_left precedes *_right in display x",
+      "visual_marker": false,
+      "scene_profile": "ordinary",
+      "background_tiles": {}
+    },
+    "faces": {
+      "incoming": "bamboo3",
+      "a_left": "bamboo2",
+      "a_right": "bamboo4",
+      "b_left": "bamboo1",
+      "b_right": "bamboo5"
+    },
+    "language": "Pick up the isolated loose 3-bamboo tile and insert it upright between the 2-bamboo and 4-bamboo tiles. Leave that row tidy. If it needs correction, push an outer tile inward from its outside face. Withdraw the open gripper and keep the inserted tile seated. Keep the other pair and background tiles upright and in place.",
+    "end_condition": "tidy_withdraw",
+    "domain": "bamboo",
+    "box_permission": "none",
+    "background_count": 0,
+    "row_stagger": false,
+    "protected": [
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right"
+    ],
+    "stage_sequence": [
+      "pick",
+      "transport",
+      "insert",
+      "withdraw"
+    ],
+    "conditional_stages": [
+      "close"
+    ],
+    "preflight": {
+      "gap_m": 0.043897688077917565,
+      "calibrated_held_width_m": 0.03273276821130497,
+      "pickup_separating_axis_margin_m": 0.10272088784877242,
+      "centered_side_gap_m": 0.005582459933306298,
+      "depth_stagger_m": 0,
+      "flanked_pick": false,
+      "opening_required": false,
+      "upright": true,
+      "background_bodies": 0,
+      "sensor_time_s": 0.5000000000000003
+    },
+    "reset": "evaluation/fixtures/test/org1-test-003/reset.npz"
+  },
+  {
+    "case_id": "org1-test-003-b",
+    "family_id": "org1-test-003",
+    "seed": 865970200,
+    "split": "test",
+    "slot": "b",
+    "layout": {
+      "layout_id": "org1-test-003",
+      "incoming_xy": [
+        -0.1320299021800194,
+        0.026187634949476027
+      ],
+      "tile_yaw_rad": 0.09476914921161064,
+      "slots": {
+        "a": {
+          "center_xy": [
+            -0.01020122098429117,
+            0.12504248500056694
+          ],
+          "row_yaw_rad": -0.060549577712703334,
+          "row_axis_xy": [
+            -0.060512586165751885,
+            -0.9981674343092608
+          ],
+          "neighbor_center_distance_m": 0.07389740595023796,
+          "nominal_clear_gap_m": 0.04389740595023796,
+          "clearance_band": "tidy",
+          "neighbors": [
+            "a_left",
+            "a_right"
+          ]
+        },
+        "b": {
+          "center_xy": [
+            -0.009937160931509377,
+            -0.14363651563848842
+          ],
+          "row_yaw_rad": -0.004599657398106479,
+          "row_axis_xy": [
+            -0.0045996411790814274,
+            -0.9999894215945605
+          ],
+          "neighbor_center_distance_m": 0.09174862733609494,
+          "nominal_clear_gap_m": 0.061748627336094944,
+          "clearance_band": "wide",
+          "neighbors": [
+            "b_left",
+            "b_right"
+          ]
+        }
+      },
+      "slot_center_separation_y_m": 0.26867900063905537,
+      "naming": "a is fixed-display left cluster; *_left precedes *_right in display x",
+      "visual_marker": false,
+      "scene_profile": "ordinary",
+      "background_tiles": {}
+    },
+    "faces": {
+      "incoming": "bamboo3",
+      "a_left": "bamboo2",
+      "a_right": "bamboo4",
+      "b_left": "bamboo1",
+      "b_right": "bamboo5"
+    },
+    "language": "Pick up the isolated loose 3-bamboo tile and insert it upright between the 1-bamboo and 5-bamboo tiles. Leave the target neighbors where they are as far as insertion permits. Withdraw the open gripper and keep the inserted tile seated. Keep the other pair and background tiles upright and in place.",
+    "end_condition": "insert_withdraw",
+    "domain": "bamboo",
+    "box_permission": "none",
+    "background_count": 0,
+    "row_stagger": false,
+    "protected": [
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right"
+    ],
+    "stage_sequence": [
+      "pick",
+      "transport",
+      "insert",
+      "withdraw"
+    ],
+    "conditional_stages": [],
+    "preflight": {
+      "gap_m": 0.061750068795069224,
+      "calibrated_held_width_m": 0.03183611657275666,
+      "pickup_separating_axis_margin_m": 0.10272088784877242,
+      "centered_side_gap_m": 0.014956976111156286,
+      "depth_stagger_m": 0,
+      "flanked_pick": false,
+      "opening_required": false,
+      "upright": true,
+      "background_bodies": 0,
+      "sensor_time_s": 0.5000000000000003
+    },
+    "reset": "evaluation/fixtures/test/org1-test-003/reset.npz"
+  }
+]

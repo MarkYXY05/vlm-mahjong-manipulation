@@ -1,0 +1,217 @@
+{
+  "family_id": "two-slot-train-014",
+  "episode_id": "b_zero/two-slot-train-014-a",
+  "split": "train",
+  "source_kind": "residual_intervention",
+  "method": "b_zero",
+  "seed": 32110014,
+  "case_id": "two-slot-train-014-a",
+  "start_type": "reset_with_shared_visual_preposition",
+  "point_source": "/work/Project/outputs/libero_mahjong_v1/two_slot_v2/episodes/two-slot-train-014-a/localization.json",
+  "point_source_receipt": {
+    "bytes": 1747,
+    "crc32": "ca53b354"
+  },
+  "residual_cap_m": null,
+  "root_id": "two-slot-train-014-a-first_low_precontact_query",
+  "branch_id": "b_zero",
+  "exact_source_rgb": true,
+  "target_top_world_m": [
+    -0.1263229613393242,
+    0.02504287004198612,
+    0.9400000000000001
+  ],
+  "target_reprojection_max_abs": 0.0,
+  "exact_shared_handoff": true,
+  "controller": {
+    "use_delta": true,
+    "input_min_xy": [
+      -1.0,
+      -1.0
+    ],
+    "input_max_xy": [
+      1.0,
+      1.0
+    ],
+    "output_min_xy_m": [
+      -0.05,
+      -0.05
+    ],
+    "output_max_xy_m": [
+      0.05,
+      0.05
+    ]
+  },
+  "handoff_time_s": 5.149999999999655,
+  "handoff_action_count": 103,
+  "actor": {
+    "model": "pi05_libero",
+    "checkpoint": "gs://openpi-assets/checkpoints/pi05_libero",
+    "openpi_revision": "215abfb217dbac7d5f1273282331b9b1866c0479",
+    "device": "Tesla V100-SXM2-16GB",
+    "backend": "gpu",
+    "jax_version": "0.5.3",
+    "horizon": 10,
+    "noise_dim": 32,
+    "output_dim": 7,
+    "noise_generator": "numpy.PCG64/standard_normal/float32",
+    "critic_enabled": false
+  },
+  "exact_branch_root": true,
+  "termination": "acquisition_budget",
+  "policy_steps": 100,
+  "prepared": true,
+  "intervention_xy_m": null,
+  "intervention_executed_steps": 5,
+  "direct_upright_lift": false,
+  "direct_lift": false,
+  "upright_before_grasp": false,
+  "fell_before_grasp": false,
+  "fell_then_lifted": false,
+  "incoming_ever_fallen": false,
+  "protected_fallen": [],
+  "direct_protected_lift": false,
+  "grasped": false,
+  "lifted": false,
+  "current_held": false,
+  "current_held_details": {
+    "clearance_m": -0.0002155108404354733,
+    "contiguous_grasp_s": 0.0,
+    "both_pads": false,
+    "protected_fallen": []
+  },
+  "first_event_seconds": {},
+  "first_robot_contact": {
+    "time_s": 5.707999999999593,
+    "time_from_handoff_s": 0.5579999999999385,
+    "pad_minus_actual_tile_top_xyz_m": [
+      -0.020722357674441277,
+      -0.0013007286744642597,
+      -0.02717434647300898
+    ],
+    "signed_world_x_m": -0.020722357674441277,
+    "absolute_world_x_m": 0.020722357674441277,
+    "signed_away_from_robot_base_m": -0.020760486968821275,
+    "pad_minus_vlm_top_xyz_m": [
+      -0.02176660198067787,
+      -0.0014518270199948315,
+      -0.027389857313443122
+    ]
+  },
+  "first_pad_contact": {
+    "time_s": 7.683999999999376,
+    "time_from_handoff_s": 2.533999999999721,
+    "pad_minus_actual_tile_top_xyz_m": [
+      -0.017656272667956274,
+      -0.012030604794447024,
+      -0.027131545371873345
+    ],
+    "signed_world_x_m": -0.017656272667956274,
+    "absolute_world_x_m": 0.017656272667956274,
+    "signed_away_from_robot_base_m": -0.018198642193846266,
+    "pad_minus_vlm_top_xyz_m": [
+      -0.018696339375298493,
+      -0.012167946290528914,
+      -0.027347353407079056
+    ]
+  },
+  "no_robot_contact": false,
+  "empty_grasp": true,
+  "physical": {
+    "selected": false,
+    "grasped": false,
+    "lifted": false,
+    "transported": false,
+    "released": false,
+    "placed_stable": false,
+    "stable_insert": false,
+    "protected_fallen": [],
+    "incoming_fallen": false,
+    "pickup_chain": false,
+    "success": false,
+    "first_event_seconds": {},
+    "first_failure_stage": "grasped",
+    "simulation_seconds": 10.150000000000059,
+    "per_tile": {
+      "incoming": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 1.9090959104164224e-06
+      },
+      "a_left": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 0.0
+      },
+      "a_right": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 0.0
+      },
+      "b_left": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 8.537736462515939e-07
+      },
+      "b_right": {
+        "base_on_table": true,
+        "side_support": false,
+        "ever_fallen": false,
+        "tilt_deg": 8.537736462515939e-07
+      }
+    },
+    "geometry": {
+      "selected_slot": "a",
+      "slots": {
+        "a": {
+          "clear_gap_m": 0.0741413475281583,
+          "incoming_row_extent_m": 0.030939180109029702,
+          "incoming_clearances_m": [
+            0.130750238107123,
+            -0.0875480706879944
+          ]
+        },
+        "b": {
+          "clear_gap_m": 0.052131269917378625,
+          "incoming_row_extent_m": 0.03046378032722196,
+          "incoming_clearances_m": [
+            -0.1547087462953878,
+            0.1763762358855445
+          ]
+        }
+      },
+      "clear_gap_m": 0.0741413475281583,
+      "incoming_row_extent_m": 0.030939180109029702,
+      "incoming_clearances_m": [
+        0.130750238107123,
+        -0.0875480706879944
+      ]
+    },
+    "chosen_slot": "a",
+    "object_names": [
+      "incoming",
+      "a_left",
+      "a_right",
+      "b_left",
+      "b_right"
+    ],
+    "active_mask": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "protected_fallen_by_object": {
+      "a_left": false,
+      "a_right": false,
+      "b_left": false,
+      "b_right": false
+    }
+  },
+  "primary_rule": "Original sustained physical side-support fall; no new instantaneous tilt cutoff"
+}

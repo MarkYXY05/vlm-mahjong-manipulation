@@ -1,0 +1,24 @@
+{
+  "version": "native_mahjong_support_pilot_v2_recoverable_incoming",
+  "stable_window_s": 1.0,
+  "stable_position_extent_m": 0.002,
+  "stable_rotation_from_start_deg": 3.0,
+  "side_support_duration_s": 0.12,
+  "grasp_duration_s": 0.1,
+  "lift_clearance_m": 0.01,
+  "transport_distance_m": 0.03,
+  "target_half_size_xy_m": [
+    0.03,
+    0.04
+  ],
+  "tile_height_m": 0.04,
+  "tile_half_size_xyz_m": [
+    0.01,
+    0.015,
+    0.02
+  ],
+  "tile_mass_kg": 0.035,
+  "incoming_ever_fall_policy": "diagnostic; successful self-recovery is permitted",
+  "protected_ever_fall_policy": "latched task violation, including subsequent recovery",
+  "classification_status": "development physical validation; not frozen blind criteria"
+}

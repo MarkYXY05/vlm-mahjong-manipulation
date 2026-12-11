@@ -1,0 +1,321 @@
+{
+  "registered_utc": "2026-11-28T21:27:23.265657+00:00",
+  "authorisation": "User accepted the previously approved XY pickup front end and explicitly opened Stage 2.",
+  "independent_unit": "development layout; first scored reset per layout; technical errors preserved separately",
+  "entry_source": "../shared_pick_v1/protocol.json",
+  "entries": [
+    {
+      "gate": 3,
+      "layout_id": "pair01",
+      "seed": 26112701,
+      "layout": {
+        "layout_id": "pair01",
+        "incoming_xy": [
+          -0.1,
+          -0.18
+        ],
+        "target_xy": [
+          0.0,
+          0.12
+        ],
+        "row_yaw_rad": 0.0,
+        "tile_yaw_rad": 0.0,
+        "neighbor_center_distance_m": 0.11
+      },
+      "split": "development",
+      "target": "the existing gap between left and right, at the blue tabletop region",
+      "may_move": [
+        "incoming"
+      ],
+      "protected": [
+        "left",
+        "right"
+      ],
+      "requires_closure": false
+    },
+    {
+      "gate": 3,
+      "layout_id": "pair02",
+      "seed": 26112702,
+      "layout": {
+        "layout_id": "pair02",
+        "incoming_xy": [
+          -0.114,
+          -0.168
+        ],
+        "target_xy": [
+          0.008,
+          0.108
+        ],
+        "row_yaw_rad": 0.05235987755982989,
+        "tile_yaw_rad": -0.08726646259971647,
+        "neighbor_center_distance_m": 0.11
+      },
+      "split": "development",
+      "target": "the existing gap between left and right, at the blue tabletop region",
+      "may_move": [
+        "incoming"
+      ],
+      "protected": [
+        "left",
+        "right"
+      ],
+      "requires_closure": false
+    },
+    {
+      "gate": 3,
+      "layout_id": "pair03",
+      "seed": 26112703,
+      "layout": {
+        "layout_id": "pair03",
+        "incoming_xy": [
+          -0.084,
+          -0.19
+        ],
+        "target_xy": [
+          -0.014,
+          0.126
+        ],
+        "row_yaw_rad": -0.06981317007977318,
+        "tile_yaw_rad": 0.10471975511965978,
+        "neighbor_center_distance_m": 0.11
+      },
+      "split": "development",
+      "target": "the existing gap between left and right, at the blue tabletop region",
+      "may_move": [
+        "incoming"
+      ],
+      "protected": [
+        "left",
+        "right"
+      ],
+      "requires_closure": false
+    },
+    {
+      "gate": 3,
+      "layout_id": "pair04",
+      "seed": 26112704,
+      "layout": {
+        "layout_id": "pair04",
+        "incoming_xy": [
+          -0.11,
+          -0.192
+        ],
+        "target_xy": [
+          0.012,
+          0.13
+        ],
+        "row_yaw_rad": -0.05235987755982989,
+        "tile_yaw_rad": 0.06981317007977318,
+        "neighbor_center_distance_m": 0.11
+      },
+      "split": "development",
+      "target": "the existing gap between left and right, at the blue tabletop region",
+      "may_move": [
+        "incoming"
+      ],
+      "protected": [
+        "left",
+        "right"
+      ],
+      "requires_closure": false
+    },
+    {
+      "gate": 3,
+      "layout_id": "pair05",
+      "seed": 26112705,
+      "layout": {
+        "layout_id": "pair05",
+        "incoming_xy": [
+          -0.088,
+          -0.166
+        ],
+        "target_xy": [
+          -0.008,
+          0.106
+        ],
+        "row_yaw_rad": 0.06981317007977318,
+        "tile_yaw_rad": -0.06981317007977318,
+        "neighbor_center_distance_m": 0.11
+      },
+      "split": "development",
+      "target": "the existing gap between left and right, at the blue tabletop region",
+      "may_move": [
+        "incoming"
+      ],
+      "protected": [
+        "left",
+        "right"
+      ],
+      "requires_closure": false
+    },
+    {
+      "gate": 3,
+      "layout_id": "pair06",
+      "seed": 26112706,
+      "layout": {
+        "layout_id": "pair06",
+        "incoming_xy": [
+          -0.116,
+          -0.176
+        ],
+        "target_xy": [
+          0.014,
+          0.116
+        ],
+        "row_yaw_rad": 0.03490658503988659,
+        "tile_yaw_rad": 0.08726646259971647,
+        "neighbor_center_distance_m": 0.11
+      },
+      "split": "development",
+      "target": "the existing gap between left and right, at the blue tabletop region",
+      "may_move": [
+        "incoming"
+      ],
+      "protected": [
+        "left",
+        "right"
+      ],
+      "requires_closure": false
+    },
+    {
+      "gate": 3,
+      "layout_id": "pair07",
+      "seed": 26112707,
+      "layout": {
+        "layout_id": "pair07",
+        "incoming_xy": [
+          -0.094,
+          -0.196
+        ],
+        "target_xy": [
+          -0.012,
+          0.132
+        ],
+        "row_yaw_rad": -0.08726646259971647,
+        "tile_yaw_rad": -0.10471975511965978,
+        "neighbor_center_distance_m": 0.11
+      },
+      "split": "development",
+      "target": "the existing gap between left and right, at the blue tabletop region",
+      "may_move": [
+        "incoming"
+      ],
+      "protected": [
+        "left",
+        "right"
+      ],
+      "requires_closure": false
+    },
+    {
+      "gate": 3,
+      "layout_id": "pair08",
+      "seed": 26112708,
+      "layout": {
+        "layout_id": "pair08",
+        "incoming_xy": [
+          -0.104,
+          -0.164
+        ],
+        "target_xy": [
+          0.004,
+          0.134
+        ],
+        "row_yaw_rad": 0.08726646259971647,
+        "tile_yaw_rad": 0.05235987755982989,
+        "neighbor_center_distance_m": 0.11
+      },
+      "split": "development",
+      "target": "the existing gap between left and right, at the blue tabletop region",
+      "may_move": [
+        "incoming"
+      ],
+      "protected": [
+        "left",
+        "right"
+      ],
+      "requires_closure": false
+    }
+  ],
+  "mode": "paired held-root VLM tabletop gap point, raise and translate, then direct unmodified pi05",
+  "pickup_provider": "current multimodal session on anonymous current RGB, no external API",
+  "K": 1,
+  "prefix": 5,
+  "settle_steps": 10,
+  "tile_height_m": 0.04,
+  "acquisition_budget": 100,
+  "insertion_budget": 280,
+  "approach": {
+    "clearance_m": 0.05,
+    "position_tolerance_m": 0.004,
+    "min_open_pad_separation_m": 0.07,
+    "max_command_translation_m": 0.012,
+    "dwell_steps": 3,
+    "max_steps": 140,
+    "workspace_half_extent_m": 0.32
+  },
+  "grasp_corridor": {
+    "radius_m": 0.002,
+    "max_horizontal_command_m": 0.012,
+    "max_active_control_steps": 80,
+    "near_top_m": 0.012,
+    "exit_height_above_top_m": 0.035
+  },
+  "assisted_trigger": "fewer than 3 successful insertions in eight eligible direct roots; same pre-intervention root for paired comparison; partial if fewer qualify",
+  "root_check": "first policy boundary after end of the shared XY intervention, with current sustained two pads >=100ms and bottom height >=10mm, prior upright lift and no protected fall",
+  "success": "identical to direct. Each pair shares the entire reset and acquisition prefix. A duplicated prefix is not an independent reset.",
+  "closure": "not required for these pre-existing gap trials",
+  "vlm_outputs": {
+    "location": "anonymous RGB incoming top",
+    "subgoal": "not requested; registered by task",
+    "protection": "not requested; both neighbors are registered"
+  },
+  "stage3b_approved": false,
+  "stage5_approved": false,
+  "direct_batch": "stage2_gap_direct_v1",
+  "activation": "only if fewer than 3 successes among eight direct, qualified roots; report true denominator where applicable",
+  "held_hover": {
+    "min_pad_height_above_table_m": 0.105,
+    "tolerance_m": 0.004,
+    "step_m": 0.012,
+    "dwell_steps": 3,
+    "max_steps": 145
+  },
+  "gripper": "maintain closure while translating; no scripted re-grasp or lowering",
+  "noise": "matching direct episode starting at its recorded held-root decision index",
+  "compare_to": "stage2_vm_overhead_v1",
+  "primary": "First full closed-loop run on each of the eight existing development layouts, with the matched acquisition and hover prefix; success and falls as registered in the baseline.",
+  "pickup": "Reuse actual VLM-pointed XY-guided pickup, byte-checked on replay. Any new attempted grasp after opening asks for a fresh observed pick point.",
+  "guide": "Keep the same XY projection during placement. After at least one opening command, two consecutive pre-action 20 Hz proprioceptive pad-separation readings at least 6 mm above the held handoff width end placement guidance. The five other native components always pass through.",
+  "placement_radius_m": 0.002,
+  "max_horizontal_command_m": 0.012,
+  "gripper_threshold": 0.5,
+  "return_hover_xy_m": 0.004,
+  "return_hover_clearance_m": 0.10099999999999999,
+  "retries": "Only after observed widening may a closing command request a new localization. A request is an attempt, not a successful physical reacquisition. Abstention is explicit. Check actual release and subsequent sustained bilateral contact and lift in the simulator log.",
+  "execution": "New inference, CPU physics integration, verification and data collection on the same GCP VM. Live and archived-action playback recorded separately.",
+  "candidate_count": 1,
+  "policy_steps": 280,
+  "scripted_steps_after_insert_handoff": 0,
+  "source_point_provider": "current multimodal session; historical point only for pixel-identical restored image",
+  "primary_metrics": [
+    "original stable correct insert with preserved neighbors",
+    "protected fall",
+    "signed rearward error at release and at end",
+    "side-to-side fit",
+    "upright stable independent support",
+    "direct upright acquisition",
+    "fall before lift",
+    "new grasp attempts and visual abstentions"
+  ],
+  "scope": "Development control comparison; no Stage 3b collection, model fitting, LoRA or blind evaluation.",
+  "condition": "gap_xy_measured",
+  "approval": "Measured gripper opening in a new development comparison on the original same eight layouts.",
+  "command_trigger_reference": "stage2_xy_guide_vm_v1",
+  "measured_opening": {
+    "increase_m": 0.006,
+    "consecutive_samples": 2
+  },
+  "provenance": "Predeclared fixed 6 mm total opening increase (about 3 mm/finger) with two consecutive sensor readings. Set above preliminary held-jaw oscillations; no layout adjustments, no tile/contact truth in the controller.",
+  "authority": "No forced opening, holding, descent, settling or lift. Identical policy checkpoint, observation, prompt, first proposal, 280-step budget and physical score."
+}

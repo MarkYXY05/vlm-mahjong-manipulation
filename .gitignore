@@ -1,0 +1,11 @@
+.work/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+evaluation/locked/runs/
+evaluation/locked/dual.sock
+training_data/*/archives/
+training_data/motor/pickup/*.zip
+training_data/motor/carry/*.zip
+evaluation/historical/archives/

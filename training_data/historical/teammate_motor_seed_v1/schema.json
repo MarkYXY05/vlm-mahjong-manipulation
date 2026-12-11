@@ -1,0 +1,94 @@
+{
+  "version": "mahjong-v2-motor-hdf5-v1",
+  "files": [
+    "train.hdf5",
+    "validation.hdf5"
+  ],
+  "layout": "/data/demo_<i> with i contiguous separately per file",
+  "observations": {
+    "agentview_image": {
+      "shape": [
+        405,
+        84,
+        84,
+        3
+      ],
+      "dtype": "uint8"
+    },
+    "robot0_eye_in_hand_image": {
+      "shape": [
+        405,
+        84,
+        84,
+        3
+      ],
+      "dtype": "uint8"
+    },
+    "robot0_eef_pos": {
+      "shape": [
+        405,
+        3
+      ],
+      "dtype": "float64"
+    },
+    "robot0_eef_quat": {
+      "shape": [
+        405,
+        4
+      ],
+      "dtype": "float64"
+    },
+    "robot0_gripper_qpos": {
+      "shape": [
+        405,
+        2
+      ],
+      "dtype": "float64"
+    }
+  },
+  "actions": {
+    "shape": [
+      405,
+      7
+    ],
+    "dtype": "float64",
+    "columns": [
+      "world_x_m",
+      "world_y_m",
+      "world_z_m",
+      "world_rotvec_x_rad",
+      "world_rotvec_y_rad",
+      "world_rotvec_z_rad",
+      "gripper_integrator_input"
+    ]
+  },
+  "actions_native": {
+    "shape": [
+      405,
+      10
+    ],
+    "dtype": "float32",
+    "columns": "world XYZ in meters, first two rows of rotation matrix flattened (PyTorch3D rotation_6d), gripper integrator input"
+  },
+  "gripper": "+1 closes, -1 opens, 0 holds the target integrator; not force, aperture or a binary grasp label",
+  "eef_quaternion": "robot0_eef_quat is xyzw terminal arm body in the pinned Panda; robot0_eef_pos is grip-site position. The grip-site orientation is body orientation composed with local Z=-90 degrees. Preserve native observation convention.",
+  "timing": "Each observation precedes actions[t]. 20 Hz command, 500 Hz physics. sim_time_s is original trace time including warmup. The final post-action state is available only in the original trace, not invented as next_obs.",
+  "annotation": {
+    "stage_id": [
+      "approach",
+      "descend",
+      "close",
+      "lift",
+      "carry",
+      "insert",
+      "open",
+      "retreat",
+      "settle"
+    ],
+    "control_tick": "0..404",
+    "sim_time_s": "original pre-action simulator time"
+  },
+  "mask": "Documentary only. The upstream RobomimicReplayImageDataset ignores /mask and randomly partitions episodes. Load separate split files with val_ratio=0.",
+  "native_loader": "For upstream abs_action=True/rotation_6d use actions (7D); it converts them to 10D. Our seed reader uses actions_native directly. Do not pass native 10D to the upstream 7D conversion.",
+  "rollout": "HDF5 is offline motor training data, with a custom Mahjong environment. It intentionally contains no Can env_args, fake rewards, dones, or reconstructed simulator states."
+}

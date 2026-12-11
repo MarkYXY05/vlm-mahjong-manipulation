@@ -1,0 +1,30 @@
+{
+  "arm": "dual_joint",
+  "seed": 28662,
+  "epochs": 12,
+  "batch_roots": 4,
+  "step_lr": 0.0001,
+  "lora_lr": 1e-05,
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "grad_accumulation": 4,
+  "weight_decay": 0.001,
+  "train": 826,
+  "validation": 168,
+  "train_families": 348,
+  "label_sources": [
+    "B",
+    "D",
+    "A",
+    "G",
+    "En",
+    "F"
+  ],
+  "device": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "trainable": 3867078,
+  "total": 720682166,
+  "base_checkpoint": "dual_lora_mixed/best.pt",
+  "family_weighting": "within-stage families sampled uniformly",
+  "selection": "lowest stage/family-equal development validation"
+}

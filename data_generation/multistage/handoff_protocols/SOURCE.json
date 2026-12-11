@@ -1,0 +1,12 @@
+{
+  "stage2_vm_overhead_v1/protocol.json": {
+    "source": "Project/outputs/libero_mahjong_v1/stage2_vm_overhead_v1/protocol.json",
+    "bytes": 7893,
+    "crc32": "f943e5ef"
+  },
+  "stage2_xy_aperture_vm_v2/protocol.json": {
+    "source": "Project/execution_pi05_route_b/two_slot_v2/handoff_inputs/aperture_protocol.json",
+    "bytes": 10393,
+    "crc32": "aba327be"
+  }
+}

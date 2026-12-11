@@ -1,0 +1,41 @@
+{
+  "split": "test",
+  "enrolled": [
+    "org1-test-004-b",
+    "org1-test-005-b",
+    "org1-test-007-a",
+    "org1-test-009-a",
+    "org1-test-010-a",
+    "org1-test-013-b",
+    "org1-test-014-a",
+    "org1-test-020-a",
+    "org1-test-023-b",
+    "org1-test-024-a",
+    "org1-test-025-b",
+    "org1-test-026-a",
+    "org1-test-029-b",
+    "org1-test-032-b",
+    "org1-test-034-a"
+  ],
+  "source": "organized-v1 a2b994b",
+  "task_version": "ivory-jade-insert-withdraw-v2",
+  "appearance": "ivory-jade-v1",
+  "scorer": "closed_loop_eval_nov29/endpoints.py Endpoints.result()['as_instructed']",
+  "model": "gpt-6.2-astra",
+  "reasoning": "high",
+  "auth_mode": "chatgpt",
+  "control_hz": 20,
+  "physics_hz": 500,
+  "active_step_cap": 1000,
+  "terminal_hold": 20,
+  "reviews": [
+    100,
+    200
+  ],
+  "max_B_decisions": 3,
+  "fixed_motor_policy_steps": 0,
+  "technical": "Retain interrupted prefixes. Resume from the same fixture and saved decisions.",
+  "replacement": "A submitted replacement is attempted once. A valid first act return, including done, counts as loaded and executed. A failed program ends with the common hold.",
+  "deployment": "Raw clock begins just after applying the registered settled snapshot, before public sensor capture. Ends at the last physical capture and score, before encoder flush. In B the standalone clock adds the shared first response wait including its service queue. First action is the instant just before the first physical command, with a separate first active action column.",
+  "accounting": "Input includes cached input. Output includes reasoning. Actual upstream turns are deduplicated; standalone A and B each include the shared initial turn."
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "case": "right-tight-train-001-b",
+    "seed": 73111001,
+    "row_yaw": -0.041492431497054706,
+    "approach_through_seating_samples": 294,
+    "minimum_held_bottom_above_table_m": 0.08801048144955592,
+    "gripper_polygons": [],
+    "source": "Mac 018f389d training release, from first true held sample within 35 mm of slot through seating. Collision meshes clipped against 40 mm neighbor tops at actual height."
+  },
+  {
+    "case": "right-tight-train-002-b",
+    "seed": 73111002,
+    "row_yaw": 0.09887765324760373,
+    "approach_through_seating_samples": 218,
+    "minimum_held_bottom_above_table_m": 0.07265412698084872,
+    "gripper_polygons": [],
+    "source": "Mac 018f389d training release, from first true held sample within 35 mm of slot through seating. Collision meshes clipped against 40 mm neighbor tops at actual height."
+  },
+  {
+    "case": "right-tight-train-003-b",
+    "seed": 73111003,
+    "row_yaw": -0.04393942188988153,
+    "approach_through_seating_samples": 233,
+    "minimum_held_bottom_above_table_m": 0.11943951627171134,
+    "gripper_polygons": [],
+    "source": "Mac 018f389d training release, from first true held sample within 35 mm of slot through seating. Collision meshes clipped against 40 mm neighbor tops at actual height."
+  }
+]
